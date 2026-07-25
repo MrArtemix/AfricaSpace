@@ -1,0 +1,949 @@
+[
+  {
+    "slug": "asci",
+    "cities": ["Abidjan"],
+    "linkedinUrl": null,
+    "twitterUrl": "https://twitter.com/ASCI_CI",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Applications spatiales agricoles",
+      "Gouvernance spatiale nationale",
+      "Formation spatiale"
+    ],
+    "technologies": [
+      "Imagerie satellitaire EO",
+      "SIG",
+      "Télédétection",
+      "CubeSat"
+    ],
+    "projects": [
+      {
+        "title": "Création de l'agence nationale (EPAST)",
+        "description": "Établissement public à caractère administratif, scientifique et technologique placé sous tutelle du Ministère de l'Enseignement supérieur, créé par décret du Conseil des Ministres du 4 juin 2025.",
+        "year": 2025
+      },
+      {
+        "title": "Partenariat constellation EO ivoirienne",
+        "description": "Accompagnement du contrat signé en septembre 2024 avec SaH Analytics / Prométhée pour la première constellation d'observation de la Terre ivoirienne.",
+        "year": 2024
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "5 MUSD (budget initial estimé)",
+        "year": 2025,
+        "source": "État de Côte d'Ivoire"
+      }
+    ],
+    "partners": [
+      "SaH Analytics International",
+      "Prométhée Earth Intelligence (partenaire CI)",
+      "ASPEX - Africa Space Expo",
+      "Fondation Eburnie Space",
+      "Egyptian Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Structuration du secteur spatial ivoirien",
+        "description": "Mettre en place le cadre réglementaire, les capacités humaines et les programmes nationaux d'applications spatiales.",
+        "year": 2025,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "aspex",
+    "cities": ["Abidjan"],
+    "linkedinUrl": "https://linkedin.com/company/aspex-africa",
+    "twitterUrl": "https://twitter.com/ASPEXAfrica",
+    "expertiseDomains": [
+      "Événementiel spatial",
+      "Matchmaking B2B",
+      "Diplomatie économique spatiale",
+      "Visibilité NewSpace Afrique"
+    ],
+    "technologies": [
+      "Plateforme digitale Africa Space",
+      "Annuaire géolocalisé",
+      "Networking B2B"
+    ],
+    "projects": [
+      {
+        "title": "ASPEX 2026 — Africa Space Expo",
+        "description": "Première édition continentale des affaires, solutions et applications spatiales : 17-19 septembre 2026, Parc des Expositions d'Abidjan. Co-organisée avec le soutien institutionnel africain.",
+        "year": 2026
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "3 MUSD (budget édition 2026)",
+        "year": 2026,
+        "source": "Partenariats public-privé & sponsors"
+      }
+    ],
+    "partners": [
+      "Fondation Eburnie Space",
+      "Agence Spatiale de Côte d'Ivoire",
+      "Egyptian Space Agency",
+      "Space in Africa",
+      "South African National Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Connecter l'écosystème spatial africain",
+        "description": "Créer le rendez-vous annuel de référence pour agences, startups, investisseurs et industriels du spatial en Afrique.",
+        "year": 2025,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "fes",
+    "cities": ["Abidjan"],
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Éducation spatiale",
+      "Promotion du NewSpace",
+      "Maîtrise d'œuvre événementielle",
+      "Sensibilisation STEM"
+    ],
+    "technologies": ["Outreach spatial", "Formation", "Communication scientifique"],
+    "projects": [
+      {
+        "title": "Maîtrise d'œuvre ASPEX 2026",
+        "description": "Opérateur opérationnel de l'Africa Space Expo à Abidjan : programmation, partenaires et mobilisation de l'écosystème ivoirien.",
+        "year": 2026
+      },
+      {
+        "title": "Sensibilisation spatiale jeunesse",
+        "description": "Programmes d'initiation à l'astronomie et aux métiers du spatial pour lycéens et étudiants en Côte d'Ivoire.",
+        "year": 2023
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "2 MUSD (capacité opérationnelle estimée)",
+        "year": 2025,
+        "source": "Mécénat & partenariats"
+      }
+    ],
+    "partners": [
+      "ASPEX - Africa Space Expo",
+      "Agence Spatiale de Côte d'Ivoire",
+      "Université Félix Houphouët-Boigny - Spatial",
+      "SaH Analytics International"
+    ],
+    "missions": [
+      {
+        "name": "Faire du spatial un levier économique ivoirien",
+        "description": "Structurer la filière spatiale nationale via l'événementiel, la formation et les partenariats industriels.",
+        "year": 2022,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "sah-analytics",
+    "cities": ["Abidjan"],
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Intelligence artificielle",
+      "Cybersécurité",
+      "Observation de la Terre",
+      "Applications défense & sécurité"
+    ],
+    "technologies": [
+      "IA appliquée à l'imagerie satellitaire",
+      "Cybersécurité",
+      "Analytics geospatial",
+      "Constellation EO"
+    ],
+    "projects": [
+      {
+        "title": "Participation ProtoMéthée",
+        "description": "Actionnaire de Prométhée Earth Intelligence ; participation au lancement du satellite ProtoMéthée (11 novembre 2023), premier satellite lié à l'écosystème ivoirien en orbite.",
+        "year": 2023
+      },
+      {
+        "title": "Constellation EO ivoirienne",
+        "description": "Contrat signé le 10 septembre 2024 pour le développement de la première constellation ivoirienne de satellites d'observation de la Terre.",
+        "year": 2024
+      },
+      {
+        "title": "SIADE Abidjan",
+        "description": "Co-organisation du salon SIADE (IA, défense, espace) à Abidjan, 20-21 février 2025.",
+        "year": 2025
+      }
+    ],
+    "satellites": [
+      {
+        "name": "ProtoMéthée (participation)",
+        "launchYear": 2023,
+        "status": "en orbite"
+      }
+    ],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "Participation industrielle constellation Japetus / ProtoMéthée",
+        "year": 2024,
+        "source": "Investissement privé & partenariats Prométhée"
+      }
+    ],
+    "partners": [
+      "Prométhée Earth Intelligence (partenaire CI)",
+      "Agence Spatiale de Côte d'Ivoire",
+      "ASPEX - Africa Space Expo",
+      "Fondation Eburnie Space"
+    ],
+    "missions": [
+      {
+        "name": "Souveraineté données EO ivoirienne",
+        "description": "Développer des capacités nationales d'observation satellitaire au service de l'agriculture, de la sécurité et du développement.",
+        "year": 2024,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "promethee-ci",
+    "cities": ["Toulouse", "Abidjan"],
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Constellations nanosatellites",
+      "NewSpace commercial",
+      "Imagerie EO"
+    ],
+    "technologies": [
+      "Nanosatellites ~50 kg",
+      "Constellation Japetus",
+      "Imagerie optique",
+      "IoT Kinéis compatible"
+    ],
+    "projects": [
+      {
+        "title": "Constellation Japetus",
+        "description": "Constellation de 20+ nanosatellites d'observation de la Terre (plateforme Hemeria).",
+        "year": 2024
+      },
+      {
+        "title": "Partenariat Côte d'Ivoire",
+        "description": "Accord avec SaH Analytics (septembre 2024) pour une constellation EO dédiée à la Côte d'Ivoire ; partenariats AfSA (Nigeria 2021, Sénégal 2024).",
+        "year": 2024
+      }
+    ],
+    "satellites": [
+      {
+        "name": "ProtoMéthée",
+        "launchYear": 2023,
+        "status": "en orbite"
+      }
+    ],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "Objectif levée 80–100 M€",
+        "year": 2024,
+        "source": "Levée de fonds NewSpace"
+      }
+    ],
+    "partners": [
+      "SaH Analytics International",
+      "Agence Spatiale de Côte d'Ivoire",
+      "Egyptian Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Imagerie EO haute fréquence pour l'Afrique",
+        "description": "Fournir des données d'observation de la Terre accessibles aux États et entreprises africaines via constellation dédiée.",
+        "year": 2023,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "curat",
+    "cities": ["Abidjan"],
+    "linkedinUrl": null,
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Télédétection",
+      "Observation du littoral",
+      "Gestion des inondations",
+      "Déforestation"
+    ],
+    "technologies": [
+      "Télédétection optique",
+      "SIG",
+      "Traitement d'images satellitaires",
+      "Modélisation environnementale"
+    ],
+    "projects": [
+      {
+        "title": "Suivi du littoral ivoirien",
+        "description": "Études d'évolution du trait de côte et d'érosion côtière à partir d'imagerie satellitaire.",
+        "year": 2020
+      },
+      {
+        "title": "Cartographie des risques d'inondation à Abidjan",
+        "description": "Applications EO pour la prévention et la gestion des crues urbaines.",
+        "year": 2021
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "~1 MUSD (capacité recherche estimée)",
+        "year": 2024,
+        "source": "UFHB & partenaires de recherche"
+      }
+    ],
+    "partners": [
+      "Université Félix Houphouët-Boigny - Spatial",
+      "Agence Spatiale de Côte d'Ivoire",
+      "RCMRD - Regional Centre for Mapping of Resources"
+    ],
+    "missions": [
+      {
+        "name": "Recherche appliquée en télédétection",
+        "description": "Laboratoire de référence en Côte d'Ivoire pour les applications EO environnementales et territoriales.",
+        "year": 1995,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "ufhb-space",
+    "cities": ["Abidjan"],
+    "linkedinUrl": "https://linkedin.com/school/universite-felix-houphouet-boigny",
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Formation universitaire spatiale",
+      "Recherche en télédétection",
+      "Physique de l'atmosphère",
+      "Géomatique"
+    ],
+    "technologies": ["SIG", "Télédétection", "Modélisation atmosphérique", "Formation STEM"],
+    "projects": [
+      {
+        "title": "Hébergement CURAT",
+        "description": "Accueil du Centre Universitaire de Recherche et d'Application en Télédétection, pôle de référence EO en Côte d'Ivoire.",
+        "year": 1995
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "Budget universitaire mutualisé",
+        "year": 2024,
+        "source": "État de Côte d'Ivoire / UFHB"
+      }
+    ],
+    "partners": [
+      "Centre Universitaire de Recherche et d'Application en Télédétection",
+      "Agence Spatiale de Côte d'Ivoire",
+      "Fondation Eburnie Space"
+    ],
+    "missions": [
+      {
+        "name": "Former les talents spatiaux ivoiriens",
+        "description": "Développer les cursus et la recherche liés aux applications spatiales au sein de l'université de référence nationale.",
+        "year": 2010,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "sansa",
+    "cities": ["Pretoria", "Hermanus", "Hartebeesthoek"],
+    "linkedinUrl": "https://linkedin.com/company/sansa",
+    "twitterUrl": "https://twitter.com/SANSA_Space",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Météorologie spatiale",
+      "Opérations spatiales",
+      "Navigation & géodésie"
+    ],
+    "technologies": [
+      "Imagerie EO",
+      "Space weather",
+      "Stations sol",
+      "CubeSat ZACube",
+      "Lanceurs expérimentaux"
+    ],
+    "projects": [
+      {
+        "title": "SANSA Space Weather (Hermanus)",
+        "description": "Centre régional de météorologie spatiale, référence africaine pour la surveillance ionosphérique.",
+        "year": 2010
+      },
+      {
+        "title": "Fusée-sonde expérimentale",
+        "description": "Lancement expérimental depuis Arniston / Denel Overberg Test Range (décembre 2024).",
+        "year": 2024
+      }
+    ],
+    "satellites": [
+      {
+        "name": "ZACube-2",
+        "launchYear": 2018,
+        "status": "en orbite"
+      }
+    ],
+    "awards": [
+      "Leader africain par parc satellitaire historique (~13 satellites liés à l'écosystème SA)"
+    ],
+    "funding": [
+      {
+        "amount": "~35 MUSD / an (budget agence)",
+        "year": 2025,
+        "source": "Gouvernement sud-africain"
+      }
+    ],
+    "partners": [
+      "CubeSpace",
+      "Dragonfly Aerospace",
+      "Simera Sense",
+      "Astrofica Technologies",
+      "Egyptian Space Agency",
+      "Kenya Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Services spatiaux nationaux",
+        "description": "Fournir à l'Afrique du Sud et à la région des services EO, space weather et opérations sol.",
+        "year": 2010,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "asal",
+    "cities": ["Alger", "Arzew"],
+    "linkedinUrl": "https://linkedin.com/company/asal-algerie",
+    "twitterUrl": "https://twitter.com/ASAL_DZ",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Assemblage & intégration satellites",
+      "Applications civiles & défense",
+      "Formation spatiale Sud-Sud"
+    ],
+    "technologies": [
+      "Satellites EO AlSat",
+      "Nanosatellites",
+      "Centre d'assemblage Arzew",
+      "Télédétection"
+    ],
+    "projects": [
+      {
+        "title": "Centre spatial d'Arzew",
+        "description": "Infrastructure nationale d'assemblage, intégration et test de satellites.",
+        "year": 2010
+      },
+      {
+        "title": "Coopération Sud-Sud",
+        "description": "Formation d'ingénieurs spatiaux pour d'autres pays africains.",
+        "year": 2016
+      }
+    ],
+    "satellites": [
+      { "name": "AlSat-1", "launchYear": 2002, "status": "historique" },
+      { "name": "AlSat-2A", "launchYear": 2010, "status": "historique" },
+      { "name": "AlSat-2B", "launchYear": 2016, "status": "en orbite" },
+      { "name": "AlSat-1B", "launchYear": 2016, "status": "en orbite" },
+      { "name": "AlSat-1N", "launchYear": 2016, "status": "en orbite" }
+    ],
+    "awards": ["Membre IAF — leader historique EO Afrique du Nord"],
+    "funding": [
+      {
+        "amount": "~100 MUSD / an (estimé)",
+        "year": 2024,
+        "source": "État algérien"
+      }
+    ],
+    "partners": [
+      "Egyptian Space Agency",
+      "South African National Space Agency",
+      "National Space Research and Development Agency"
+    ],
+    "missions": [
+      {
+        "name": "Programme AlSat",
+        "description": "Développement et opération de la série de satellites d'observation de la Terre algériens.",
+        "year": 2002,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "ksa",
+    "cities": ["Nairobi"],
+    "linkedinUrl": "https://linkedin.com/company/kenya-space-agency",
+    "twitterUrl": "https://twitter.com/Kenya_Space",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Agriculture de précision",
+      "Gestion des catastrophes",
+      "STEM spatial"
+    ],
+    "technologies": [
+      "CubeSat 3U",
+      "EO applications",
+      "Space Clubs",
+      "Plateforme de lancement Luigi Broglio (San Marco)"
+    ],
+    "projects": [
+      {
+        "title": "Taifa-1",
+        "description": "Premier satellite EO kenyan (3U CubeSat), développé par des ingénieurs kenyans, fabriqué avec EnduroSat, lancé en avril 2023 (~370 000 USD).",
+        "year": 2023
+      },
+      {
+        "title": "Africa EO Challenge (AEOC)",
+        "description": "Challenge continental d'applications EO (73 soumissions en 2025).",
+        "year": 2025
+      }
+    ],
+    "satellites": [
+      { "name": "Taifa-1", "launchYear": 2023, "status": "en orbite" }
+    ],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "3,61 MUSD (budget 2025)",
+        "year": 2025,
+        "source": "Gouvernement du Kenya"
+      }
+    ],
+    "partners": [
+      "Egyptian Space Agency",
+      "South African National Space Agency",
+      "RCMRD - Regional Centre for Mapping of Resources",
+      "Space in Africa"
+    ],
+    "missions": [
+      {
+        "name": "Hub spatial Afrique de l'Est",
+        "description": "Développer les capacités EO nationales et régionales, y compris via la plateforme maritime San Marco.",
+        "year": 2017,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "egsa",
+    "cities": ["Le Caire", "New Cairo"],
+    "linkedinUrl": "https://linkedin.com/company/egyptian-space-agency",
+    "twitterUrl": "https://twitter.com/EgSA_official",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Communications satellitaires",
+      "Formation continentale",
+      "Infrastructure spatiale"
+    ],
+    "technologies": [
+      "SAR",
+      "EO optique",
+      "Comsat TIBA",
+      "Egypt Space City"
+    ],
+    "projects": [
+      {
+        "title": "Egypt Space City",
+        "description": "Campus spatial de 123 ha à New Cairo : centres de contrôle, usines d'intégration, laboratoires R&D et formation. Siège de l'AfSA inauguré le 20 avril 2025.",
+        "year": 2025
+      },
+      {
+        "title": "African Satellite Development Initiative (AfDev-Sat)",
+        "description": "Programme de formation continentale au développement satellitaire avec plusieurs pays africains.",
+        "year": 2025
+      }
+    ],
+    "satellites": [
+      { "name": "EgyptSat-2", "launchYear": 2014, "status": "historique" },
+      { "name": "EgyptSat-A", "launchYear": 2019, "status": "en orbite" },
+      { "name": "TIBA-1", "launchYear": 2019, "status": "en orbite" }
+    ],
+    "awards": ["Hôte du siège de l'Agence Spatiale Africaine (AfSA)"],
+    "funding": [
+      {
+        "amount": "~100 MUSD (budget estimé 2024)",
+        "year": 2024,
+        "source": "État égyptien"
+      }
+    ],
+    "partners": [
+      "Kenya Space Agency",
+      "National Space Research and Development Agency",
+      "South African National Space Agency",
+      "Agence Spatiale Algérienne",
+      "ASPEX - Africa Space Expo"
+    ],
+    "missions": [
+      {
+        "name": "Hub continental spatial",
+        "description": "Positionner l'Égypte comme infrastructure et centre de formation de référence pour le spatial africain.",
+        "year": 2018,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "nasrda",
+    "cities": ["Abuja", "Ile-Ife"],
+    "linkedinUrl": null,
+    "twitterUrl": "https://twitter.com/nasrda_official",
+    "expertiseDomains": [
+      "Observation de la Terre",
+      "Communications satellitaires",
+      "R&D spatiale",
+      "Formation d'ingénieurs"
+    ],
+    "technologies": [
+      "EO NigeriaSat",
+      "Comsat NigComSat",
+      "CubeSat EduSat",
+      "Centres de recherche NASRDA"
+    ],
+    "projects": [
+      {
+        "title": "Programme NigeriaSat / NigComSat",
+        "description": "Série historique de satellites EO et de communications : NigeriaSat-1 (2003), NigComSat-1/1R, NigeriaSat-2/X, EduSat-1.",
+        "year": 2003
+      },
+      {
+        "title": "Partenariat Proforce (NigeriaSAT 3/4/5 + SAR)",
+        "description": "Partenariat public-privé pour renouveler la flotte satellitaire nationale.",
+        "year": 2024
+      }
+    ],
+    "satellites": [
+      { "name": "NigeriaSat-1", "launchYear": 2003, "status": "historique" },
+      { "name": "NigComSat-1R", "launchYear": 2011, "status": "en orbite" },
+      { "name": "NigeriaSat-2", "launchYear": 2011, "status": "historique" },
+      { "name": "EduSat-1", "launchYear": 2017, "status": "historique" }
+    ],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "~61 MUSD (budget 2025)",
+        "year": 2025,
+        "source": "Gouvernement fédéral du Nigeria"
+      }
+    ],
+    "partners": [
+      "Egyptian Space Agency",
+      "Space in Africa",
+      "Kenya Space Agency",
+      "South African National Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Capacités spatiales nationales nigérianes",
+        "description": "Développer et opérer des satellites EO et comsat au service du développement socio-économique.",
+        "year": 1999,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "cubespace",
+    "cities": ["Stellenbosch"],
+    "linkedinUrl": "https://linkedin.com/company/cubespace",
+    "twitterUrl": null,
+    "expertiseDomains": [
+      "Contrôle d'attitude (ADCS)",
+      "CubeSats",
+      "Microsatellites",
+      "Composants NewSpace"
+    ],
+    "technologies": ["ADCS", "CubeSat subsystems", "Reaction wheels", "Star trackers"],
+    "projects": [
+      {
+        "title": "ADCS pour CubeSats mondiaux",
+        "description": "Plus de 40 clients internationaux équipés de systèmes de contrôle d'attitude CubeSpace.",
+        "year": 2020
+      }
+    ],
+    "satellites": [],
+    "awards": ["Référence mondiale ADCS NewSpace (écosystème Cap occidental)"],
+    "funding": [
+      {
+        "amount": "~8 MUSD (échelle entreprise estimée)",
+        "year": 2024,
+        "source": "Revenus commerciaux"
+      }
+    ],
+    "partners": [
+      "South African National Space Agency",
+      "Dragonfly Aerospace",
+      "Simera Sense",
+      "Astrofica Technologies"
+    ],
+    "missions": [
+      {
+        "name": "Industrialiser l'ADCS africain",
+        "description": "Fournir des sous-systèmes critiques de contrôle d'attitude depuis l'Afrique du Sud au marché mondial.",
+        "year": 2015,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "dragonfly",
+    "cities": ["Stellenbosch"],
+    "linkedinUrl": "https://linkedin.com/company/dragonfly-aerospace",
+    "twitterUrl": "https://twitter.com/DragonflyAero",
+    "expertiseDomains": [
+      "Caméras satellitaires",
+      "Microsatellites EO",
+      "Imagerie haute résolution",
+      "NewSpace commercial"
+    ],
+    "technologies": [
+      "Caméras EO THR",
+      "Microsatellites",
+      "Imagerie commerciale africaine"
+    ],
+    "projects": [
+      {
+        "title": "EOS SAT-1",
+        "description": "Satellite d'observation haute résolution lancé en 2023 — première imagerie commerciale africaine THR associée à Dragonfly.",
+        "year": 2023
+      }
+    ],
+    "satellites": [
+      { "name": "EOS SAT-1", "launchYear": 2023, "status": "en orbite" }
+    ],
+    "awards": ["1ère imagerie commerciale africaine très haute résolution (écosystème)"],
+    "funding": [
+      {
+        "amount": "~5 MUSD (échelle estimée)",
+        "year": 2024,
+        "source": "Capital NewSpace & revenus"
+      }
+    ],
+    "partners": [
+      "South African National Space Agency",
+      "CubeSpace",
+      "Simera Sense",
+      "Astrofica Technologies"
+    ],
+    "missions": [
+      {
+        "name": "Imagerie EO commerciale depuis l'Afrique",
+        "description": "Concevoir et opérer des caméras et plateformes microsatellites pour le marché mondial.",
+        "year": 2018,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "simera",
+    "cities": ["Stellenbosch"],
+    "linkedinUrl": "https://linkedin.com/company/simera-sense",
+    "twitterUrl": "https://twitter.com/SimeraSense",
+    "expertiseDomains": [
+      "Instruments optiques",
+      "Imagerie multispectrale",
+      "Hyperspectral",
+      "Payloads satellitaires"
+    ],
+    "technologies": [
+      "Optiques multispectrales",
+      "Hyperspectral",
+      "Payloads CubeSat / smallsat"
+    ],
+    "projects": [
+      {
+        "title": "Instruments EO pour smallsats",
+        "description": "Développement d'instruments optiques pour constellations et missions EO, spin-off de l'écosystème Surrey/SSTL South Africa.",
+        "year": 2019
+      }
+    ],
+    "satellites": [],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "~10 MUSD (échelle estimée)",
+        "year": 2024,
+        "source": "Revenus & investissement"
+      }
+    ],
+    "partners": [
+      "South African National Space Agency",
+      "CubeSpace",
+      "Dragonfly Aerospace",
+      "Astrofica Technologies"
+    ],
+    "missions": [
+      {
+        "name": "Payloads optiques Made in Africa",
+        "description": "Fournir des instruments d'observation de la Terre compétitifs sur le marché NewSpace mondial.",
+        "year": 2018,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "astrofica",
+    "cities": ["Le Cap"],
+    "linkedinUrl": "https://linkedin.com/company/astrofica-technologies",
+    "twitterUrl": "https://twitter.com/Astrofica",
+    "expertiseDomains": [
+      "Nanosatellites",
+      "Propulsion hybride",
+      "Miniaturisation satellitaire",
+      "EO smallsat"
+    ],
+    "technologies": [
+      "Propulsion hybride CubeSat",
+      "Nanosatellites",
+      "Systèmes satellites miniaturisés"
+    ],
+    "projects": [
+      {
+        "title": "Propulsion hybride pour CubeSats",
+        "description": "Développement de systèmes de propulsion adaptés aux nanosatellites, issus de l'écosystème ESA BIC South Africa.",
+        "year": 2018
+      }
+    ],
+    "satellites": [],
+    "awards": [
+      "Alumna ESA BIC South Africa",
+      "Reconnaissance AfriLabs / femmes innovatrices spatiales"
+    ],
+    "funding": [
+      {
+        "amount": "~5 MUSD (échelle estimée)",
+        "year": 2024,
+        "source": "Seed / programmes d'incubation"
+      }
+    ],
+    "partners": [
+      "CubeSpace",
+      "Simera Sense",
+      "South African National Space Agency",
+      "Dragonfly Aerospace"
+    ],
+    "missions": [
+      {
+        "name": "Propulsion NewSpace africaine",
+        "description": "Industrialiser des solutions de propulsion et de miniaturisation pour le marché CubeSat mondial.",
+        "year": 2016,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "spaceinafrica",
+    "cities": ["Lagos", "Le Cap"],
+    "linkedinUrl": "https://linkedin.com/company/space-in-africa",
+    "twitterUrl": "https://twitter.com/SpaceInAfrica",
+    "expertiseDomains": [
+      "Intelligence marché spatial africain",
+      "Conseil stratégique",
+      "Media sectoriel",
+      "Relations investisseurs"
+    ],
+    "technologies": [
+      "Market research",
+      "Data industry reports",
+      "Events (NSAC)",
+      "Media"
+    ],
+    "projects": [
+      {
+        "title": "African Space Industry Report",
+        "description": "Rapport annuel de référence sur l'industrie spatiale africaine (entreprises commerciales, budgets, satellites).",
+        "year": 2023
+      },
+      {
+        "title": "NewSpace Africa Conference (NSAC)",
+        "description": "Conférence annuelle de référence pour le NewSpace africain.",
+        "year": 2024
+      }
+    ],
+    "satellites": [],
+    "awards": ["Référence mondiale data industrie spatiale africaine"],
+    "funding": [
+      {
+        "amount": "Revenus consulting & media",
+        "year": 2024,
+        "source": "Clients institutionnels & privés"
+      }
+    ],
+    "partners": [
+      "National Space Research and Development Agency",
+      "Egyptian Space Agency",
+      "Kenya Space Agency",
+      "ASPEX - Africa Space Expo",
+      "South African National Space Agency"
+    ],
+    "missions": [
+      {
+        "name": "Visibilité & data du spatial africain",
+        "description": "Documenter, analyser et connecter l'écosystème spatial du continent pour décideurs et investisseurs.",
+        "year": 2018,
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "slug": "rascom",
+    "cities": ["Abidjan", "Maurice"],
+    "linkedinUrl": "https://linkedin.com/company/rascom",
+    "twitterUrl": "https://twitter.com/RASCOM_Africa",
+    "expertiseDomains": [
+      "Communications satellitaires",
+      "Connectivité rurale",
+      "Broadcasting panafricain",
+      "Telecom gouvernementales"
+    ],
+    "technologies": ["GEO comsat", "Transpondeurs", "VSAT", "Couverture TV/telecom"],
+    "projects": [
+      {
+        "title": "RASCOM-QAF1R",
+        "description": "Satellite GEO de communications au service de 44 opérateurs nationaux africains membres.",
+        "year": 2010
+      }
+    ],
+    "satellites": [
+      { "name": "RascomStar-QAF", "launchYear": 2009, "status": "historique" },
+      { "name": "RASCOM-QAF1R", "launchYear": 2010, "status": "en orbite" }
+    ],
+    "awards": [],
+    "funding": [
+      {
+        "amount": "Contributions des États / opérateurs membres",
+        "year": 2024,
+        "source": "44 opérateurs nationaux africains"
+      }
+    ],
+    "partners": [
+      "Agence Spatiale de Côte d'Ivoire",
+      "Egyptian Space Agency",
+      "National Space Research and Development Agency"
+    ],
+    "missions": [
+      {
+        "name": "Connectivité rurale panafricaine",
+        "description": "Fournir une capacité satellitaire africaine pour la téléphonie, la TV et les services gouvernementaux hors zones fibre.",
+        "year": 1992,
+        "status": "active"
+      }
+    ]
+  }
+]

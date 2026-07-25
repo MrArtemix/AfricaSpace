@@ -1,0 +1,6422 @@
+[
+  {
+    "externalRef": "SP-033",
+    "name": "ASPEX - Africa Space Expo",
+    "country": "Côte d'Ivoire",
+    "leader": "Comite organisateur ASPEX | FES maitrise",
+    "email": "contact@aspex.africa",
+    "phone": "+225 07 09 177 191 | +33",
+    "websiteUrl": "https://www.aspex.africa",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-034",
+    "name": "Agence Spatiale de Côte d'Ivoire",
+    "country": "Côte d'Ivoire",
+    "leader": "DG non encore nomme | Min. tutelle: Prof",
+    "email": "contact@asci.gouv.ci",
+    "phone": "+225 27 22 48 07 07",
+    "websiteUrl": "https://www.enseignement.gouv.ci/asci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-706",
+    "name": "Association Ivoirienne d'Astronomie",
+    "country": "Côte d'Ivoire",
+    "leader": "Bureau AIA CI | Association Ivoirienne d",
+    "email": "aia.cote.ivoire@gmail.com",
+    "phone": null,
+    "websiteUrl": "https://gssti.org/",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-716",
+    "name": "CESIG - Cabinet Expertise Systèmes d'Informat",
+    "country": "Côte d'Ivoire",
+    "leader": "Direction CESIG Abidjan | www.cesig.net",
+    "email": "contact@cesig.net",
+    "phone": null,
+    "websiteUrl": "https://cesig.net",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-705",
+    "name": "Centre Universitaire de Recherche et d'Applic",
+    "country": "Côte d'Ivoire",
+    "leader": "Direction CURAT | Campus UFHB Abidjan",
+    "email": "curat@univ-fhb.edu.ci",
+    "phone": "+225 27 22 44 45 55",
+    "websiteUrl": "https://www.univ-fhb.edu.ci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-712",
+    "name": "Comafrique Technologies - Division SIG/Satell",
+    "country": "Côte d'Ivoire",
+    "leader": "Direction Comafrique Technologies",
+    "email": "infos@comafrique-telecom.ci",
+    "phone": "+225 21 750 750 | Mob: +2",
+    "websiteUrl": "https://comafrique-technologies.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-032",
+    "name": "Fondation Eburnie Space",
+    "country": "Côte d'Ivoire",
+    "leader": "Direction Fondation Eburnie Space",
+    "email": "contact@fondation-eburniespace.com",
+    "phone": "+225 07 09 177 191",
+    "websiteUrl": "https://fondation-eburniespace.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-717",
+    "name": "GSEF Expertise - Géomatique & Statistiques",
+    "country": "Côte d'Ivoire",
+    "leader": "Equipe fondateurs GSEF (alumni CURAT/UFH",
+    "email": "contact@gsef-expertise.com",
+    "phone": null,
+    "websiteUrl": "https://www.gsef-expertise.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-715",
+    "name": "Geosolution Group - Géomatique & Télédétectio",
+    "country": "Côte d'Ivoire",
+    "leader": "Direction Geosolution Group | www.geosol",
+    "email": "contact@geosolution-group.com",
+    "phone": null,
+    "websiteUrl": "https://geosolution-group.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-704",
+    "name": "Institut National Polytechnique Félix HB - Es",
+    "country": "Côte d'Ivoire",
+    "leader": "DG INP-HB | Partenaire UKA pour YAM-SAT",
+    "email": "dg@inphb.edu.ci",
+    "phone": "+225 27 30 64 00 00",
+    "websiteUrl": "https://www.inphb.edu.ci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-707",
+    "name": "Laboratoire de Physique de l'Atmosphère et de",
+    "country": "Côte d'Ivoire",
+    "leader": "1er astrophysicien CI (galaxies) | Labor",
+    "email": "lapamf@univ-fhb.edu.ci",
+    "phone": "+225 27 22 44 45 55",
+    "websiteUrl": "https://www.univ-fhb.edu.ci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-713",
+    "name": "Modelis - Solutions Géospatiales",
+    "country": "Côte d'Ivoire",
+    "leader": "Fabrice Irie Bi (PDG Modelis GIS)",
+    "email": "irie.franck@modelis-gis.com",
+    "phone": "+225 22 47 64 59",
+    "websiteUrl": "https://modelis-gis.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-702",
+    "name": "OTIF Africa Space",
+    "country": "Côte d'Ivoire",
+    "leader": "Fabrice Irie Bi (DG OTIF Africa Space)",
+    "email": "contact@otifafricaspace.com",
+    "phone": null,
+    "websiteUrl": "https://otif-africa-space.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-711",
+    "name": "Prométhée Earth Intelligence (partenaire CI)",
+    "country": "Côte d'Ivoire",
+    "leader": "Olivier Piepsz (PDG Promethe EI) | parte",
+    "email": "contact@promethee.earth",
+    "phone": null,
+    "websiteUrl": "https://promethee.earth",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-710",
+    "name": "SaH Analytics International",
+    "country": "Côte d'Ivoire",
+    "leader": "M. Yaya Sylla (PDG) | www.sahanalytics.c",
+    "email": "info@sahanalytics.com",
+    "phone": null,
+    "websiteUrl": "https://sahanalytics.com",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-703",
+    "name": "Universal Konstructors Associated",
+    "country": "Côte d'Ivoire",
+    "leader": "Boubacar Fofana (President UKA) | Pierre",
+    "email": "boubacar.fofana@uka.ci",
+    "phone": "+225 27 30 64 66 60",
+    "websiteUrl": "https://egyptspace.gov.eg/",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-383",
+    "name": "Université Félix Houphouët-Boigny - Spatial",
+    "country": "Côte d'Ivoire",
+    "leader": "Prof. Eric AKA Kablan (President UFHB) |",
+    "email": "contact@univ-fhb.edu.ci",
+    "phone": "+225 27 22 44 45 55",
+    "websiteUrl": "https://www.univ-fhb.edu.ci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-714",
+    "name": "École de la Géomatique et du Territoire",
+    "country": "Côte d'Ivoire",
+    "leader": "Dr David Niamien (DG EGT) | Fabrice Irie",
+    "email": "david.niamien@egt.ci",
+    "phone": "+225 07 05 20 74 85",
+    "websiteUrl": "https://egt.ci",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-422",
+    "name": "South African National Space Agency",
+    "country": "Afrique du Sud",
+    "leader": "Mr Humbulani Mudau (CEO depuis 1er avril",
+    "email": "info@sansa.org.za",
+    "phone": "+27 12 334 5000",
+    "websiteUrl": "https://www.sansa.org.za",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-163",
+    "name": "Agence Spatiale Algérienne",
+    "country": "Algérie",
+    "leader": "Azzedine Oussedik (DG ASAL) | agence@asa",
+    "email": "info@asal.dz",
+    "phone": "+213 21 27 62 82",
+    "websiteUrl": "https://www.asal.dz",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-604",
+    "name": "GGPEN - Gabinete de Gestão do Programa Espaci",
+    "country": "Angola",
+    "leader": "Mario Oliveira (Min. Telecommunications",
+    "email": "geral@ggpen.gov.ao",
+    "phone": "+244 222 310 000",
+    "websiteUrl": "https://www.minttics.gov.ao",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-274",
+    "name": "Botswana Space Agency",
+    "country": "Botswana",
+    "leader": "Dr. Thebe Medupe (DG Botswana Space Agen",
+    "email": "info@botspace.co.bw",
+    "phone": "+267 395 0000",
+    "websiteUrl": "https://www.botspace.co.bw",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-382",
+    "name": "Agence Spatiale du Cameroun",
+    "country": "Cameroun",
+    "leader": "Dr. Philemon Zoua (DG ASC Cameroun)",
+    "email": "info@asc-cameroun.cm",
+    "phone": "+237 222 22 22 22",
+    "websiteUrl": "https://asc-cameroun.cm",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-423",
+    "name": "Agence Spatiale du Cameroun",
+    "country": "Cameroun",
+    "leader": "Dr. Philémon Zoua (DG ASC)",
+    "email": "info@asc-cameroun.cm",
+    "phone": "+237 222 204 000",
+    "websiteUrl": "https://asc-cameroun.cm",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-605",
+    "name": "Agence Spatiale Congolaise",
+    "country": "DRC",
+    "leader": null,
+    "email": "info@ministeres.cd",
+    "phone": "+243 81 306 6444",
+    "websiteUrl": "https://www.ministeres.cd/spatial",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-724",
+    "name": "Agence Gabonaise d'Etudes et d'Observations S",
+    "country": "Gabon",
+    "leader": "Dr. Aboubakar Mambimba Ndjoungui (DG dep",
+    "email": "aboubakar.mambimba@ageos.ga",
+    "phone": "+241 01741716 | GSM: +241",
+    "websiteUrl": "https://ageos.ga",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-166",
+    "name": "Ghana Space Science and Technology Institute",
+    "country": "Ghana",
+    "leader": "Dr. Joseph B. Tandoh (DG GSSTI) | GhanaS",
+    "email": "joseph.tandoh@gaec.gov.gh",
+    "phone": "+233 302 400 050",
+    "websiteUrl": "https://gssti.org",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-036",
+    "name": "Kenya Space Agency",
+    "country": "Kenya",
+    "leader": "Brig. Hillary Kipkosgei (Ag. DG) | Charl",
+    "email": "ceo.office@ksa.go.ke",
+    "phone": "+254 709 298200 | +254 70",
+    "websiteUrl": "https://www.ksa.go.ke",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-164",
+    "name": "Centre Royal de Télédétection Spatiale",
+    "country": "Maroc",
+    "leader": "Mr. Driss El Hadani (DG CRTS) | Centre R",
+    "email": "elhadani@crts.gov.ma",
+    "phone": "+212 537 77 78 00",
+    "websiteUrl": "https://www.crts.gov.ma",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-171",
+    "name": "Agence Mauritanienne pour le Spatial",
+    "country": "Mauritanie",
+    "leader": null,
+    "email": "contact@mauritanie.mr",
+    "phone": "+222 45 25 29 00",
+    "websiteUrl": "https://www.mauritanie.mr/espace",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-278",
+    "name": "Mauritius Research and Innovation Council - S",
+    "country": "Mauritius",
+    "leader": "Dr. Oomarsing Gokool (DG MRIC) | MIR-Sat",
+    "email": "info@mric.mu",
+    "phone": "+230 466 4000",
+    "websiteUrl": "https://www.mric.mu",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-682",
+    "name": "Programme Spatial Namibien - NIST",
+    "country": "Namibie",
+    "leader": null,
+    "email": "info@mheti.gov.na",
+    "phone": "+264 61 293 3111",
+    "websiteUrl": "https://www.mheti.gov.na",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-157",
+    "name": "National Space Research and Development Agenc",
+    "country": "Nigeria",
+    "leader": "Dr. Matthew Olumide Adepoju (DG depuis m",
+    "email": "dg@nasrda.gov.ng",
+    "phone": "+234 9 670 7900",
+    "websiteUrl": "https://nasrda.gov.ng",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-037",
+    "name": "Rwanda Space Agency",
+    "country": "Rwanda",
+    "leader": "Gaspard Twagirayezu (CEO depuis 11 sept.",
+    "email": "info@space.gov.rw",
+    "phone": "+250 788 386 900",
+    "websiteUrl": "https://spaceagency.gov.rw",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-610",
+    "name": "National Remote Sensing Center Sudan",
+    "country": "Soudan",
+    "leader": null,
+    "email": "info@nrsc.gov.sd",
+    "phone": "+249 15 577 1500",
+    "websiteUrl": "https://www.nrsc.gov.sd",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-426",
+    "name": "South Sudan Space Agency",
+    "country": "Soudan du Sud",
+    "leader": null,
+    "email": "info@sssa.gov.ss",
+    "phone": "+211 92 000 0000",
+    "websiteUrl": "https://sssa.gov.ss",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-281",
+    "name": "Bureau Opérationnel de Suivi du PSE - Program",
+    "country": "Sénégal",
+    "leader": "Dr. Cheikh Tidiane Dièye (Ministre)",
+    "email": "contact@sn.gouv.sn",
+    "phone": "+221 33 849 70 00",
+    "websiteUrl": "https://www.sn.gouv.sn",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-357",
+    "name": "Programme Spatial Sénégalais",
+    "country": "Sénégal",
+    "leader": "Dr. Cheikh Tidiane Diaw (DG Programme Sp",
+    "email": "cheikh.tidiane.diaw@gouv.sn",
+    "phone": "+221 33 821 00 00",
+    "websiteUrl": "https://www.sn.gouv.sn",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-807",
+    "name": "Tanzania Space Agency (TanSA)",
+    "country": "Tanzanie",
+    "leader": "Direction TanSA",
+    "email": "info@tsa.go.tz",
+    "phone": "+255 22 000 0000",
+    "websiteUrl": "tsa.go.tz",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-038",
+    "name": "Egyptian Space Agency",
+    "country": "Égypte",
+    "leader": "Prof. Dr. Sherif Sedky (PDG EgSA) | Egyp",
+    "email": "info@egsa.gov.eg",
+    "phone": "+20 2 2613 3000",
+    "websiteUrl": "https://egsa.gov.eg",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-161",
+    "name": "National Authority for Remote Sensing and Spa",
+    "country": "Égypte",
+    "leader": "Prof. Dr. Islam Abou El-Magd (Président)",
+    "email": "info@narss.sci.eg",
+    "phone": "+20 2 22759152",
+    "websiteUrl": "https://www.narss.sci.eg",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-165",
+    "name": "Ethiopian Space Science and Technology Instit",
+    "country": "Éthiopie",
+    "leader": "Dr. Solomon Belay Tessema (DG ESSTI) | E",
+    "email": "info@essti.gov.et",
+    "phone": "+251 11 518 0000",
+    "websiteUrl": "https://essti.gov.et",
+    "priority": "A"
+  },
+  {
+    "externalRef": "SP-273",
+    "name": "Aerial & Maritime (AMS) - ORBCOMM Africa",
+    "country": "Afrique du Sud",
+    "leader": "Sameer Agrawal (CEO ORBCOMM)",
+    "email": "africa@orbcomm.com",
+    "phone": "+27 12 682 1600",
+    "websiteUrl": "https://aerialandmaritime.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-356",
+    "name": "Aerial & Maritime Surveillance",
+    "country": "Afrique du Sud",
+    "leader": "Sameer Agrawal (CEO ORBCOMM)",
+    "email": "africa@orbcomm.com",
+    "phone": "+27 12 682 1600",
+    "websiteUrl": "https://aerialandmaritime.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-153",
+    "name": "Astrofica Technologies",
+    "country": "Afrique du Sud",
+    "leader": "Jessie Ndaba (CEO & Co-fondatrice) | Pro",
+    "email": "info@astrofica.com",
+    "phone": null,
+    "websiteUrl": "https://astrofica.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-151",
+    "name": "CubeSpace",
+    "country": "Afrique du Sud",
+    "leader": "Riaan Nothnagel (Fondateur/CEO) | Fourni",
+    "email": "info@cubespace.co.za",
+    "phone": "+27 21 880 2400",
+    "websiteUrl": "https://www.cubespace.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-150",
+    "name": "Dragonfly Aerospace",
+    "country": "Afrique du Sud",
+    "leader": "Bryan Dean (CEO & Co-fondateur) | Imagin",
+    "email": "info@dragonflyaerospace.com",
+    "phone": "+27 21 000 0000",
+    "websiteUrl": "https://www.dragonflyaerospace.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-555",
+    "name": "ESA BIC South Africa",
+    "country": "Afrique du Sud",
+    "leader": "Jessica Rickenbach (Manager ESA BIC SA)",
+    "email": "info@esabic.co.za",
+    "phone": "+27 12 844 0500",
+    "websiteUrl": "https://esabic.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-603",
+    "name": "HartRAO - Hartebeesthoek Radio Astronomy Obse",
+    "country": "Afrique du Sud",
+    "leader": "Dr. Michael Gaylard (Directeur)",
+    "email": "info@hartrao.ac.za",
+    "phone": "+27 12 301 3100",
+    "websiteUrl": "https://www.hartrao.ac.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-381",
+    "name": "National Laser Centre - CSIR",
+    "country": "Afrique du Sud",
+    "leader": "Dr. Thulani Dlamini (PDG CSIR)",
+    "email": "info@csir.co.za",
+    "phone": "+27 12 841 2911",
+    "websiteUrl": "https://www.csir.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-517",
+    "name": "Orbital Sciences South Africa (ex-DENEL)",
+    "country": "Afrique du Sud",
+    "leader": null,
+    "email": "info@ossa.co.za",
+    "phone": "+27 12 428 4911",
+    "websiteUrl": "https://www.ossa.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-809",
+    "name": "Pinkmatter Solutions",
+    "country": "Afrique du Sud",
+    "leader": "Jacques Roets (CEO)",
+    "email": "info@pinkmatter.com",
+    "phone": "+27 12 000 0000",
+    "websiteUrl": "pinkmatter.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-152",
+    "name": "Simera Sense",
+    "country": "Afrique du Sud",
+    "leader": "Bernardt van der Berg (CEO Simera Sense)",
+    "email": "info@simera-sense.com",
+    "phone": "+27 21 880 1000",
+    "websiteUrl": "https://simerasense.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-272",
+    "name": "South African Radio Astronomy Observatory",
+    "country": "Afrique du Sud",
+    "leader": "Dr. Fernando Camilo (Chief Scientist)",
+    "email": "info@sarao.ac.za",
+    "phone": "+27 21 506 7300",
+    "websiteUrl": "https://www.sarao.ac.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-155",
+    "name": "Stellenbosch University - SUNSAT",
+    "country": "Afrique du Sud",
+    "leader": "Prof. Garth Milne (Dir. ESL, Stellenbosc",
+    "email": "info@sunspace.co.za",
+    "phone": "+27 21 808 4936",
+    "websiteUrl": "https://sunspace.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-156",
+    "name": "Twoobii",
+    "country": "Afrique du Sud",
+    "leader": "Dr. Dawie de Wet (CEO, Q-KON Africa)",
+    "email": "enquiries@twoobii.com",
+    "phone": "+27 11 792 9000",
+    "websiteUrl": "https://twoobii.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-154",
+    "name": "University of Pretoria - Space Research",
+    "country": "Afrique du Sud",
+    "leader": "Prof. Tawana Kupe (Vice-Chancelier UP)",
+    "email": "csc@up.ac.za",
+    "phone": "+27 12 420 3111",
+    "websiteUrl": "https://www.up.ac.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-471",
+    "name": "Wesgro Space Initiative",
+    "country": "Afrique du Sud",
+    "leader": "Wrenelle Stander (PDG Wesgro)",
+    "email": "info@wesgro.co.za",
+    "phone": "+27 21 487 8600",
+    "websiteUrl": "https://www.wesgro.co.za",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-803",
+    "name": "Alcomsat-1",
+    "country": "Algérie",
+    "leader": "Direction ASAL / MPTIC",
+    "email": "alcomsat@mptic.gov.dz",
+    "phone": "+213 21 27 62 82",
+    "websiteUrl": "asal.dz",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-169",
+    "name": "AngoSat - Angola Satellite",
+    "country": "Angola",
+    "leader": "Mário Oliveira (Min. MINTTICS Angola)",
+    "email": "geral@ggpen.gov.ao",
+    "phone": "+244 222 777 312",
+    "websiteUrl": "https://angosat.ao",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-275",
+    "name": "Djibouti Spaceport (en développement)",
+    "country": "Djibouti",
+    "leader": null,
+    "email": "info@djiboutispace.dj",
+    "phone": "+253 21 35 00 00",
+    "websiteUrl": "https://djiboutispace.dj",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-276",
+    "name": "Cairo Space City",
+    "country": "Egypte",
+    "leader": "Prof. Dr. Sherif Sedky (CEO EgSA)",
+    "email": "info@egyptspace.gov.eg",
+    "phone": "+20 2 2288 2770",
+    "websiteUrl": "https://egyptspace.gov.eg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-606",
+    "name": "All Nations University - Space Science Centre",
+    "country": "Ghana",
+    "leader": "Prof. Donkor Ampofo (Recteur ANU)",
+    "email": "info@anu.edu.gh",
+    "phone": "+233 342 293 228",
+    "websiteUrl": "https://www.anu.edu.gh",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-518",
+    "name": "CubeXAfrica",
+    "country": "Ghana",
+    "leader": null,
+    "email": "info@cubexafrica.com",
+    "phone": null,
+    "websiteUrl": "https://cubexafrica.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-556",
+    "name": "Afrispace",
+    "country": "Kenya",
+    "leader": null,
+    "email": "info@afrispace.africa",
+    "phone": null,
+    "websiteUrl": "https://afrispace.africa",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-277",
+    "name": "Astrosat Africa",
+    "country": "Kenya",
+    "leader": "Steve Lee (CEO & Fondateur)",
+    "email": "info@astrosatafrica.com",
+    "phone": null,
+    "websiteUrl": "https://astrosatafrica.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-607",
+    "name": "RCMRD - Regional Centre for Mapping of Resour",
+    "country": "Kenya",
+    "leader": "Dr. Taye Girma Besha (DG) | 20 Etats mem",
+    "email": "info@rcmrd.org",
+    "phone": "+254 20 232 3000",
+    "websiteUrl": "https://www.rcmrd.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-806",
+    "name": "Satlyt (Kenya Office)",
+    "country": "Kenya",
+    "leader": "Rama Afullo (CEO & Fondateur)",
+    "email": "info@satlyt.com",
+    "phone": null,
+    "websiteUrl": "satlyt.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-608",
+    "name": "West Africa Space Technology Association",
+    "country": "Liberia",
+    "leader": null,
+    "email": "info@wasta.africa",
+    "phone": null,
+    "websiteUrl": "https://wasta.africa",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-424",
+    "name": "BizzSpace Technologies",
+    "country": "Malawi",
+    "leader": null,
+    "email": "info@bizzspace.mw",
+    "phone": "+265 1 820 000",
+    "websiteUrl": "https://bizzspace.mw",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-804",
+    "name": "CNRST - Centre National Recherche Spatiale Ma",
+    "country": "Maroc",
+    "leader": "Prof. Lahoucine Mouhsine (DG)",
+    "email": "info@cnrst.ma",
+    "phone": "+212 537 56 96 00",
+    "websiteUrl": "cnrst.ma",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-609",
+    "name": "Centre CRTS - Observatoire Spatial Maroc",
+    "country": "Maroc",
+    "leader": "Mr. Driss El Hadani (Directeur)",
+    "email": "elhadani@crts.gov.ma",
+    "phone": "+212 537 715 448",
+    "websiteUrl": "https://www.crts.gov.ma",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-168",
+    "name": "RASCOM - Regional African Sat. Comm.",
+    "country": "Multilatéral UA",
+    "leader": "Timothy Ashong (DG par intérim)",
+    "email": "infor@rascom.org",
+    "phone": "+225 27 22 44 42 42",
+    "websiteUrl": "https://www.rascom.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-279",
+    "name": "Advanced Space Technology Laboratory - NASRDA",
+    "country": "Nigeria",
+    "leader": "Dr. Matthew Olumide Adepoju (DG NASRDA d",
+    "email": "dg@nasrda.gov.ng",
+    "phone": "+234 9 672 0100",
+    "websiteUrl": "https://nasrda.gov.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-805",
+    "name": "Defence Space Administration Nigeria",
+    "country": "Nigeria",
+    "leader": "Directeur Général DSA",
+    "email": "info@dsa.mil.ng",
+    "phone": "+234 9 000 0000",
+    "websiteUrl": "mod.gov.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-160",
+    "name": "Federal University of Technology Akure - Spac",
+    "country": "Nigeria",
+    "leader": "Prof. Adenike Temidayo Oladiji (Vice-Cha",
+    "email": "info@futa.edu.ng",
+    "phone": "+234 34 230 450",
+    "websiteUrl": "https://futa.edu.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-384",
+    "name": "Letsatsi Space",
+    "country": "Nigeria",
+    "leader": null,
+    "email": "info@letsatsispace.com",
+    "phone": null,
+    "websiteUrl": "https://letsatsispace.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-425",
+    "name": "National Space Research Dev Agency University",
+    "country": "Nigeria",
+    "leader": "Dr. Matthew Olumide Adepoju (DG NASRDA d",
+    "email": "dg@nasrda.gov.ng",
+    "phone": "+234 9 672 0100",
+    "websiteUrl": "https://nasrda.gov.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-158",
+    "name": "NigComSat Ltd",
+    "country": "Nigeria",
+    "leader": "Jane Nkechi Egerton-Idehen (DG NigComSat",
+    "email": "info@nigcomsat.gov.ng",
+    "phone": "+234 9 461 0000",
+    "websiteUrl": "https://www.nigcomsat.gov.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-159",
+    "name": "Space in Africa",
+    "country": "Nigeria",
+    "leader": "Temidayo Isaiah Oniosun (DG/Fondateur)",
+    "email": "info@spaceinafrica.com",
+    "phone": "+234 81 283 5454",
+    "websiteUrl": "https://spaceinafrica.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-557",
+    "name": "StackSpace NG",
+    "country": "Nigeria",
+    "leader": null,
+    "email": "info@stackspace.ng",
+    "phone": null,
+    "websiteUrl": "https://stackspace.ng",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-280",
+    "name": "Makerere University - Space Science",
+    "country": "Ouganda",
+    "leader": "Prof. Barnabas Nawangwe (Vice-Chancelier",
+    "email": "info@mak.ac.ug",
+    "phone": "+256 41 4531 006",
+    "websiteUrl": "https://www.mak.ac.ug",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-519",
+    "name": "Gravity Space Technologies",
+    "country": "Tanzanie",
+    "leader": null,
+    "email": "info@gravityspacetz.com",
+    "phone": null,
+    "websiteUrl": "https://gravityspacetz.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-558",
+    "name": "Nelson Mandela African Inst. Science Technolo",
+    "country": "Tanzanie",
+    "leader": "Prof. Magesa Celestine (Directeur)",
+    "email": "info@nm-aist.ac.tz",
+    "phone": "+255 27 297 8811",
+    "websiteUrl": "https://nm-aist.ac.tz",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-810",
+    "name": "Cairo Satellite Manufacturing Company",
+    "country": "Égypte",
+    "leader": "Prof. Dr. Sherif Sedky (PDG EgSA, superv",
+    "email": "info@egsa.gov.eg",
+    "phone": "+20 2 2613 3000",
+    "websiteUrl": "egsa.gov.eg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-472",
+    "name": "Nile Sat Innovations",
+    "country": "Égypte",
+    "leader": "Mohamed Taher Samy (PDG NileSat)",
+    "email": "info@nilesat.com.eg",
+    "phone": "+20 2 24650000",
+    "websiteUrl": "https://www.nilesat.com.eg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-162",
+    "name": "NileSat",
+    "country": "Égypte",
+    "leader": "Mohamed Taher Samy (PDG) | Nilesat-301 (",
+    "email": "Nilesat@Nilesat.com.eg",
+    "phone": "+20 2 3762 3000",
+    "websiteUrl": "https://www.nilesat.com.eg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-283",
+    "name": "Addis Ababa University - Space Science",
+    "country": "Éthiopie",
+    "leader": "Prof. Abebe Biotik (Président AAU)",
+    "email": "info@aau.edu.et",
+    "phone": "+251 11 123 9740",
+    "websiteUrl": "https://www.aau.edu.et",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-681",
+    "name": "African Space Leadership Institute",
+    "country": "Éthiopie",
+    "leader": null,
+    "email": "info@aslispace.org",
+    "phone": null,
+    "websiteUrl": "https://aslispace.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-683",
+    "name": "Africa-EU Space Partnership Programme",
+    "country": "Global",
+    "leader": "Jutta Urpilainen (Commissaire EU Partena",
+    "email": "intpa-info@ec.europa.eu",
+    "phone": "+32 2 299 11 11",
+    "websiteUrl": "https://international-partnerships.ec.europa.eu/policies/programming/programmes/africa-eu-space-partnership-programme_en",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-417",
+    "name": "Alpine Space Ventures",
+    "country": "Global",
+    "leader": null,
+    "email": "info@alpinespaceinvestments.com",
+    "phone": null,
+    "websiteUrl": "https://alpinespaceinvestments.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-674",
+    "name": "Artemis Accords (NASA coalition)",
+    "country": "Global",
+    "leader": null,
+    "email": "info@nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nasa.gov/artemis-a",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-418",
+    "name": "Balerion Space Ventures",
+    "country": "Global",
+    "leader": null,
+    "email": "info@balerion.vc",
+    "phone": null,
+    "websiteUrl": "https://balerion.vc",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-671",
+    "name": "Bryanston Investment - SpaceTech",
+    "country": "Global",
+    "leader": null,
+    "email": "info@seraphimspacetrust.com",
+    "phone": null,
+    "websiteUrl": "https://bryanston.co.uk",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-601",
+    "name": "CASIS ISS U.S. National Lab",
+    "country": "Global",
+    "leader": null,
+    "email": "info@iss-casis.org",
+    "phone": null,
+    "websiteUrl": "https://www.iss-casis.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-596",
+    "name": "Cambridge Centre Space Science Technology",
+    "country": "Global",
+    "leader": null,
+    "email": "info@cam.ac.uk",
+    "phone": null,
+    "websiteUrl": "https://www.cam.ac.uk/space",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-512",
+    "name": "Charter Space Insurance",
+    "country": "Global",
+    "leader": null,
+    "email": "info@charterspace.com",
+    "phone": null,
+    "websiteUrl": "https://charterspace.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-352",
+    "name": "Committee on Earth Observation Satellites",
+    "country": "Global",
+    "leader": null,
+    "email": "contact@ceos.org",
+    "phone": null,
+    "websiteUrl": "https://ceos.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-687",
+    "name": "E-Space",
+    "country": "Global",
+    "leader": "Greg Wyler (Fondateur & Chairman)",
+    "email": "info@e-space.com",
+    "phone": null,
+    "websiteUrl": "https://e-space.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-353",
+    "name": "EUMETSAT - European Organisation for Meteorol",
+    "country": "Global",
+    "leader": "Phil Evans (Directeur Général)",
+    "email": "ops@eumetsat.int",
+    "phone": "+49 6151 807 7321",
+    "websiteUrl": "https://www.eumetsat.int",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-467",
+    "name": "Earlybird Digital East Fund - Space",
+    "country": "Global",
+    "leader": null,
+    "email": "info@earlybird.com",
+    "phone": null,
+    "websiteUrl": "https://earlybird.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-599",
+    "name": "Eight Roads Ventures Space",
+    "country": "Global",
+    "leader": null,
+    "email": "info@eightroads.com",
+    "phone": null,
+    "websiteUrl": "https://eightroads.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-668",
+    "name": "GIZ - Deutsche Gesellschaft für Entwicklung (",
+    "country": "Global",
+    "leader": "Thorsten Schäfer-Gümbel (DG GIZ)",
+    "email": "press@giz.de",
+    "phone": "+49 6196 79-1107",
+    "websiteUrl": "https://www.giz.de",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-667",
+    "name": "Geoscience Australia",
+    "country": "Global",
+    "leader": null,
+    "email": "media@ga.gov.au",
+    "phone": null,
+    "websiteUrl": "https://www.ga.gov.au",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-669",
+    "name": "Institut des Géosciences de l'Environnement (",
+    "country": "Global",
+    "leader": "Prof. Olivier Gagliardini (Directeur)",
+    "email": "contact@ige-grenoble.fr",
+    "phone": "+33 4 76 82 42 00",
+    "websiteUrl": "https://www.ige-grenoble.fr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-270",
+    "name": "Intelsat SA (acquis SES)",
+    "country": "Global",
+    "leader": "Jean-Philippe Gillet (CEO Intelsat)",
+    "email": "media@intelsat.com",
+    "phone": "+1 202 944 6800",
+    "websiteUrl": "https://www.intelsat.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-469",
+    "name": "International Astronautical Federation",
+    "country": "Global",
+    "leader": "Clay Mowry (PDG IAF)",
+    "email": "info@iafastro.org",
+    "phone": "+33 1 47 23 82 15",
+    "websiteUrl": "https://www.iafastro.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-550",
+    "name": "International Space Science Institute",
+    "country": "Global",
+    "leader": null,
+    "email": "info@issibern.ch",
+    "phone": null,
+    "websiteUrl": "https://www.issibern.ch",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-355",
+    "name": "International Telecommunication Union - Space",
+    "country": "Global",
+    "leader": "Doreen Bogdan-Martin (Secrétaire Général",
+    "email": "info@itu.int",
+    "phone": "+41 22 730 5111",
+    "websiteUrl": "https://www.itu.int",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-551",
+    "name": "LASP - Laboratory for Atmospheric and Space P",
+    "country": "Global",
+    "leader": null,
+    "email": "info@lasp.colorado.edu",
+    "phone": null,
+    "websiteUrl": "https://lasp.colorado.edu",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-468",
+    "name": "Lux Capital",
+    "country": "Global",
+    "leader": "Peter Hébert (Co-fondateur)",
+    "email": "info@luxcapital.com",
+    "phone": null,
+    "websiteUrl": "https://luxcapital.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-351",
+    "name": "NATO Innovation Fund",
+    "country": "Global",
+    "leader": null,
+    "email": "info@natoinnovationfund.com",
+    "phone": null,
+    "websiteUrl": "https://www.natoinnovationfund.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-380",
+    "name": "OPCW Space Cooperation",
+    "country": "Global",
+    "leader": null,
+    "email": "info@opcw.org",
+    "phone": null,
+    "websiteUrl": "https://www.opcw.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-675",
+    "name": "Paris Declaration on Space (2023)",
+    "country": "Global",
+    "leader": null,
+    "email": "info@unoosa.org",
+    "phone": null,
+    "websiteUrl": "https://www.unoosa.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-598",
+    "name": "Planet Labs Europe Office",
+    "country": "Global",
+    "leader": "Will Marshall (CEO & Co-fondateur)",
+    "email": "contact@planet.com",
+    "phone": null,
+    "websiteUrl": "https://www.planet.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-673",
+    "name": "Seraphim Space Camp (Accelerator)",
+    "country": "Global",
+    "leader": null,
+    "email": "info@seraphimspacetrust.com",
+    "phone": null,
+    "websiteUrl": "https://seraphimcapital.co.uk/space-camp",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-419",
+    "name": "Seraphim Space Investment Trust",
+    "country": "Global",
+    "leader": null,
+    "email": "info@seraphimspacetrust.com",
+    "phone": null,
+    "websiteUrl": "https://seraphimspacetrust.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-513",
+    "name": "Sharkaroo Orbital Ventures",
+    "country": "Global",
+    "leader": null,
+    "email": "info@sharkaroo.vc",
+    "phone": null,
+    "websiteUrl": "https://sharkaroo.vc",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-597",
+    "name": "Space Founders CNES",
+    "country": "Global",
+    "leader": null,
+    "email": "info@spacefounders.co",
+    "phone": null,
+    "websiteUrl": "https://spacefounders.co",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-470",
+    "name": "Space Generation Advisory Council",
+    "country": "Global",
+    "leader": null,
+    "email": "info@spacegeneration.org",
+    "phone": null,
+    "websiteUrl": "https://spacegeneration.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-602",
+    "name": "Space for Climate Observatory",
+    "country": "Global",
+    "leader": null,
+    "email": "info@spaceclimateobservatory.org",
+    "phone": null,
+    "websiteUrl": "https://www.spaceclimateobservatory.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-514",
+    "name": "SpaceFund",
+    "country": "Global",
+    "leader": "Rick Tumlinson (Co-fondateur)",
+    "email": "info@spacefund.com",
+    "phone": null,
+    "websiteUrl": "https://spacefund.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-515",
+    "name": "SpaceTec Capital Partners",
+    "country": "Global",
+    "leader": null,
+    "email": "info@spacetec-capital.com",
+    "phone": null,
+    "websiteUrl": "https://spacetec-capital.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-516",
+    "name": "Threshold Ventures (ex-DFJ)",
+    "country": "Global",
+    "leader": null,
+    "email": "info@threshold.vc",
+    "phone": null,
+    "websiteUrl": "https://threshold.vc",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-600",
+    "name": "Tikehau Capital Space Invest",
+    "country": "Global",
+    "leader": null,
+    "email": "info@tikehaucapital.com",
+    "phone": null,
+    "websiteUrl": "https://tikehaucapital.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-552",
+    "name": "UN-SPIDER - UN Platform for Space & Disaster",
+    "country": "Global",
+    "leader": null,
+    "email": "info@un-spider.org",
+    "phone": null,
+    "websiteUrl": "https://www.un-spider.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-267",
+    "name": "UNOOSA - UN Office for Outer Space",
+    "country": "Global",
+    "leader": "Aarti Holla-Maini (Directrice UNOOSA)",
+    "email": "oosa@un.org",
+    "phone": "+43 1 26060 0",
+    "websiteUrl": "https://www.unoosa.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-420",
+    "name": "US-International Space Station Programme",
+    "country": "Global",
+    "leader": null,
+    "email": "info@nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nasa.gov/international-space-station",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-672",
+    "name": "VC Mercia Asset Management - Space",
+    "country": "Global",
+    "leader": "Dr. Mark Payton (CEO & Managing Partner)",
+    "email": "info@mercia.co.uk",
+    "phone": "+44 121 710 5400",
+    "websiteUrl": "https://www.mercia.co.uk",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-271",
+    "name": "Viasat Inc.",
+    "country": "Global",
+    "leader": "Mark Dankberg (CEO Viasat)",
+    "email": "media@viasat.com",
+    "phone": "+1 760 476 2200",
+    "websiteUrl": "https://www.viasat.com",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-554",
+    "name": "World Meteorological Organization - Space Pro",
+    "country": "Global",
+    "leader": "Celeste Saulo (Secrétaire Générale WMO)",
+    "email": "info@wmo.int",
+    "phone": "+41 22 730 8111",
+    "websiteUrl": "https://www.wmo.int/pages/prog/sat/",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-670",
+    "name": "World Resources Institute - Satellite Applica",
+    "country": "Global",
+    "leader": "Ani Dasgupta (CEO & Président WRI)",
+    "email": "info@wri.org",
+    "phone": "+1 202 729 7600",
+    "websiteUrl": "https://www.wri.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-421",
+    "name": "XPRIZE Foundation",
+    "country": "Global",
+    "leader": "Anousheh Ansari (CEO XPRIZE)",
+    "email": "info@xprize.org",
+    "phone": "+1 310 309 3774",
+    "websiteUrl": "https://www.xprize.org",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-760",
+    "name": "DLR - Deutsches Zentrum für Luft- und Raumfah",
+    "country": "Allemagne",
+    "leader": "Prof. Dr.-Ing. Stefan Leible (PDG)",
+    "email": "contact@dlr.de",
+    "phone": "+49 2203 601 0",
+    "websiteUrl": "dlr.de",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-792",
+    "name": "Saudi Space Agency",
+    "country": "Arabie Saoudite",
+    "leader": "Dr Mohammed Al-Tamimi (PDG)",
+    "email": "info@saudispace.gov.sa",
+    "phone": "+966 11 000 0000",
+    "websiteUrl": "saudispace.gov.sa",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-721",
+    "name": "Saudi Space Commission",
+    "country": "Arabie Saoudite",
+    "leader": null,
+    "email": "mailto:media@viasat.com",
+    "phone": null,
+    "websiteUrl": "https://www.saudispace.gov.sa",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-719",
+    "name": "Comision Nacional de Actividades Espaciales",
+    "country": "Argentine",
+    "leader": null,
+    "email": "internacional@conae.gov.ar",
+    "phone": null,
+    "websiteUrl": "https://www.argentina.gob.ar/ciencia/conae",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-770",
+    "name": "Australian Space Agency",
+    "country": "Australie",
+    "leader": "Enrico Palermo (Directeur Général)",
+    "email": "info@space.gov.au",
+    "phone": "+61 2 6213 6000",
+    "websiteUrl": "space.gov.au",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-287",
+    "name": "Austrian Space Agency",
+    "country": "Autriche",
+    "leader": "Dr. Andreas Geisler (Chef ALR/FFG)",
+    "email": "andreas.geisler@ffg.at",
+    "phone": "+43 5 7755 3001",
+    "websiteUrl": "https://www.austrian-space.at",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-359",
+    "name": "Austrian Space Agency",
+    "country": "Autriche",
+    "leader": "Dr. Andreas Geisler (Chef ALR/FFG)",
+    "email": "andreas.geisler@ffg.at",
+    "phone": "+43 5 7755 3001",
+    "websiteUrl": "https://www.austrian-space.at",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-450",
+    "name": "SPARRSO - Bangladesh Space Research",
+    "country": "Bangladesh",
+    "leader": null,
+    "email": "info@sparrso.gov.bd",
+    "phone": null,
+    "websiteUrl": "https://sparrso.gov.bd",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-030",
+    "name": "Agência Espacial Brasileira",
+    "country": "Brésil",
+    "leader": "Carlos Augusto Teixeira de Moura (Présid",
+    "email": "info@aeb.gov.br",
+    "phone": "+55 61 2033 7070",
+    "websiteUrl": "https://www.gov.br/aeb",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-520",
+    "name": "Bulgarian Space Research Institute - BASI",
+    "country": "Bulgarie",
+    "leader": "Prof. Peter Getsov (Directeur)",
+    "email": "info@space.bas.bg",
+    "phone": "+359 2 979 3400",
+    "websiteUrl": "https://www.space.bas.bg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-239",
+    "name": "Canadian Space Agency",
+    "country": "Canada",
+    "leader": "Lisa Campbell (Présidente)",
+    "email": "asc.csa@canada.ca",
+    "phone": "+1 450 926 4800",
+    "websiteUrl": "https://www.asc-csa.gc.ca",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-007",
+    "name": "China National Space Administration",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@cnsa.gov.cn",
+    "phone": "+86 10 6836 8001",
+    "websiteUrl": "http://www.cnsa.gov.cn",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-443",
+    "name": "Agencia Espacial de Colombia",
+    "country": "Colombie",
+    "leader": null,
+    "email": "info@aec.gov.co",
+    "phone": null,
+    "websiteUrl": "https://aec.gov.co",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-780",
+    "name": "KASA - Korea AeroSpace Administration",
+    "country": "Corée du Sud",
+    "leader": "Yoon Young-bin (Administrateur)",
+    "email": "info@kasa.go.kr",
+    "phone": "+82 55 000 0000",
+    "websiteUrl": "kasa.go.kr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-685",
+    "name": "Agence Spatiale du Costa Rica",
+    "country": "Costa Rica",
+    "leader": "Gustavo Mata Vega (Ministre MICITT, tute",
+    "email": "info@ace.go.cr",
+    "phone": "+506 2539 2900",
+    "websiteUrl": "https://ace.go.cr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-521",
+    "name": "Adriatic Aerospace Association - CROSA",
+    "country": "Croatie",
+    "leader": null,
+    "email": "info@adriatic-aerospace.hr",
+    "phone": "+385 1 6165 111",
+    "websiteUrl": "https://adriatic-aerospace.hr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-387",
+    "name": "Technical University of Denmark DTU Space",
+    "country": "Danemark",
+    "leader": null,
+    "email": "info@space.dtu.dk",
+    "phone": null,
+    "websiteUrl": "https://www.space.dtu.dk",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-410",
+    "name": "UAE Space Agency",
+    "country": "EAU",
+    "leader": "Salem Butti Salem Al Qubaisi (DG)",
+    "email": "info@space.gov.ae",
+    "phone": "+971 2 674 8444",
+    "websiteUrl": "https://www.space.gov.ae",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-198",
+    "name": "Centro para el Desarrollo Tecnológico Industr",
+    "country": "Espagne",
+    "leader": null,
+    "email": "info@cdti.es",
+    "phone": null,
+    "websiteUrl": "https://www.cdti.es",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-021",
+    "name": "Centre National d'Études Spatiales",
+    "country": "France",
+    "leader": "François Jacq (PDG depuis mai 2025) - Ca",
+    "email": "pierre.trefouret@cnes.fr",
+    "phone": "+33 1 44 76 75 00",
+    "websiteUrl": "https://cnes.fr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-209",
+    "name": "Hellenic Space Center",
+    "country": "Grèce",
+    "leader": null,
+    "email": "contact@hsc.gov.gr",
+    "phone": null,
+    "websiteUrl": "https://hsc.gov.gr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-529",
+    "name": "Agencia Espacial de Honduras - en constitutio",
+    "country": "Honduras",
+    "leader": null,
+    "email": "mailto:info@ablspacesystems.com",
+    "phone": null,
+    "websiteUrl": "https://www.eficiencia.gob.hn/espacio",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-004",
+    "name": "Indian Space Research Organisation",
+    "country": "Inde",
+    "leader": "Dr V. Narayanan (Chairman depuis 13 jan.",
+    "email": "dos@isro.gov.in",
+    "phone": "+91 80 2217 2714",
+    "websiteUrl": "https://www.isro.gov.in",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-454",
+    "name": "BRIN - National Research Innovation Agency",
+    "country": "Indonésie",
+    "leader": "Prof. Dr. Laksana Tri Handoko (Chef BRIN",
+    "email": "info@brin.go.id",
+    "phone": "+62 21 316 9010",
+    "websiteUrl": "https://brin.go.id",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-524",
+    "name": "Réaltaí na Éireann - Irish Space Agency",
+    "country": "Irlande",
+    "leader": null,
+    "email": "enterprise@gov.ie",
+    "phone": null,
+    "websiteUrl": "https://enterprise.gov.ie/en/What-We-Do/Science-Technology-Innovation/Space/",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-734",
+    "name": "Israel Space Agency",
+    "country": "Israël",
+    "leader": "Brig. Gen. Uri Oron (DG) - Dan Blumberg",
+    "email": "mailto:info@xprize.org",
+    "phone": null,
+    "websiteUrl": "https://www.space.gov.il",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-023",
+    "name": "Agenzia Spaziale Italiana",
+    "country": "Italie",
+    "leader": "Teodoro Valente (Président)",
+    "email": "info@asi.it",
+    "phone": "+39 06 8567 1",
+    "websiteUrl": "https://www.asi.it",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-008",
+    "name": "Japan Aerospace Exploration Agency",
+    "country": "Japon",
+    "leader": "Hiroshi Yamakawa (Président JAXA)",
+    "email": "inquiry@jaxa.jp",
+    "phone": "+81 50 3362 6747",
+    "websiteUrl": "https://global.jaxa.jp",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-414",
+    "name": "Kuwait Space Agency",
+    "country": "Koweït",
+    "leader": null,
+    "email": "info@ksa.gov.kw",
+    "phone": null,
+    "websiteUrl": "https://www.ksa.gov.kw",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-391",
+    "name": "Luxembourg Space Agency",
+    "country": "Luxembourg",
+    "leader": "Marc Serres (Directeur LSA)",
+    "email": "info@space-agency.lu",
+    "phone": "+352 20 202 701",
+    "websiteUrl": "https://space-agency.lu",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-457",
+    "name": "Malaysia Space Agency",
+    "country": "Malaisie",
+    "leader": null,
+    "email": "info@mysa.gov.my",
+    "phone": null,
+    "websiteUrl": "https://mysa.gov.my",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-308",
+    "name": "Agencia Espacial Mexicana",
+    "country": "Mexique",
+    "leader": "Dr. Salvador Landeros Ayala (Directeur G",
+    "email": "contacto@aem.gob.mx",
+    "phone": "+52 56 5297 8421",
+    "websiteUrl": "https://www.gob.mx/aem",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-545",
+    "name": "Mongolian National Space Agency",
+    "country": "Mongolie",
+    "leader": null,
+    "email": "info@mnsa.gov.mn",
+    "phone": null,
+    "websiteUrl": "https://mnsa.gov.mn",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-392",
+    "name": "Norwegian Space Agency",
+    "country": "Norvège",
+    "leader": null,
+    "email": "info@romsenter.no",
+    "phone": "+47 22 51 18 00",
+    "websiteUrl": "https://www.romsenter.no",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-416",
+    "name": "New Zealand Space Agency",
+    "country": "Nouvelle-Zélande",
+    "leader": null,
+    "email": "info@mbie.govt.nz",
+    "phone": null,
+    "websiteUrl": "https://www.mbie.govt.nz/space",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-415",
+    "name": "Oman Space Agency",
+    "country": "Oman",
+    "leader": null,
+    "email": "info@osa.gov.om",
+    "phone": null,
+    "websiteUrl": "https://www.osa.gov.om",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-718",
+    "name": "Space & Upper Atmosphere Research Commission",
+    "country": "Pakistan",
+    "leader": null,
+    "email": "am.pr@suparco.gov.pk",
+    "phone": null,
+    "websiteUrl": "https://suparco.gov.pk",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-393",
+    "name": "Netherlands Space Office",
+    "country": "Pays-Bas",
+    "leader": null,
+    "email": "info@spaceoffice.nl",
+    "phone": null,
+    "websiteUrl": "https://www.spaceoffice.nl",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-459",
+    "name": "Philippine Space Agency",
+    "country": "Philippines",
+    "leader": "Joel Joseph Marciano Jr. (DG PhilSA)",
+    "email": "info@philsa.gov.ph",
+    "phone": null,
+    "websiteUrl": "https://philsa.gov.ph",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-204",
+    "name": "Polish Space Agency",
+    "country": "Pologne",
+    "leader": "Dr. Grzegorz Wrochna (Président)",
+    "email": "info@polsa.gov.pl",
+    "phone": "+48 22 539 7100",
+    "websiteUrl": "https://polsa.gov.pl",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-346",
+    "name": "Qatar Space Agency",
+    "country": "Qatar",
+    "leader": null,
+    "email": "info@qsa.gov.qa",
+    "phone": null,
+    "websiteUrl": "https://www.qsa.gov.qa",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-207",
+    "name": "Romanian Space Agency",
+    "country": "Roumanie",
+    "leader": null,
+    "email": "office@rosa.ro",
+    "phone": "+40 21 226 5680",
+    "websiteUrl": "https://rosa.ro",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-024",
+    "name": "UK Space Agency",
+    "country": "Royaume-Uni",
+    "leader": "Dr. Paul Bate (CEO)",
+    "email": "info@ukspaceagency.gov.uk",
+    "phone": "+44 1793 418 000",
+    "websiteUrl": "https://www.gov.uk/ukspace",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-009",
+    "name": "Roscosmos State Corporation",
+    "country": "Russie",
+    "leader": "Dmitry Bakanov (DG depuis 6 fev.2025, no",
+    "email": "info@roscosmos.ru",
+    "phone": "+7 495 631 9000",
+    "websiteUrl": "https://www.roscosmos.ru",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-546",
+    "name": "National Space Agency of Singapore",
+    "country": "Singapour",
+    "leader": "Ngiam Le Na (CEO & Chief Executive NSAS)",
+    "email": "contact@space.gov.sg",
+    "phone": "+65 6325 5632",
+    "websiteUrl": "https://www.space.gov.sg",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-528",
+    "name": "Slovak Space Office",
+    "country": "Slovaquie",
+    "leader": null,
+    "email": "info@vup.sk",
+    "phone": null,
+    "websiteUrl": "https://www.vup.sk",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-790",
+    "name": "SNSA - Swedish National Space Agency",
+    "country": "Suède",
+    "leader": "Anna Rathsman (DG)",
+    "email": "info@rymdstyrelsen.se",
+    "phone": "+46 8 627 6480",
+    "websiteUrl": "rymdstyrelsen.se",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-460",
+    "name": "GISTDA - Thailand Space Agency",
+    "country": "Thaïlande",
+    "leader": null,
+    "email": "info@gistda.or.th",
+    "phone": null,
+    "websiteUrl": "https://gistda.or.th",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-549",
+    "name": "Space Technology Development Agency Thailand",
+    "country": "Thaïlande",
+    "leader": null,
+    "email": "mailto:info@stc.com.sa",
+    "phone": null,
+    "websiteUrl": "https://gistda.or.th",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-029",
+    "name": "Turkish Space Agency",
+    "country": "Turquie",
+    "leader": "Yıldırım Bayraktar (Président TUA)",
+    "email": "info@tua.gov.tr",
+    "phone": null,
+    "websiteUrl": "https://tua.gov.tr",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-530",
+    "name": "Agencia Espacial Uruguaya - en constitution",
+    "country": "Uruguay",
+    "leader": null,
+    "email": "mailto:media@anduril.com",
+    "phone": null,
+    "websiteUrl": "https://www.presidencia.gub.uy/espacio",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-461",
+    "name": "Vietnam National Space Center - VAST",
+    "country": "Vietnam",
+    "leader": null,
+    "email": "info@vnsc.org.vn",
+    "phone": null,
+    "websiteUrl": "https://vnsc.org.vn",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-026",
+    "name": "Mohammed Bin Rashid Space Centre",
+    "country": "Émirats Arabes Unis",
+    "leader": "Salem Butti Salem Al Qubaisi (DG MBRSC)",
+    "email": "info@mbrsc.ae",
+    "phone": "+971 4 447 5000",
+    "websiteUrl": "https://www.mbrsc.ae",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-686",
+    "name": "Agence Civile Spatiale Équatorienne",
+    "country": "Équateur",
+    "leader": "Ronnie Nader Portilla (Cosmonaute et Dir",
+    "email": "info@exa.ec",
+    "phone": "+593 4 228 0990",
+    "websiteUrl": "https://www.exa.ec",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-006",
+    "name": "National Aeronautics and Space Administration",
+    "country": "États-Unis",
+    "leader": "Jared Isaacman (15ème administrateur, co",
+    "email": "hq-media@mail.nasa.gov",
+    "phone": "+1 202 358 0001",
+    "websiteUrl": "https://www.nasa.gov",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-361",
+    "name": "National Reconnaissance Office",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@nro.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nro.gov",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-568",
+    "name": "Space Development Agency",
+    "country": "États-Unis",
+    "leader": "Derek Tournear (Directeur)",
+    "email": "media@sda.mil",
+    "phone": null,
+    "websiteUrl": "https://www.sda.mil",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-362",
+    "name": "US Space Force",
+    "country": "États-Unis",
+    "leader": "General B. Chance Saltzman (Chef)",
+    "email": "media@spaceforce.mil",
+    "phone": "+1 844 724 7434",
+    "websiteUrl": "https://www.spaceforce.mil",
+    "priority": "B"
+  },
+  {
+    "externalRef": "SP-427",
+    "name": "Airbus Defence Space Ottobrunn",
+    "country": "Allemagne",
+    "leader": "Martin Agüera (Head Comm. Airbus D&S)",
+    "email": "martin.aguera@airbus.com",
+    "phone": null,
+    "websiteUrl": "https://www.airbus.com/en/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-182",
+    "name": "Atmos Space Cargo",
+    "country": "Allemagne",
+    "leader": "Marta Oliveira (CEO & Co-fondatrice)",
+    "email": "info@atmos-space-cargo.com",
+    "phone": null,
+    "websiteUrl": "https://atmos-space-cargo.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-188",
+    "name": "BlackSky Technology",
+    "country": "Allemagne",
+    "leader": "Brian E. O'Toole (CEO)",
+    "email": "info@blacksky.com",
+    "phone": "+1 571 537 0000",
+    "websiteUrl": "https://www.blacksky.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-184",
+    "name": "Constellr GmbH",
+    "country": "Allemagne",
+    "leader": "Marc Heppener (CEO)",
+    "email": "info@constellr.com",
+    "phone": null,
+    "websiteUrl": "https://www.constellr.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-613",
+    "name": "DLR Institut für Antriebstechnik",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "info@dlr.de",
+    "phone": null,
+    "websiteUrl": "https://www.dlr.de/at",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-429",
+    "name": "ESA ESOC - European Space Operations Centre",
+    "country": "Allemagne",
+    "leader": "Frank Zimmermann (Dir. ESOC)",
+    "email": "media@esa.int",
+    "phone": "+49 6151 902 0",
+    "websiteUrl": "https://www.esa.int/esoc",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-284",
+    "name": "GATE Space GmbH",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "info@gatespace.eu",
+    "phone": null,
+    "websiteUrl": "https://gatespace.eu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-614",
+    "name": "HPS GmbH - High Performance Space Structure",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "info@hps-gmbh.com",
+    "phone": null,
+    "websiteUrl": "https://www.hps-gmbh.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-285",
+    "name": "HyImpulse Technologies GmbH",
+    "country": "Allemagne",
+    "leader": "Stefan Schlechtriem (CEO & Fondateur)",
+    "email": "info@hyimpulse.de",
+    "phone": null,
+    "websiteUrl": "https://www.hyimpulse.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-559",
+    "name": "Isar Aerospace Spectrum orbital",
+    "country": "Allemagne",
+    "leader": "Daniel Metzler (CEO Isar Aerospace)",
+    "email": "events@isaraerospace.com",
+    "phone": null,
+    "websiteUrl": "https://www.isaraerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-044",
+    "name": "Isar Aerospace Technologies",
+    "country": "Allemagne",
+    "leader": "Daniel Metzler (CEO & Co-fondateur)",
+    "email": "events@isaraerospace.com",
+    "phone": "+49 89 21093100",
+    "websiteUrl": "https://www.isaraerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-386",
+    "name": "K2 Space",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "info@k2space.co",
+    "phone": null,
+    "websiteUrl": "https://www.k2space.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-286",
+    "name": "MAGICS Technologies",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "info@magics.tech",
+    "phone": null,
+    "websiteUrl": "https://magics.tech",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-762",
+    "name": "MT Aerospace AG",
+    "country": "Allemagne",
+    "leader": "Arnd Wöbbeking (PDG)",
+    "email": "contact@mt-aerospace.de",
+    "phone": "+49 821 5057 0",
+    "websiteUrl": "mt-aerospace.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-187",
+    "name": "OHB SE",
+    "country": "Allemagne",
+    "leader": "Marco Fuchs (CEO)",
+    "email": "info@ohb.de",
+    "phone": "+49 421 2020 8",
+    "websiteUrl": "https://www.ohb.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-428",
+    "name": "OHB System AG Bremen",
+    "country": "Allemagne",
+    "leader": "Marco Fuchs (CEO OHB)",
+    "email": "info@ohb-system.de",
+    "phone": null,
+    "websiteUrl": "https://www.ohb-system.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-186",
+    "name": "Reflex Aerospace",
+    "country": "Allemagne",
+    "leader": "Sven Taubert (CEO & Co-fondateur)",
+    "email": "info@reflex.aero",
+    "phone": null,
+    "websiteUrl": "https://reflex.aero",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-185",
+    "name": "Rocket Factory Augsburg",
+    "country": "Allemagne",
+    "leader": "Stefan Brieschenk (CEO)",
+    "email": "info@rocketfactory-augsburg.de",
+    "phone": "+49 821 450 695-0",
+    "websiteUrl": "https://www.rocketfactory-augsburg.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-615",
+    "name": "Technical University of Munich - Aerospace",
+    "country": "Allemagne",
+    "leader": null,
+    "email": "contact@tum.de",
+    "phone": null,
+    "websiteUrl": "https://www.tum.de/en/about-tum/schools/school-of-engineering",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-761",
+    "name": "Tesat-Spacecom GmbH",
+    "country": "Allemagne",
+    "leader": "Dr. Daniel Sommer (PDG)",
+    "email": "info@tesat.de",
+    "phone": "+49 7191 0",
+    "websiteUrl": "tesat.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-183",
+    "name": "Vyoma GmbH",
+    "country": "Allemagne",
+    "leader": "Dr. Luc Bernard (CEO & Co-fondateur)",
+    "email": "contact@vyoma.space",
+    "phone": null,
+    "websiteUrl": "https://www.vyoma.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-474",
+    "name": "Yuri GmbH",
+    "country": "Allemagne",
+    "leader": "Maria Birlem (CEO & Co-fondatrice)",
+    "email": "hello@yurigravity.com",
+    "phone": "+49 7542 5084954",
+    "websiteUrl": "https://yurigravity.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-763",
+    "name": "ZARM - Centre de microgravité Brême",
+    "country": "Allemagne",
+    "leader": "Prof. Dr. Marc Avila (Directeur)",
+    "email": "zarm@zarm.uni-bremen.de",
+    "phone": "+49 421 218 57800",
+    "websiteUrl": "zarm.uni-bremen.de",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-688",
+    "name": "Blackshark.ai",
+    "country": "Autriche",
+    "leader": "Michael Putz (CEO & Co-fondateur)",
+    "email": "info@blackshark.ai",
+    "phone": "+43 316 123 456",
+    "websiteUrl": "https://www.blackshark.ai",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-202",
+    "name": "Aerospacelab",
+    "country": "Belgique",
+    "leader": "George Matte (CEO & Fondateur)",
+    "email": "contact@aerospacelab.be",
+    "phone": "+32 10 88 06 60",
+    "websiteUrl": "https://www.aerospacelab.be",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-288",
+    "name": "Space Application Services",
+    "country": "Belgique",
+    "leader": null,
+    "email": "info@spaceapplications.com",
+    "phone": null,
+    "websiteUrl": "https://www.spaceapplications.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-617",
+    "name": "UCLouvain - Centre for Space Research",
+    "country": "Belgique",
+    "leader": null,
+    "email": "contact@uclouvain.be",
+    "phone": null,
+    "websiteUrl": "https://uclouvain.be/fr/instituts-recherche/elic/csr.html",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-213",
+    "name": "EnduroSat AD",
+    "country": "Bulgarie",
+    "leader": "Raycho Raychev (CEO & Fondateur)",
+    "email": "info@endurosat.com",
+    "phone": "+359 2 850 1601",
+    "websiteUrl": "https://www.endurosat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-618",
+    "name": "GomSpace A/S",
+    "country": "Danemark",
+    "leader": "Niels Buus (PDG GomSpace)",
+    "email": "info@gomspace.com",
+    "phone": null,
+    "websiteUrl": "https://gomspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-430",
+    "name": "Andalusia Aerospace Cluster",
+    "country": "Espagne",
+    "leader": null,
+    "email": "info@aerocas.es",
+    "phone": null,
+    "websiteUrl": "https://www.aerocas.es",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-619",
+    "name": "Fossa Systems",
+    "country": "Espagne",
+    "leader": "Julián Fernández (CEO & Co-fondateur)",
+    "email": "info@fossa.systems",
+    "phone": null,
+    "websiteUrl": "https://fossa.systems",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-431",
+    "name": "GMV Spain",
+    "country": "Espagne",
+    "leader": "Jesús Garzón (CEO & Président)",
+    "email": "info@gmv.com",
+    "phone": "+34 91 807 2100",
+    "websiteUrl": "https://www.gmv.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-289",
+    "name": "Halo Space",
+    "country": "Espagne",
+    "leader": "Carlos Mira (CEO & Co-fondateur)",
+    "email": "info@halo.space",
+    "phone": null,
+    "websiteUrl": "https://halo.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-769",
+    "name": "Hispasat S.A.",
+    "country": "Espagne",
+    "leader": "Carlos Espinós (CEO)",
+    "email": "info@hispasat.com",
+    "phone": "+34 91 710 6300",
+    "websiteUrl": "hispasat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-767",
+    "name": "Indra Sistemas - Space Division",
+    "country": "Espagne",
+    "leader": "Marc Murtra (CEO Indra)",
+    "email": "space@indra.es",
+    "phone": "+34 91 396 7000",
+    "websiteUrl": "indra.es",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-045",
+    "name": "PLD Space S.L.",
+    "country": "Espagne",
+    "leader": "Raúl Verdú (CEO & Fondateur)",
+    "email": "info@pldspace.com",
+    "phone": null,
+    "websiteUrl": "https://pldspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-768",
+    "name": "SENER Aerospace",
+    "country": "Espagne",
+    "leader": "Jorge Unda (PDG)",
+    "email": "space@sener.es",
+    "phone": "+34 94 421 6600",
+    "websiteUrl": "sener.es",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-199",
+    "name": "Sateliot",
+    "country": "Espagne",
+    "leader": "Jaume Sanpera (CEO & Co-fondateur)",
+    "email": "info@sateliot.space",
+    "phone": null,
+    "websiteUrl": "https://sateliot.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-041",
+    "name": "ICEYE Oy",
+    "country": "Finlande",
+    "leader": "Rafal Modrzewski (CEO & Co-fondateur) -",
+    "email": "rafal.modrzewski@iceye.com",
+    "phone": "+358 20 730 8500",
+    "websiteUrl": "https://www.iceye.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-290",
+    "name": "Satellogic Europe (Reaktor Space Lab)",
+    "country": "Finlande",
+    "leader": null,
+    "email": "info@reaktorspace.com",
+    "phone": null,
+    "websiteUrl": "https://reaktorspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-003",
+    "name": "Airbus Defence and Space",
+    "country": "France",
+    "leader": "Martin Agüera (Head Comm. D&S) - Tél. +4",
+    "email": "martin.aguera@airbus.com",
+    "phone": "+49 89 6000-0",
+    "websiteUrl": "https://www.airbus.com/en/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-750",
+    "name": "Aldoria",
+    "country": "France",
+    "leader": "Romain Lucken (CEO & Co-fondateur)",
+    "email": "contact@aldoria.com",
+    "phone": "+33 5 00 00 00 00",
+    "websiteUrl": "aldoria.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-291",
+    "name": "Anywaves",
+    "country": "France",
+    "leader": "Nicolas Capet (CEO & Co-fondateur)",
+    "email": "info@anywaves.eu",
+    "phone": null,
+    "websiteUrl": "https://anywaves.eu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-011",
+    "name": "ArianeGroup",
+    "country": "France",
+    "leader": "Christophe Bruneau (CEO depuis 1er avr.",
+    "email": "press@ariane.group",
+    "phone": "+33 1 70 93 61 00",
+    "websiteUrl": "https://www.ariane.group",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-560",
+    "name": "Arianespace",
+    "country": "France",
+    "leader": "Stéphane Israël (PDG Arianespace)",
+    "email": "info@arianespace.com",
+    "phone": "+33 1 60 87 60 00",
+    "websiteUrl": "https://www.arianespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-181",
+    "name": "BIC CNES",
+    "country": "France",
+    "leader": null,
+    "email": "contact@bic.cnes.fr",
+    "phone": null,
+    "websiteUrl": "https://bic.cnes.fr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-561",
+    "name": "Dark (intercepteur orbital)",
+    "country": "France",
+    "leader": null,
+    "email": "info@dark-space.co",
+    "phone": null,
+    "websiteUrl": "https://www.dark-space.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-001",
+    "name": "European Space Agency",
+    "country": "France",
+    "leader": "Josef Aschbacher (DG) - Secrétariat: sab",
+    "email": "josef.aschbacher@esa.int",
+    "phone": "+33 1 53 69 76 54",
+    "websiteUrl": "https://www.esa.int",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-020",
+    "name": "Eutelsat Communications",
+    "country": "France",
+    "leader": "Joanna Darlington (Dir. Comm. & Relation",
+    "email": "jdarlington@eutelsat.com",
+    "phone": "+33 1 53 98 47 00",
+    "websiteUrl": "https://www.eutelsat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-179",
+    "name": "Exotrail",
+    "country": "France",
+    "leader": "David Henri (CEO & Co-fondateur)",
+    "email": "contact@exotrail.com",
+    "phone": null,
+    "websiteUrl": "https://exotrail.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-747",
+    "name": "HyPrSpace",
+    "country": "France",
+    "leader": "Pierre-Alexis Mayer (CEO & Co-fondateur)",
+    "email": "contact@hyprspace.com",
+    "phone": "+33 5 57 00 00 00",
+    "websiteUrl": "hyprspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-621",
+    "name": "ISAE-SUPAERO",
+    "country": "France",
+    "leader": "Olivier Lesbre (Directeur)",
+    "email": "info@isae-supaero.fr",
+    "phone": null,
+    "websiteUrl": "https://www.isae-supaero.fr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-177",
+    "name": "Infinite Orbits",
+    "country": "France",
+    "leader": "Adrien Desille (CEO & Co-fondateur)",
+    "email": "contact@infiniteorbits.io",
+    "phone": null,
+    "websiteUrl": "https://www.infiniteorbits.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-180",
+    "name": "Kayrros",
+    "country": "France",
+    "leader": "Antoine Rostand (CEO & Co-fondateur)",
+    "email": "contact@kayrros.com",
+    "phone": null,
+    "websiteUrl": "https://kayrros.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-178",
+    "name": "Kinéis",
+    "country": "France",
+    "leader": "Alexandre Tisserant (CEO)",
+    "email": "contact@kineis.com",
+    "phone": null,
+    "websiteUrl": "https://www.kineis.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-175",
+    "name": "Latitude",
+    "country": "France",
+    "leader": "Stanislas Maximin (CEO & Co-fondateur)",
+    "email": "contact@latitude.eu",
+    "phone": null,
+    "websiteUrl": "https://latitude.eu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-749",
+    "name": "Loft Orbital Solutions",
+    "country": "France",
+    "leader": "Pierre-Damien Vaujour (CEO & Co-fondateu",
+    "email": "info@loftorbital.com",
+    "phone": null,
+    "websiteUrl": "loftorbital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-746",
+    "name": "Look Up Space",
+    "country": "France",
+    "leader": "Christophe Honvault (CEO)",
+    "email": "contact@lookupspace.com",
+    "phone": "+33 5 00 00 00 00",
+    "websiteUrl": "lookupspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-176",
+    "name": "MaiaSpace",
+    "country": "France",
+    "leader": "Emilie Guignard (CEO)",
+    "email": "contact@maiaspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.maiaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-620",
+    "name": "ONERA - Office National Études Recherches Aér",
+    "country": "France",
+    "leader": null,
+    "email": "info@onera.fr",
+    "phone": null,
+    "websiteUrl": "https://www.onera.fr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-477",
+    "name": "PLANETES Technologies",
+    "country": "France",
+    "leader": null,
+    "email": "mailto:contact@toulouse-metropole.fr",
+    "phone": null,
+    "websiteUrl": "https://planetes-space.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-745",
+    "name": "Preligens (ex-EarthCube)",
+    "country": "France",
+    "leader": "Dr. Guy-Philippe Goldstein (co-fondateur",
+    "email": "contact@preligens.com",
+    "phone": "+33 1 00 00 00 00",
+    "websiteUrl": "preligens.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-752",
+    "name": "Prométhée Earth Intelligence (France)",
+    "country": "France",
+    "leader": "Olivier Piepsz (PDG & Fondateur)",
+    "email": "contact@promethee.earth",
+    "phone": "+33 1 00 00 00 00",
+    "websiteUrl": "promethee.earth",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-522",
+    "name": "Safran - Space Propulsion",
+    "country": "France",
+    "leader": "Olivier Andriès (CEO Safran)",
+    "email": "info@safran-group.com",
+    "phone": "+33 1 40 60 80 80",
+    "websiteUrl": "https://www.safran-group.com/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-751",
+    "name": "Sirius Space Services",
+    "country": "France",
+    "leader": "Antoine Fourcade (CEO & Fondateur)",
+    "email": "contact@siriusspace.com",
+    "phone": "+33 1 00 00 00 00",
+    "websiteUrl": "siriusspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-562",
+    "name": "Skynopy",
+    "country": "France",
+    "leader": null,
+    "email": "info@skynopy.com",
+    "phone": null,
+    "websiteUrl": "https://www.skynopy.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-748",
+    "name": "Space Cargo Unlimited",
+    "country": "France",
+    "leader": "Nicolas Gaume (PDG & Co-fondateur)",
+    "email": "info@spacecargo.lu",
+    "phone": "+352 00 00 00 00",
+    "websiteUrl": "spacecargo.lu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-010",
+    "name": "Thales Alenia Space",
+    "country": "France",
+    "leader": "Massimo Comparini (CEO)",
+    "email": "spacebusinesscatalyst@thalesaleniaspac",
+    "phone": "+33 4 92 92 70 00",
+    "websiteUrl": "https://www.thalesaleniaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-523",
+    "name": "Thales Group - Space Division",
+    "country": "France",
+    "leader": "Patrice Caine (PDG Thales)",
+    "email": "media@thalesgroup.com",
+    "phone": "+33 1 57 77 86 26",
+    "websiteUrl": "https://www.thalesgroup.com/en/global/activities/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-174",
+    "name": "The Exploration Company",
+    "country": "France",
+    "leader": "Hélène Huby (CEO & Co-fondatrice)",
+    "email": "info@exploration.space",
+    "phone": null,
+    "websiteUrl": "https://www.exploration.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-292",
+    "name": "ThrustMe",
+    "country": "France",
+    "leader": "Ane Aanesland (CEO & Co-fondatrice)",
+    "email": "contact@thrustme.fr",
+    "phone": null,
+    "websiteUrl": "https://www.thrustme.fr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-432",
+    "name": "Toulouse Space Campus",
+    "country": "France",
+    "leader": null,
+    "email": "contact@toulouse-metropole.fr",
+    "phone": null,
+    "websiteUrl": "https://www.toulouse-metropole.fr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-744",
+    "name": "Unseenlabs",
+    "country": "France",
+    "leader": "Nicolas Cazaux (CEO & Co-fondateur)",
+    "email": "contact@unseenlabs.space",
+    "phone": "+33 2 98 00 00 00",
+    "websiteUrl": "unseenlabs.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-738",
+    "name": "Projet BROMO - Future European Space Company",
+    "country": "France-Italie-Allemagne",
+    "leader": "Directoire partage Airbus-Thales-Leonard",
+    "email": "mailto:oosa@un.org",
+    "phone": null,
+    "websiteUrl": "https://www.unoosa.org/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-766",
+    "name": "ALTEC - Aerospace Logistics Technology Engine",
+    "country": "Italie",
+    "leader": "Simonetta Di Pippo (Présidente)",
+    "email": "info@altecspace.it",
+    "phone": "+39 011 000 0000",
+    "websiteUrl": "altecspace.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-764",
+    "name": "AVIO S.p.A.",
+    "country": "Italie",
+    "leader": "Giulio Ranzo (CEO)",
+    "email": "info@avio.com",
+    "phone": "+39 06 9428 1",
+    "websiteUrl": "avio.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-623",
+    "name": "Argotec S.r.l.",
+    "country": "Italie",
+    "leader": "David Avino (CEO & Fondateur)",
+    "email": "info@argotec.it",
+    "phone": null,
+    "websiteUrl": "https://www.argotec.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-048",
+    "name": "D-Orbit S.p.A.",
+    "country": "Italie",
+    "leader": "Luca Rossettini (CEO & Fondateur)",
+    "email": "info@dorbit.space",
+    "phone": "+39 031 631 3235",
+    "websiteUrl": "https://www.dorbit.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-622",
+    "name": "ENEA - Ente Nazionale Energies Alternative (S",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@enea.it",
+    "phone": null,
+    "websiteUrl": "https://www.enea.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-433",
+    "name": "ESA ESRIN - Earth Observation Centre",
+    "country": "Italie",
+    "leader": "Simonetta Cheli (Directrice ESRIN)",
+    "email": "contactesrin@esa.int",
+    "phone": "+39 06 941801",
+    "websiteUrl": "https://www.esa.int/esrin",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-389",
+    "name": "Ecosmic S.r.l.",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@ecosmic.space",
+    "phone": null,
+    "websiteUrl": "https://ecosmic.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-293",
+    "name": "Eoliann S.r.l.",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@eoliann.com",
+    "phone": null,
+    "websiteUrl": "https://www.eoliann.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-525",
+    "name": "Leonardo S.p.A. - Space Division",
+    "country": "Italie",
+    "leader": "Roberto Cingolani (PDG Leonardo)",
+    "email": "info@leonardocompany.com",
+    "phone": "+39 06 32 47 1",
+    "websiteUrl": "https://www.leonardocompany.com/en/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-294",
+    "name": "Pangea Aerospace",
+    "country": "Italie",
+    "leader": "Marc Murtra (CEO)",
+    "email": "info@pangeaerospace.com",
+    "phone": null,
+    "websiteUrl": "https://pangeaerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-624",
+    "name": "Politecnico di Milano - Aerospace",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@polimi.it",
+    "phone": null,
+    "websiteUrl": "https://www.polimi.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-390",
+    "name": "REA Space",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@reasrl.it",
+    "phone": null,
+    "websiteUrl": "https://reasrl.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-295",
+    "name": "Sidereus Space Dynamics",
+    "country": "Italie",
+    "leader": null,
+    "email": "info@sidereusdynamics.com",
+    "phone": null,
+    "websiteUrl": "https://www.sidereusdynamics.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-197",
+    "name": "Thales Alenia Space Italy",
+    "country": "Italie",
+    "leader": "Massimo Comparini (CEO)",
+    "email": "spacebusinesscatalyst@thalesaleniaspac",
+    "phone": null,
+    "websiteUrl": "https://www.thalesaleniaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-765",
+    "name": "e-GEOS S.p.A.",
+    "country": "Italie",
+    "leader": "Antonio Turco (CEO)",
+    "email": "info@e-geos.it",
+    "phone": "+39 06 000 0000",
+    "websiteUrl": "e-geos.it",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-736",
+    "name": "Telespazio S.p.A.",
+    "country": "Italie-France",
+    "leader": null,
+    "email": "mailto:media@viasat.com",
+    "phone": null,
+    "websiteUrl": "https://www.telespazio.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-214",
+    "name": "NanoAvionics",
+    "country": "Lituanie",
+    "leader": "Vytenis Buzas (CEO)",
+    "email": "info@nanoavionics.com",
+    "phone": "+370 699 72677",
+    "websiteUrl": "https://nanoavionics.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-563",
+    "name": "Luxembourg Space Campus",
+    "country": "Luxembourg",
+    "leader": "Marc Serres (Directeur LSA)",
+    "email": "info@space-agency.lu",
+    "phone": null,
+    "websiteUrl": "https://space-agency.lu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-296",
+    "name": "OQ Technology",
+    "country": "Luxembourg",
+    "leader": "Omar Qaise (CEO & Fondateur)",
+    "email": "contact@oqtec.space",
+    "phone": "+352 20 60 09 35",
+    "websiteUrl": "https://www.oqtec.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-360",
+    "name": "OQ Technology",
+    "country": "Luxembourg",
+    "leader": "Omar Qaise (CEO & Fondateur)",
+    "email": "contact@oqtec.space",
+    "phone": "+352 20 60 09 35",
+    "websiteUrl": "https://www.oqtec.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-014",
+    "name": "SES S.A.",
+    "country": "Luxembourg",
+    "leader": "Steve Collar (CEO)",
+    "email": "media@ses.com",
+    "phone": "+352 710 725 1",
+    "websiteUrl": "https://www.ses.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-173",
+    "name": "EU Agency for the Space Programme",
+    "country": "Multilatéral UE",
+    "leader": "Rodrigo da Costa (Directeur Exécutif)",
+    "email": "info@euspa.europa.eu",
+    "phone": "+43 1 539 11-0",
+    "websiteUrl": "https://www.euspa.europa.eu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-297",
+    "name": "Andøya Space Center",
+    "country": "Norvège",
+    "leader": "Odd Roger Enoksen (DG)",
+    "email": "info@andoyaspace.no",
+    "phone": "+47 76 14 44 00",
+    "websiteUrl": "https://www.andoyaspace.no",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-564",
+    "name": "Kongsberg Satellite Services",
+    "country": "Norvège",
+    "leader": "Rolf Skatteboe (CEO KSAT)",
+    "email": "info@ksat.no",
+    "phone": "+47 77 00 37 00",
+    "websiteUrl": "https://www.ksat.no",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-526",
+    "name": "Avio S.p.A. - Vega launcher",
+    "country": "Pays-Bas",
+    "leader": "Giulio Ranzo (PDG Avio)",
+    "email": "info@avio.com",
+    "phone": "+39 06 9 10 911",
+    "websiteUrl": "https://www.avio.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-434",
+    "name": "ESA ESTEC - European Space Research & Technol",
+    "country": "Pays-Bas",
+    "leader": "Franco Ongaro (Dir. ESTEC)",
+    "email": "media@esa.int",
+    "phone": "+31 71 565 6565",
+    "websiteUrl": "https://www.esa.int/estec",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-298",
+    "name": "Hiber BV",
+    "country": "Pays-Bas",
+    "leader": "Laurens Rutten (CEO & Co-fondateur)",
+    "email": "info@hiber.global",
+    "phone": null,
+    "websiteUrl": "https://hiber.global",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-789",
+    "name": "ISIS - Innovative Solutions In Space",
+    "country": "Pays-Bas",
+    "leader": "Bert Monna (CEO)",
+    "email": "info@isispace.nl",
+    "phone": "+31 15 302 3560",
+    "websiteUrl": "isispace.nl",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-625",
+    "name": "Innovative Solutions In Space B.V.",
+    "country": "Pays-Bas",
+    "leader": "Jeroen Rotteveel (CEO & Fondateur)",
+    "email": "info@isispace.nl",
+    "phone": "+31 15 214 2000",
+    "websiteUrl": "https://www.isispace.nl",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-478",
+    "name": "Phantom Space Corp",
+    "country": "Pays-Bas",
+    "leader": "Jim Cantrell (CEO & Co-fondateur)",
+    "email": "info@phantomspace.com",
+    "phone": null,
+    "websiteUrl": "https://phantomspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-299",
+    "name": "Satelytics",
+    "country": "Pays-Bas",
+    "leader": null,
+    "email": "info@satelytics.com",
+    "phone": null,
+    "websiteUrl": "https://www.satelytics.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-201",
+    "name": "SkyFi Corp (ex-Latmos)",
+    "country": "Pays-Bas",
+    "leader": null,
+    "email": "info@skyfi.com",
+    "phone": null,
+    "websiteUrl": "https://skyfi.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-200",
+    "name": "TU Delft - Faculty of Aerospace Engineering",
+    "country": "Pays-Bas",
+    "leader": null,
+    "email": "aerospace@tudelft.nl",
+    "phone": null,
+    "websiteUrl": "https://www.tudelft.nl/ae",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-205",
+    "name": "CloudFerro",
+    "country": "Pologne",
+    "leader": "Maciej Krzyżanowski (CEO)",
+    "email": "contact@cloudferro.com",
+    "phone": null,
+    "websiteUrl": "https://cloudferro.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-206",
+    "name": "SatRevolution",
+    "country": "Pologne",
+    "leader": "Ewelina Sobiło (CEO)",
+    "email": "info@satrevolution.com",
+    "phone": null,
+    "websiteUrl": "https://satrevolution.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-300",
+    "name": "Ubotica Technologies",
+    "country": "Portugal",
+    "leader": "Ciarán Ó Muircheartaigh (CEO)",
+    "email": "info@ubotica.com",
+    "phone": null,
+    "websiteUrl": "https://ubotica.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-756",
+    "name": "AAC Clyde Space",
+    "country": "Royaume-Uni",
+    "leader": "Luis Gomes (CEO)",
+    "email": "info@aac-clyde.space",
+    "phone": "+44 141 000 0000",
+    "websiteUrl": "aac-clyde.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-527",
+    "name": "Airbus Defence and Space UK - Stevenage",
+    "country": "Royaume-Uni",
+    "leader": "Martin Agüera (Head Comm. Airbus D&S)",
+    "email": "martin.aguera@airbus.com",
+    "phone": null,
+    "websiteUrl": "https://www.airbus.com/en/products-services/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-388",
+    "name": "Alba Orbital",
+    "country": "Royaume-Uni",
+    "leader": "Tom Walkinshaw (CEO & Fondateur)",
+    "email": "info@albaorbital.com",
+    "phone": null,
+    "websiteUrl": "https://www.albaorbital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-479",
+    "name": "Asteroid Mining Corporation",
+    "country": "Royaume-Uni",
+    "leader": "Mitch Hunter-Scullion (CEO)",
+    "email": "info@asteroidmining.co",
+    "phone": null,
+    "websiteUrl": "https://asteroidmining.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-759",
+    "name": "BAE Systems Space Division",
+    "country": "Royaume-Uni",
+    "leader": "Simon Sherwood (VP Space)",
+    "email": "space@baesystems.com",
+    "phone": "+44 1252 373 232",
+    "websiteUrl": "baesystems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-758",
+    "name": "Earth-i / NorthStar",
+    "country": "Royaume-Uni",
+    "leader": "Richard Blain (CEO)",
+    "email": "info@earthi.space",
+    "phone": "+44 1483 000 000",
+    "websiteUrl": "earthi.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-754",
+    "name": "Goonhilly Earth Station",
+    "country": "Royaume-Uni",
+    "leader": "Ian Jones (CEO)",
+    "email": "info@goonhilly.space",
+    "phone": "+44 1326 556 100",
+    "websiteUrl": "goonhilly.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-194",
+    "name": "Inmarsat (Viasat)",
+    "country": "Royaume-Uni",
+    "leader": "Rajeev Suri (CEO, Viasat Inmarsat)",
+    "email": "mediaenquiries@inmarsat.com",
+    "phone": "+44 20 7728 1000",
+    "websiteUrl": "https://www.inmarsat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-190",
+    "name": "MDA Space",
+    "country": "Royaume-Uni",
+    "leader": "Mike Greenley (CEO)",
+    "email": "info@mda.space",
+    "phone": "+44 1438 792 000",
+    "websiteUrl": "https://mda.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-016",
+    "name": "OneWeb (Eutelsat Group)",
+    "country": "Royaume-Uni",
+    "leader": "Neil Masterson (CEO)",
+    "email": "info@oneweb.net",
+    "phone": "+44 20 3058 7800",
+    "websiteUrl": "https://oneweb.net",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-565",
+    "name": "Open Cosmos Limited",
+    "country": "Royaume-Uni",
+    "leader": "Rafel Jorda Siquier (CEO)",
+    "email": "info@open-cosmos.com",
+    "phone": null,
+    "websiteUrl": "https://open-cosmos.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-191",
+    "name": "Orbex",
+    "country": "Royaume-Uni",
+    "leader": "Philip Rourke (CEO)",
+    "email": "contact@orbex.space",
+    "phone": null,
+    "websiteUrl": "https://orbex.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-626",
+    "name": "Oxford Space Systems",
+    "country": "Royaume-Uni",
+    "leader": "Mike Lawton (CEO)",
+    "email": "info@oxford.space",
+    "phone": null,
+    "websiteUrl": "https://oxford.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-480",
+    "name": "Pulsar Fusion Ltd",
+    "country": "Royaume-Uni",
+    "leader": "Richard Dinan (CEO & Fondateur)",
+    "email": "info@pulsar-fusion.com",
+    "phone": "+44 1753 550 503",
+    "websiteUrl": "https://pulsarfusion.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-753",
+    "name": "RAL Space",
+    "country": "Royaume-Uni",
+    "leader": "Dr Chris Castelli (Directeur)",
+    "email": "ralspace@stfc.ac.uk",
+    "phone": "+44 1235 445 000",
+    "websiteUrl": "ralspace.stfc.ac.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-755",
+    "name": "Reaction Engines Limited",
+    "country": "Royaume-Uni",
+    "leader": "Mark Thomas (CEO)",
+    "email": "info@reactionengines.co.uk",
+    "phone": "+44 1235 000 000",
+    "websiteUrl": "reactionengines.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-193",
+    "name": "Satellite Applications Catapult",
+    "country": "Royaume-Uni",
+    "leader": "Phil Bates (CEO)",
+    "email": "info@sa.catapult.org.uk",
+    "phone": "+44 1235 444 888",
+    "websiteUrl": "https://sa.catapult.org.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-195",
+    "name": "Satellite Vu",
+    "country": "Royaume-Uni",
+    "leader": "Anthony Baker (CEO & Fondateur)",
+    "email": "info@satellitevu.com",
+    "phone": null,
+    "websiteUrl": "https://satellitevu.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-196",
+    "name": "Seraphim Space Capital",
+    "country": "Royaume-Uni",
+    "leader": "Mark Boggett (CEO)",
+    "email": "info@seraphimcapital.co.uk",
+    "phone": "+44 20 3772 1750",
+    "websiteUrl": "https://seraphimcapital.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-192",
+    "name": "Skyrora",
+    "country": "Royaume-Uni",
+    "leader": "Volodymyr Levykin (CEO & Fondateur)",
+    "email": "info@skyrora.com",
+    "phone": null,
+    "websiteUrl": "https://skyrora.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-301",
+    "name": "Space Forge Ltd",
+    "country": "Royaume-Uni",
+    "leader": "Andrew Bacon (CEO & Co-fondateur)",
+    "email": "info@spaceforge.co.uk",
+    "phone": null,
+    "websiteUrl": "https://www.spaceforge.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-566",
+    "name": "Space Forge Ltd (SpaceForge)",
+    "country": "Royaume-Uni",
+    "leader": "Andrew Bacon (CEO)",
+    "email": "info@spaceforge.co.uk",
+    "phone": null,
+    "websiteUrl": "https://www.spaceforge.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-481",
+    "name": "Space Solar Ltd",
+    "country": "Royaume-Uni",
+    "leader": null,
+    "email": "info@spacesolar.co.uk",
+    "phone": null,
+    "websiteUrl": "https://spacesolar.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-757",
+    "name": "Spire Global UK",
+    "country": "Royaume-Uni",
+    "leader": "Peter Platzer (CEO Spire Global)",
+    "email": "contact@spire.com",
+    "phone": "+1 415 000 0000",
+    "websiteUrl": "spire.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-189",
+    "name": "Surrey Satellite Technology Ltd",
+    "country": "Royaume-Uni",
+    "leader": "Andrew Cawthorne (Managing Director)",
+    "email": "info@sstl.co.uk",
+    "phone": "+44 1483 803 803",
+    "websiteUrl": "https://www.sstl.co.uk",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-627",
+    "name": "University of Southampton - Astronautics",
+    "country": "Royaume-Uni",
+    "leader": null,
+    "email": "info@southampton.ac.uk",
+    "phone": null,
+    "websiteUrl": "https://www.southampton.ac.uk/engineering/astronautics",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-210",
+    "name": "Astrocast SA",
+    "country": "Suisse",
+    "leader": "Fabien Jordan (CEO & Co-fondateur)",
+    "email": "info@astrocast.com",
+    "phone": "+41 21 545 42 21",
+    "websiteUrl": "https://astrocast.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-737",
+    "name": "ClearSpace SA",
+    "country": "Suisse",
+    "leader": null,
+    "email": "mailto:info@un-spider.org",
+    "phone": null,
+    "websiteUrl": "https://clearspace.today",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-629",
+    "name": "EPFL Space Center",
+    "country": "Suisse",
+    "leader": "Prof. Volker Koch (Dir. eSpace EPFL)",
+    "email": "espace@epfl.ch",
+    "phone": null,
+    "websiteUrl": "https://www.epfl.ch/research/domains/eSpace/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-628",
+    "name": "Swiss Space Systems (S3)",
+    "country": "Suisse",
+    "leader": null,
+    "email": "info@s-3.ch",
+    "phone": null,
+    "websiteUrl": "https://www.s-3.ch",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-791",
+    "name": "ESRANGE Space Center",
+    "country": "Suède",
+    "leader": "Stefan Gardefjord (PDG SSC)",
+    "email": "info@sscspace.com",
+    "phone": "+46 980 720 00",
+    "websiteUrl": "sscspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-739",
+    "name": "OHB Sweden AB (ex-SSC)",
+    "country": "Suède",
+    "leader": null,
+    "email": "mailto:info@xprize.org",
+    "phone": null,
+    "websiteUrl": "https://www.ohb.se",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-435",
+    "name": "RUAG Space AB Sweden",
+    "country": "Suède",
+    "leader": "André Wall (CEO RUAG Space)",
+    "email": "info@ruag.com",
+    "phone": null,
+    "websiteUrl": "https://www.ruag.com/en/ruag-space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-679",
+    "name": "EOS Data Analytics",
+    "country": "Ukraine",
+    "leader": "Oleksii Shchehliuk (Managing Director)",
+    "email": "info@eos.com",
+    "phone": "+1 310 616 5200",
+    "websiteUrl": "https://eos.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-212",
+    "name": "Yuzhnoye Design Office",
+    "country": "Ukraine",
+    "leader": null,
+    "email": "info@yuzhnoye.com",
+    "phone": null,
+    "websiteUrl": "https://yuzhnoye.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-659",
+    "name": "KACST - King Abdulaziz City for Science",
+    "country": "Arabie Saoudite",
+    "leader": null,
+    "email": "info@kacst.edu.sa",
+    "phone": null,
+    "websiteUrl": "https://www.kacst.edu.sa",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-462",
+    "name": "Saudi Telecom Company - Space",
+    "country": "Arabie Saoudite",
+    "leader": null,
+    "email": "info@stc.com.sa",
+    "phone": null,
+    "websiteUrl": "https://www.stc.com.sa",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-343",
+    "name": "Taqnia Space",
+    "country": "Arabie Saoudite",
+    "leader": null,
+    "email": "info@taqnia.com",
+    "phone": null,
+    "websiteUrl": "https://www.taqnia.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-436",
+    "name": "Astralintu Space Technologies",
+    "country": "Argentine",
+    "leader": null,
+    "email": "info@astralintu.com",
+    "phone": null,
+    "websiteUrl": "https://astralintu.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-616",
+    "name": "INVAP S.E.",
+    "country": "Argentine",
+    "leader": null,
+    "email": "info@invap.com.ar",
+    "phone": null,
+    "websiteUrl": "https://www.invap.com.ar",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-437",
+    "name": "Ion-X",
+    "country": "Argentine",
+    "leader": null,
+    "email": "mailto:asc.csa@canada.ca",
+    "phone": null,
+    "websiteUrl": "https://ion-x.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-438",
+    "name": "Orbith (Astranis partner)",
+    "country": "Argentine",
+    "leader": null,
+    "email": "mailto:info@ghgsat.com",
+    "phone": null,
+    "websiteUrl": "https://orbith.com.ar",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-043",
+    "name": "Satellogic Inc.",
+    "country": "Argentine",
+    "leader": "Emiliano Kargieman (CEO & Co-fondateur)",
+    "email": "ir@satellogic.com",
+    "phone": "+54 11 5031 0000",
+    "websiteUrl": "https://satellogic.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-664",
+    "name": "Australian National University - Research Sch",
+    "country": "Australie",
+    "leader": null,
+    "email": "info@anu.edu.au",
+    "phone": null,
+    "websiteUrl": "https://www.anu.edu.au/research/research-schools/astrophysics",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-771",
+    "name": "CSIRO Space & Astronomy",
+    "country": "Australie",
+    "leader": "Dr Sarah Pearce (Directrice)",
+    "email": "space@csiro.au",
+    "phone": "+61 2 9372 4111",
+    "websiteUrl": "csiro.au/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-772",
+    "name": "EOS Space Systems",
+    "country": "Australie",
+    "leader": "Dr Craig Smith (PDG)",
+    "email": "info@eos-aus.com",
+    "phone": "+61 2 6201 2400",
+    "websiteUrl": "eos-aus.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-266",
+    "name": "Fleet Space Technologies",
+    "country": "Australie",
+    "leader": "Flavia Tata Nardini (CEO & Co-fondatrice",
+    "email": "info@fleetspace.com",
+    "phone": "+61 8 8238 6200",
+    "websiteUrl": "https://fleetspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-265",
+    "name": "Gilmour Space Technologies",
+    "country": "Australie",
+    "leader": "Adam Gilmour (CEO & Co-fondateur)",
+    "email": "info@gspace.com",
+    "phone": "+61 7 3272 7000",
+    "websiteUrl": "https://www.gspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-475",
+    "name": "High Earth Orbit Robotics",
+    "country": "Australie",
+    "leader": "William Crowe (CEO & Co-fondateur)",
+    "email": "info@heo-robotics.com",
+    "phone": null,
+    "websiteUrl": "https://heo-robotics.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-347",
+    "name": "Inovor Technologies",
+    "country": "Australie",
+    "leader": null,
+    "email": "info@inovor.com.au",
+    "phone": null,
+    "websiteUrl": "https://inovor.com.au",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-773",
+    "name": "Saber Astronautics",
+    "country": "Australie",
+    "leader": "Dr Jason Held (CEO & Co-fondateur)",
+    "email": "info@saberastro.com",
+    "phone": "+61 8 7225 3600",
+    "websiteUrl": "saberastro.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-348",
+    "name": "Skykraft Pty Ltd",
+    "country": "Australie",
+    "leader": null,
+    "email": "info@skykraft.com.au",
+    "phone": null,
+    "websiteUrl": "https://skykraft.com.au",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-349",
+    "name": "Spiral Blue",
+    "country": "Australie",
+    "leader": null,
+    "email": "info@spiralblue.space",
+    "phone": null,
+    "websiteUrl": "https://www.spiralblue.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-778",
+    "name": "Alcântara Launch Center",
+    "country": "Brésil",
+    "leader": "Commandement de la FAB",
+    "email": "cla@fab.mil.br",
+    "phone": "+55 98 3327 1000",
+    "websiteUrl": "fab.mil.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-440",
+    "name": "Aquila Space",
+    "country": "Brésil",
+    "leader": null,
+    "email": "mailto:info@skywatch.com",
+    "phone": null,
+    "websiteUrl": "https://aquilaspace.com.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-777",
+    "name": "DCTA - Departamento de Ciência e Tecnologia A",
+    "country": "Brésil",
+    "leader": "Brigader General Adalberto Maluf",
+    "email": "info@dcta.mil.br",
+    "phone": "+55 12 3941 2000",
+    "websiteUrl": "dcta.mil.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-243",
+    "name": "Embraer Defense & Space",
+    "country": "Brésil",
+    "leader": "Francisco Gomes Neto (CEO)",
+    "email": "imprensa@embraer.com.br",
+    "phone": null,
+    "websiteUrl": "https://www.embraer.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-779",
+    "name": "Embratel Star One",
+    "country": "Brésil",
+    "leader": "João Cox (CEO Embratel)",
+    "email": "starone@embratel.com.br",
+    "phone": "+55 21 2121 1000",
+    "websiteUrl": "embratel.com.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-776",
+    "name": "INPE - Instituto Nacional de Pesquisas Espaci",
+    "country": "Brésil",
+    "leader": "Dr Clezio Marcos De Nardin (Directeur)",
+    "email": "inpe@inpe.br",
+    "phone": "+55 12 3208 6000",
+    "websiteUrl": "inpe.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-439",
+    "name": "Visiona Tecnologia Espacial",
+    "country": "Brésil",
+    "leader": null,
+    "email": "info@visionaespacial.com.br",
+    "phone": null,
+    "websiteUrl": "https://www.visionaespacial.com.br",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-241",
+    "name": "GHGSat",
+    "country": "Canada",
+    "leader": "Stéphane Germain (CEO & Fondateur)",
+    "email": "info@ghgsat.com",
+    "phone": null,
+    "websiteUrl": "https://ghgsat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-240",
+    "name": "Kepler Communications",
+    "country": "Canada",
+    "leader": "Mina Mitry (CEO & Co-fondateur)",
+    "email": "info@kepler.space",
+    "phone": "+1 416 564 0025",
+    "websiteUrl": "https://kepler.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-774",
+    "name": "MDA Space Ltd",
+    "country": "Canada",
+    "leader": "Michael Greenley (CEO)",
+    "email": "info@mda.space",
+    "phone": "+1 514 457 2150",
+    "websiteUrl": "mda.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-305",
+    "name": "Myriota Pty (Canada office)",
+    "country": "Canada",
+    "leader": "Alex Grant (CEO & Co-fondateur)",
+    "email": "info@myriota.com",
+    "phone": null,
+    "websiteUrl": "https://myriota.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-775",
+    "name": "NorthStar Earth & Space",
+    "country": "Canada",
+    "leader": "Stuart Monro (CEO)",
+    "email": "info@northstar.space",
+    "phone": "+1 514 000 0000",
+    "websiteUrl": "northstar.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-441",
+    "name": "SkyWatch Space Applications",
+    "country": "Canada",
+    "leader": "James Slifierz (CEO & Co-fondateur)",
+    "email": "info@skywatch.com",
+    "phone": null,
+    "websiteUrl": "https://skywatch.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-402",
+    "name": "Spaceium Inc. (YC S24)",
+    "country": "Canada",
+    "leader": null,
+    "email": "info@spaceium.com",
+    "phone": null,
+    "websiteUrl": "https://spaceium.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-242",
+    "name": "Telesat Canada",
+    "country": "Canada",
+    "leader": "Dan Goldberg (CEO)",
+    "email": "media@telesat.com",
+    "phone": "+1 613 748 0123",
+    "websiteUrl": "https://www.telesat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-306",
+    "name": "Telesat Lightspeed",
+    "country": "Canada",
+    "leader": "Dan Goldberg (CEO)",
+    "email": "media@telesat.com",
+    "phone": "+1 613 748 0123",
+    "websiteUrl": "https://www.telesat.com/lightspeed",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-482",
+    "name": "Volta Space Technologies",
+    "country": "Canada",
+    "leader": null,
+    "email": "mailto:contacto@aem.gob.mx",
+    "phone": null,
+    "websiteUrl": "https://voltaspace.ca",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-307",
+    "name": "AstroTech Chile",
+    "country": "Chili",
+    "leader": null,
+    "email": "mailto:media@anduril.com",
+    "phone": null,
+    "websiteUrl": "https://astrotech.cl",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-442",
+    "name": "Navier Space",
+    "country": "Chili",
+    "leader": null,
+    "email": "mailto:info@antaris.space",
+    "phone": null,
+    "websiteUrl": "https://navierspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-782",
+    "name": "CASC - China Aerospace Science and Technology",
+    "country": "Chine",
+    "leader": "Wu Yanhua (Président)",
+    "email": "info@spacechina.com",
+    "phone": "+86 10 6851 3344",
+    "websiteUrl": "spacechina.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-783",
+    "name": "CASIC - China Aerospace Science and Industry",
+    "country": "Chine",
+    "leader": "Wang Changqing (Président)",
+    "email": "info@casic.cn",
+    "phone": "+86 10 0000 0000",
+    "websiteUrl": "casic.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-251",
+    "name": "Chang Guang Satellite Technology",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@charmingglobe.com",
+    "phone": null,
+    "websiteUrl": "https://www.charmingglobe.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-732",
+    "name": "China Academy of Space Technology",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@un-spider.org",
+    "phone": null,
+    "websiteUrl": "http://www.cast.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-653",
+    "name": "China Aerospace Science and Industry Corp",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@ispace.com.cn",
+    "phone": null,
+    "websiteUrl": "http://www.casic.com.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-733",
+    "name": "China SatNet / Guowang Constellation",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:oosa@un.org",
+    "phone": null,
+    "websiteUrl": "https://www.unoosa.org/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-785",
+    "name": "ChinaSat - China Satellite Communications",
+    "country": "Chine",
+    "leader": "Wang Jingsong (PDG)",
+    "email": "info@chinasat.com",
+    "phone": "+86 10 6811 8860",
+    "websiteUrl": "chinasat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-248",
+    "name": "Deep Blue Aerospace",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@deepblueaero.com",
+    "phone": null,
+    "websiteUrl": "https://www.deepblueaero.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-247",
+    "name": "Galactic Energy Aerospace Technology",
+    "country": "Chine",
+    "leader": "Wei Lian (CEO & Fondateur)",
+    "email": "info@galactic-energy.cn",
+    "phone": null,
+    "websiteUrl": "https://www.galactic-energy.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-403",
+    "name": "GalaxySpace (Yinhe Wangluo)",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@ssst.com.cn",
+    "phone": null,
+    "websiteUrl": "https://www.yinhe.net",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-324",
+    "name": "Geespace (Geely)",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@kari.re.kr",
+    "phone": null,
+    "websiteUrl": "https://geespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-322",
+    "name": "Jitian Xingzhou Science",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@kari.re.kr",
+    "phone": null,
+    "websiteUrl": "https://jitianxingzhou.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-325",
+    "name": "Juntian Aerospace",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@perigee.kr",
+    "phone": null,
+    "websiteUrl": "https://www.juntianaero.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-245",
+    "name": "LandSpace - Zhongke Aerospace",
+    "country": "Chine",
+    "leader": "Zhang Changwu (CEO & Fondateur)",
+    "email": "info@landspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.landspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-252",
+    "name": "Orienspace",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@orienspace.cn",
+    "phone": null,
+    "websiteUrl": "https://www.orienspace.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-250",
+    "name": "Shanghai Spacecom Satellite Technology",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@ssst.com.cn",
+    "phone": null,
+    "websiteUrl": "https://www.ssst.com.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-654",
+    "name": "Shenzhen Aerospace DFH Satellite",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@koreaaero.com",
+    "phone": null,
+    "websiteUrl": "http://www.dfhsat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-253",
+    "name": "Space Pioneer (Tianbing Technology)",
+    "country": "Chine",
+    "leader": null,
+    "email": "info@tianbingkeji.com",
+    "phone": null,
+    "websiteUrl": "https://www.tianbingkeji.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-784",
+    "name": "Spacety China",
+    "country": "Chine",
+    "leader": "Xiong Tao (CEO)",
+    "email": "info@spacety.com",
+    "phone": "+86 731 0000 0000",
+    "websiteUrl": "spacety.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-326",
+    "name": "Star.Vision Aerospace",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@naraspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.mystar.vision",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-323",
+    "name": "StarDetect Technology",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@kari.re.kr",
+    "phone": null,
+    "websiteUrl": "https://stardetect.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-327",
+    "name": "Tiansuan Constellation",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:info@perigee.kr",
+    "phone": null,
+    "websiteUrl": "https://tiansuan.net",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-451",
+    "name": "Xichang Satellite Launch Center",
+    "country": "Chine",
+    "leader": null,
+    "email": "mailto:contact@galaxeye.space",
+    "phone": null,
+    "websiteUrl": "https://www.cnsa.gov.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-246",
+    "name": "iSpace - Beijing Interstellar Glory",
+    "country": "Chine",
+    "leader": "Xia Dong (CEO)",
+    "email": "info@ispace.com.cn",
+    "phone": null,
+    "websiteUrl": "https://ispace.com.cn",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-742",
+    "name": "Hanwha Systems - Space Division",
+    "country": "Corée du Sud",
+    "leader": null,
+    "email": "mailto:media@viasat.com",
+    "phone": null,
+    "websiteUrl": "https://www.hanwha-systems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-328",
+    "name": "INNOSPACE Co. Ltd",
+    "country": "Corée du Sud",
+    "leader": "Kim Soo-Jong (CEO & Fondateur)",
+    "email": "info@innospace.co.kr",
+    "phone": "+82 42 931 7880",
+    "websiteUrl": "https://innospace.co.kr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-655",
+    "name": "Korea Aerospace Industries - Space",
+    "country": "Corée du Sud",
+    "leader": "Kang Gu-Young (PDG KAI)",
+    "email": "info@koreaaero.com",
+    "phone": "+82 55 851 1114",
+    "websiteUrl": "https://www.koreaaero.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-028",
+    "name": "Korea Aerospace Research Institute",
+    "country": "Corée du Sud",
+    "leader": "Dr. Oh Seung-Hyub (Président KARI)",
+    "email": "info@kari.re.kr",
+    "phone": "+82 42 860 2114",
+    "websiteUrl": "https://www.kari.re.kr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-261",
+    "name": "Nara Space Technology",
+    "country": "Corée du Sud",
+    "leader": null,
+    "email": "info@naraspace.com",
+    "phone": null,
+    "websiteUrl": "https://naraspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-452",
+    "name": "Naro Space Center",
+    "country": "Corée du Sud",
+    "leader": "Dr. Oh Seung-Hyub (Président KARI)",
+    "email": "info@kari.re.kr",
+    "phone": "+82 42 860 2114",
+    "websiteUrl": "https://www.kari.re.kr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-329",
+    "name": "Perigee Aerospace",
+    "country": "Corée du Sud",
+    "leader": "Byung-Inn Yoo (CEO & Fondateur)",
+    "email": "info@perigee.kr",
+    "phone": null,
+    "websiteUrl": "https://perigee.kr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-781",
+    "name": "Satrec Initiative",
+    "country": "Corée du Sud",
+    "leader": "Byoung-Young Kim (PDG)",
+    "email": "info@satreci.com",
+    "phone": "+82 42 000 0000",
+    "websiteUrl": "satreci.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-411",
+    "name": "Arab Space Cooperation Group",
+    "country": "EAU",
+    "leader": null,
+    "email": "info@ascg.ae",
+    "phone": null,
+    "websiteUrl": "https://ascg.ae",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-660",
+    "name": "Mohammed Bin Rashid Space Centre Campus",
+    "country": "EAU",
+    "leader": "Salem Butti Salem Al Qubaisi (DG)",
+    "email": "info@mbrsc.ae",
+    "phone": null,
+    "websiteUrl": "https://www.mbrsc.ae",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-589",
+    "name": "AADYAH Aerospace",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@digantara.com",
+    "phone": null,
+    "websiteUrl": "https://www.aadyah.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-047",
+    "name": "Agnikul Cosmos Pvt. Ltd.",
+    "country": "Inde",
+    "leader": "Srinath Ravichandran (CEO & Co-fondateur",
+    "email": "info@agnikul.in",
+    "phone": "+91 44 6968 7400",
+    "websiteUrl": "https://agnikul.in",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-330",
+    "name": "Aniara Space Systems",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@inspace.gov.in",
+    "phone": null,
+    "websiteUrl": "https://aniaraspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-256",
+    "name": "Bellatrix Aerospace",
+    "country": "Inde",
+    "leader": "Rohan M Ganapathy (CEO & Co-fondateur)",
+    "email": "info@bellatrixaerospace.com",
+    "phone": null,
+    "websiteUrl": "https://www.bellatrixaerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-449",
+    "name": "Bellatrix Aerospace (Orbital Hub)",
+    "country": "Inde",
+    "leader": "Rohan M Ganapathy (CEO & Co-fondateur)",
+    "email": "contact@bellatrixaerospace.com",
+    "phone": "+91 80 6190 6000",
+    "websiteUrl": "https://www.bellatrixaerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-404",
+    "name": "Catalyx Space (ex-KalamSat)",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@manastuspace.com",
+    "phone": null,
+    "websiteUrl": "https://catalyxspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-331",
+    "name": "Dhruva Space",
+    "country": "Inde",
+    "leader": "Sanjay Nekkanti (CEO & Fondateur)",
+    "email": "contact@dhruvaspace.com",
+    "phone": "+91 40 4958 1818",
+    "websiteUrl": "https://dhruvaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-257",
+    "name": "Digantara Research and Technologies",
+    "country": "Inde",
+    "leader": "Anirudh Sharma (CEO & Co-fondateur)",
+    "email": "info@digantara.com",
+    "phone": null,
+    "websiteUrl": "https://www.digantara.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-259",
+    "name": "GalaxEye Space",
+    "country": "Inde",
+    "leader": "Rakshit Bhatt (CEO & Co-fondateur)",
+    "email": "contact@galaxeye.space",
+    "phone": null,
+    "websiteUrl": "https://galaxeye.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-787",
+    "name": "HAL - Hindustan Aeronautics Limited Space",
+    "country": "Inde",
+    "leader": "C.B. Ananthakrishnan (CEO)",
+    "email": "info@hal-india.co.in",
+    "phone": "+91 80 2232 0202",
+    "websiteUrl": "hal-india.co.in",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-656",
+    "name": "ISRO Satellite Centre - URSC",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@axelspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.isro.gov.in/ursc.html",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-689",
+    "name": "Indian National Space Promotion and Authoriza",
+    "country": "Inde",
+    "leader": "Dr. Pawan Kumar Goenka (Président IN-SPA",
+    "email": "info@inspace.gov.in",
+    "phone": "+91 79 2674 3100",
+    "websiteUrl": "https://www.inspace.gov.in",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-258",
+    "name": "Manastu Space Technologies",
+    "country": "Inde",
+    "leader": "Amal Chandran (CEO & Co-fondateur)",
+    "email": "info@manastuspace.com",
+    "phone": null,
+    "websiteUrl": "https://manastuspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-786",
+    "name": "NSIL - NewSpace India Limited",
+    "country": "Inde",
+    "leader": "Radhakrishnan D. (Chairman)",
+    "email": "info@newspaceindia.gov.in",
+    "phone": "+91 80 2341 5255",
+    "websiteUrl": "newspaceindia.gov.in",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-405",
+    "name": "OrbitAID Aerospace",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@brin.go.id",
+    "phone": null,
+    "websiteUrl": "https://www.orbitaid.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-332",
+    "name": "Pixxel Space Technologies",
+    "country": "Inde",
+    "leader": "Awais Ahmed (CEO & Co-fondateur)",
+    "email": "contact@pixxel.space",
+    "phone": null,
+    "websiteUrl": "https://pixxel.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-260",
+    "name": "SatSure Analytics India",
+    "country": "Inde",
+    "leader": "Prateep Basu (CEO & Co-fondateur)",
+    "email": "contact@satsure.co",
+    "phone": null,
+    "websiteUrl": "https://satsure.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-453",
+    "name": "Satish Dhawan Space Centre SHAR",
+    "country": "Inde",
+    "leader": "Dr. V. Narayanan (Président ISRO depuis",
+    "email": "dos@isro.gov.in",
+    "phone": "+91 80 2217 2714",
+    "websiteUrl": "https://www.isro.gov.in/SDSC_SHAR.html",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-046",
+    "name": "Skyroot Aerospace Pvt. Ltd.",
+    "country": "Inde",
+    "leader": "Pawan Kumar Chandana (CEO & Co-fondateur",
+    "email": "info@skyroot.in",
+    "phone": "+91 40 4203 0024",
+    "websiteUrl": "https://www.skyroot.in",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-333",
+    "name": "Tanvir Aero Technologies",
+    "country": "Inde",
+    "leader": null,
+    "email": "mailto:info@astrox.jp",
+    "phone": null,
+    "websiteUrl": "https://tanviraero.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-657",
+    "name": "Tata Advanced Systems - Space",
+    "country": "Inde",
+    "leader": "Sukaran Singh (PDG)",
+    "email": "info@tataadvancedsystems.com",
+    "phone": "+91 40 4444 0000",
+    "websiteUrl": "https://www.tataadvancedsystems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-661",
+    "name": "Iranian Space Research Centre",
+    "country": "Iran",
+    "leader": null,
+    "email": "info@isrc.ac.ir",
+    "phone": null,
+    "websiteUrl": "https://www.isrc.ac.ir",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-662",
+    "name": "Ben-Gurion University - Space Lab",
+    "country": "Israël",
+    "leader": null,
+    "email": "info@bgu.ac.il",
+    "phone": null,
+    "websiteUrl": "https://www.bgu.ac.il",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-025",
+    "name": "Israel Aerospace Industries",
+    "country": "Israël",
+    "leader": "Boaz Levy (PDG IAI)",
+    "email": "info@iai.co.il",
+    "phone": "+972 3 9313100",
+    "websiteUrl": "https://www.iai.co.il",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-406",
+    "name": "NSLComm",
+    "country": "Israël",
+    "leader": "Yoav Leibovitch (CEO)",
+    "email": "info@nslcomm.com",
+    "phone": null,
+    "websiteUrl": "https://www.nslcomm.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-735",
+    "name": "Rafael Advanced Defense Systems",
+    "country": "Israël",
+    "leader": null,
+    "email": "mailto:info@threshold.vc",
+    "phone": null,
+    "websiteUrl": "https://www.rafael.co.il",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-590",
+    "name": "Antaris Japan",
+    "country": "Japon",
+    "leader": null,
+    "email": "info@antaris.space",
+    "phone": null,
+    "websiteUrl": "https://www.antaris.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-591",
+    "name": "Aquarian Space cislunar relay",
+    "country": "Japon",
+    "leader": null,
+    "email": "info@aquarianspace.com",
+    "phone": null,
+    "websiteUrl": "https://aquarianspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-539",
+    "name": "ArkEdge Space Inc.",
+    "country": "Japon",
+    "leader": "Shuhei Matsuyama (CEO)",
+    "email": "info@arkedgespace.com",
+    "phone": null,
+    "websiteUrl": "https://arkedgespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-592",
+    "name": "AstroX rockoon Japan",
+    "country": "Japon",
+    "leader": null,
+    "email": "info@astrox.jp",
+    "phone": null,
+    "websiteUrl": "https://www.astrox.jp",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-050",
+    "name": "Astroscale Holdings Inc.",
+    "country": "Japon",
+    "leader": "Nobu Okada (CEO & Fondateur)",
+    "email": "nobu.okada@astroscale.com",
+    "phone": "+81 3 6206 6260",
+    "websiteUrl": "https://astroscale.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-335",
+    "name": "Axelspace Corporation",
+    "country": "Japon",
+    "leader": "Yuya Nakamura (CEO & Co-fondateur)",
+    "email": "info@axelspace.com",
+    "phone": "+81 3 6447 6990",
+    "websiteUrl": "https://www.axelspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-336",
+    "name": "EX-Fusion",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@ispace-inc.com",
+    "phone": null,
+    "websiteUrl": "https://ex-fusion.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-540",
+    "name": "GITAI Japan Inc.",
+    "country": "Japon",
+    "leader": "Sho Nakanose (CEO & Fondateur)",
+    "email": "info@gitai.tech",
+    "phone": null,
+    "websiteUrl": "https://gitai.tech",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-535",
+    "name": "IHI Aerospace Co. Ltd",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@letara.space",
+    "phone": null,
+    "websiteUrl": "https://www.ihi.co.jp/ia/en/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-593",
+    "name": "Innovative Space Carrier ASCA",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@solafune.com",
+    "phone": null,
+    "websiteUrl": "https://www.innovative-space-carrier.co.jp",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-254",
+    "name": "Interstellar Technologies Inc.",
+    "country": "Japon",
+    "leader": "Takahiro Inagawa (CEO & Fondateur)",
+    "email": "info@istellartech.com",
+    "phone": "+81 11 206 2020",
+    "websiteUrl": "https://istellartech.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-594",
+    "name": "Letara Hybrid Propulsion",
+    "country": "Japon",
+    "leader": null,
+    "email": "info@letara.space",
+    "phone": null,
+    "websiteUrl": "https://www.letara.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-658",
+    "name": "Mitsubishi Electric - Space Systems Division",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@solafune.com",
+    "phone": null,
+    "websiteUrl": "https://www.mitsubishielectric.com/bu/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-536",
+    "name": "Mitsubishi Electric Corporation - Space Syste",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@skyperfectjsat.com",
+    "phone": null,
+    "websiteUrl": "https://www.mitsubishielectric.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-537",
+    "name": "Mitsubishi Heavy Industries - Launch Services",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:press@sonyssc.com",
+    "phone": null,
+    "websiteUrl": "https://www.mhi.com/en/products/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-538",
+    "name": "NEC Corporation - Space Division",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@spacebd.com",
+    "phone": null,
+    "websiteUrl": "https://jpn.nec.com/space/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-541",
+    "name": "Orbital Lasers Co. Ltd",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:sc-pr@space-compass.com",
+    "phone": null,
+    "websiteUrl": "https://orbitallasers.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-334",
+    "name": "Palantir Japan (spatial)",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@space-one.co.jp",
+    "phone": null,
+    "websiteUrl": "https://www.palantir.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-509",
+    "name": "Pale Blue Inc.",
+    "country": "Japon",
+    "leader": null,
+    "email": "info@pale-blue.co.jp",
+    "phone": null,
+    "websiteUrl": "https://pale-blue.co.jp",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-337",
+    "name": "SKY Perfect JSAT Corporation",
+    "country": "Japon",
+    "leader": "Shinji Takada (Président & CEO)",
+    "email": "info@skyperfectjsat.com",
+    "phone": "+81 3 5571 7800",
+    "websiteUrl": "https://www.skyperfectjsat.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-542",
+    "name": "Solafune Inc.",
+    "country": "Japon",
+    "leader": "Hajime Taira (CEO & Co-fondateur)",
+    "email": "info@solafune.com",
+    "phone": null,
+    "websiteUrl": "https://solafune.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-510",
+    "name": "Sony Space Communications Corp.",
+    "country": "Japon",
+    "leader": null,
+    "email": "press@sonyssc.com",
+    "phone": null,
+    "websiteUrl": "https://www.sonyssc.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-407",
+    "name": "Space BD Inc.",
+    "country": "Japon",
+    "leader": "Koji Yano (CEO & Fondateur)",
+    "email": "info@spacebd.com",
+    "phone": "+81 3 6455 0450",
+    "websiteUrl": "https://spacebd.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-680",
+    "name": "Space Compass Corporation",
+    "country": "Japon",
+    "leader": "Taro Kozuka (CEO)",
+    "email": "sc-pr@space-compass.com",
+    "phone": "+81 3 5309 9900",
+    "websiteUrl": "https://space-compass.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-543",
+    "name": "Space One Co. Ltd",
+    "country": "Japon",
+    "leader": "Masamitsu Mori (CEO)",
+    "email": "info@space-one.co.jp",
+    "phone": "+81 3 6858 7700",
+    "websiteUrl": "https://www.space-one.co.jp",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-255",
+    "name": "Synspective Inc.",
+    "country": "Japon",
+    "leader": "Motoyuki Arai (CEO & Fondateur)",
+    "email": "info@synspective.com",
+    "phone": null,
+    "websiteUrl": "https://synspective.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-455",
+    "name": "Tanegashima Space Center JAXA",
+    "country": "Japon",
+    "leader": null,
+    "email": "mailto:info@philsa.gov.ph",
+    "phone": null,
+    "websiteUrl": "https://www.jaxa.jp/about/centers/tnsc/",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-338",
+    "name": "Warpspace Inc.",
+    "country": "Japon",
+    "leader": "Ryosuke Nakamura (CEO & Fondateur)",
+    "email": "info@warpspace.jp",
+    "phone": null,
+    "websiteUrl": "https://warpspace.jp",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-544",
+    "name": "iQPS - Institute for Q-shu Pioneers of Space",
+    "country": "Japon",
+    "leader": "Shunsuke Onishi (CEO & Fondateur)",
+    "email": "contact@i-qps.net",
+    "phone": null,
+    "websiteUrl": "https://i-qps.net",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-339",
+    "name": "ispace inc.",
+    "country": "Japon",
+    "leader": "Takeshi Hakamada (CEO & Fondateur)",
+    "email": "info@ispace-inc.com",
+    "phone": "+81 3 6812 9190",
+    "websiteUrl": "https://ispace-inc.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-378",
+    "name": "ispace inc.",
+    "country": "Japon",
+    "leader": "Takeshi Hakamada (CEO & Fondateur)",
+    "email": "info@ispace-inc.com",
+    "phone": null,
+    "websiteUrl": "https://ispace-inc.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-456",
+    "name": "Baïkonour Cosmodrome",
+    "country": "Kazakhstan",
+    "leader": null,
+    "email": "mailto:info@kacific.com",
+    "phone": null,
+    "websiteUrl": "https://www.roscosmos.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-340",
+    "name": "Spacefarm Sdn Bhd",
+    "country": "Malaisie",
+    "leader": null,
+    "email": "info@spacefarm.my",
+    "phone": null,
+    "websiteUrl": "https://spacefarm.my",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-684",
+    "name": "Agence Latinoaméricaine et Caribéenne de l'Es",
+    "country": "Mexique",
+    "leader": "Dr. Salvador Landeros Ayala (Secrétaire",
+    "email": "contacto@aem.gob.mx",
+    "phone": "+52 56 5297 8421",
+    "websiteUrl": "https://www.gob.mx/aem/espaciolatinoamerica",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-444",
+    "name": "Quetzal-1 Satellite (ITESM)",
+    "country": "Mexique",
+    "leader": null,
+    "email": "mailto:info@analyticalspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.tec.mx",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-263",
+    "name": "Rocket Lab New Zealand",
+    "country": "Nouvelle-Zélande",
+    "leader": "Peter Beck (CEO & Fondateur)",
+    "email": "media@rocketlabusa.com",
+    "phone": "+64 9 929 2700",
+    "websiteUrl": "https://www.rocketlabusa.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-511",
+    "name": "Zenno Astronautics",
+    "country": "Nouvelle-Zélande",
+    "leader": null,
+    "email": "info@zenno.space",
+    "phone": null,
+    "websiteUrl": "https://zenno.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-788",
+    "name": "Gazprom Space Systems",
+    "country": "Russie",
+    "leader": "Dmitry Sevastiyanov (PDG)",
+    "email": "info@gazprom-space.ru",
+    "phone": "+7 495 000 0000",
+    "websiteUrl": "gazprom-space.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-729",
+    "name": "ISS Reshetnev Company",
+    "country": "Russie",
+    "leader": null,
+    "email": "mailto:info@nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.reshetnev.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-727",
+    "name": "Khrunichev State Research and Production Spac",
+    "country": "Russie",
+    "leader": null,
+    "email": "mailto:info@un-spider.org",
+    "phone": null,
+    "websiteUrl": "https://www.khrunichev.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-730",
+    "name": "NPO Energomash",
+    "country": "Russie",
+    "leader": null,
+    "email": "mailto:info@threshold.vc",
+    "phone": null,
+    "websiteUrl": "https://www.npoenergomash.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-731",
+    "name": "NPO Lavochkin",
+    "country": "Russie",
+    "leader": null,
+    "email": "mailto:media@viasat.com",
+    "phone": null,
+    "websiteUrl": "https://www.laspace.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-728",
+    "name": "Progress State Research and Production Rocket",
+    "country": "Russie",
+    "leader": null,
+    "email": "mailto:oosa@un.org",
+    "phone": null,
+    "websiteUrl": "https://www.progress.samara.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-726",
+    "name": "S.P. Korolev Rocket and Space Corporation Ene",
+    "country": "Russie",
+    "leader": "Igor Maltsev (PDG 2025)",
+    "email": "mailto:info@tikehaucapital.com",
+    "phone": null,
+    "websiteUrl": "https://www.energia.ru",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-341",
+    "name": "Aliena Pte Ltd",
+    "country": "Singapour",
+    "leader": "Chan Hian Long (CEO & Co-fondateur)",
+    "email": "info@aliena.sg",
+    "phone": null,
+    "websiteUrl": "https://www.aliena.sg",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-342",
+    "name": "Kacific Broadband Satellites",
+    "country": "Singapour",
+    "leader": "Christian Patouraux (CEO & Fondateur)",
+    "email": "info@kacific.com",
+    "phone": "+65 6622 2900",
+    "websiteUrl": "https://kacific.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-547",
+    "name": "ST Engineering Space (Satellite Systems)",
+    "country": "Singapour",
+    "leader": null,
+    "email": "info@stengg.com",
+    "phone": null,
+    "websiteUrl": "https://www.stengg.com/aerospace",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-690",
+    "name": "Space Faculty Private Limited",
+    "country": "Singapour",
+    "leader": "Lynette Tan (CEO & Fondatrice)",
+    "email": "info@spacefaculty.io",
+    "phone": "+65 6325 5632",
+    "websiteUrl": "https://spacefaculty.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-379",
+    "name": "TiSpace Taiwan",
+    "country": "Taiwan",
+    "leader": null,
+    "email": "mailto:info@arabsat.com",
+    "phone": null,
+    "websiteUrl": "https://tispace.com.tw",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-793",
+    "name": "Roketsan A.Ş.",
+    "country": "Turquie",
+    "leader": "Murat Ikinci (PDG)",
+    "email": "info@roketsan.com.tr",
+    "phone": "+90 312 000 0000",
+    "websiteUrl": "roketsan.com.tr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-811",
+    "name": "Turkish Aerospace Industries Space Division",
+    "country": "Turquie",
+    "leader": "Temel Kotil (PDG TAI)",
+    "email": "space@tai.com.tr",
+    "phone": "+90 312 000 0000",
+    "websiteUrl": "tai.com.tr",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-314",
+    "name": "ABL Space Systems",
+    "country": "États-Unis",
+    "leader": "Harry O'Toole (CEO & Co-fondateur)",
+    "email": "info@ablspacesystems.com",
+    "phone": null,
+    "websiteUrl": "https://ablspacesystems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-218",
+    "name": "AST SpaceMobile",
+    "country": "États-Unis",
+    "leader": "Abel Avellan (CEO & Fondateur)",
+    "email": "info@ast-science.com",
+    "phone": null,
+    "websiteUrl": "https://ast-science.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-569",
+    "name": "AWS Ground Station Amazon",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@aws.amazon.com",
+    "phone": null,
+    "websiteUrl": "https://aws.amazon.com/ground-station",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-677",
+    "name": "Aalyria",
+    "country": "États-Unis",
+    "leader": "Chris Taylor (CEO & Fondateur)",
+    "email": "info@aalyria.com",
+    "phone": "+1 925 290 0100",
+    "websiteUrl": "https://www.aalyria.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-486",
+    "name": "Aetherflux",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@atlasspace.com",
+    "phone": null,
+    "websiteUrl": "https://aetherflux.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-576",
+    "name": "Amazon Project Kuiper",
+    "country": "États-Unis",
+    "leader": "Rajeev Badyal (VP Amazon Project Kuiper)",
+    "email": "amazon-pr@amazon.com",
+    "phone": null,
+    "websiteUrl": "https://www.amazon.com/kuiper",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-396",
+    "name": "Analytical Space Inc.",
+    "country": "États-Unis",
+    "leader": "Daniel Nevius (CEO)",
+    "email": "info@analyticalspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.analyticalspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-373",
+    "name": "Anduril Industries",
+    "country": "États-Unis",
+    "leader": "Palmer Luckey (Fondateur)",
+    "email": "media@anduril.com",
+    "phone": null,
+    "websiteUrl": "https://www.anduril.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-487",
+    "name": "Antaris Inc.",
+    "country": "États-Unis",
+    "leader": "Tom Barber (CEO & Co-fondateur)",
+    "email": "info@antaris.space",
+    "phone": null,
+    "websiteUrl": "https://antaris.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-236",
+    "name": "Apex Space",
+    "country": "États-Unis",
+    "leader": "Ian Cinnamon (CEO & Co-fondateur)",
+    "email": "info@apexspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.apexspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-488",
+    "name": "Apolink",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@astroforge.io",
+    "phone": null,
+    "websiteUrl": "https://apolink.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-489",
+    "name": "Arkisys Inc.",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@astrolaboratories.com",
+    "phone": null,
+    "websiteUrl": "https://arkisys.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-490",
+    "name": "Array Labs Inc.",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@atlasspace.com",
+    "phone": null,
+    "websiteUrl": "https://arraylabs.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-315",
+    "name": "Astra Space (Engines)",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@aws.amazon.com",
+    "phone": null,
+    "websiteUrl": "https://astra.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-219",
+    "name": "Astranis Space Technologies",
+    "country": "États-Unis",
+    "leader": "John Gedmark (CEO & Co-fondateur)",
+    "email": "info@astranis.com",
+    "phone": null,
+    "websiteUrl": "https://www.astranis.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-224",
+    "name": "AstroForge",
+    "country": "États-Unis",
+    "leader": "Matt Gialich (CEO & Co-fondateur)",
+    "email": "info@astroforge.io",
+    "phone": null,
+    "websiteUrl": "https://www.astroforge.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-491",
+    "name": "Astrobotic Technology",
+    "country": "États-Unis",
+    "leader": "John Thornton (CEO)",
+    "email": "info@astrobotic.com",
+    "phone": "+1 412 682 3282",
+    "websiteUrl": "https://www.astrobotic.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-408",
+    "name": "Astrolab Inc.",
+    "country": "États-Unis",
+    "leader": "Jaret Matthews (CEO & Fondateur)",
+    "email": "info@astrolaboratories.com",
+    "phone": null,
+    "websiteUrl": "https://astrolaboratories.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-570",
+    "name": "Atlas Space Operations",
+    "country": "États-Unis",
+    "leader": "Sean McDaniel (CEO & Co-fondateur)",
+    "email": "info@atlasspace.com",
+    "phone": null,
+    "websiteUrl": "https://atlasspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-492",
+    "name": "Avalanche Energy Designs",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@blueorigin.com",
+    "phone": null,
+    "websiteUrl": "https://avalanche.energy",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-215",
+    "name": "Axiom Space",
+    "country": "États-Unis",
+    "leader": "Michael Suffredini (CEO & Fondateur)",
+    "email": "info@axiomspace.com",
+    "phone": null,
+    "websiteUrl": "https://axiomspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-484",
+    "name": "BWX Technologies Space",
+    "country": "États-Unis",
+    "leader": "Rex Geveden (CEO)",
+    "email": "info@bwxt.com",
+    "phone": "+1 980 365 4300",
+    "websiteUrl": "https://www.bwxt.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-638",
+    "name": "Ball Aerospace (BAX, RTX acquisition)",
+    "country": "États-Unis",
+    "leader": "Dave Taylor (Président Ball Aerospace)",
+    "email": "info@ball.com",
+    "phone": "+1 303 939 4000",
+    "websiteUrl": "https://www.ball.com/aerospace",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-446",
+    "name": "Battelle Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@capellaspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.battelle.org",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-493",
+    "name": "Beyond Reach Labs",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@descarteslabs.com",
+    "phone": null,
+    "websiteUrl": "https://beyondreachlabs.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-575",
+    "name": "Blue Canyon Technologies",
+    "country": "États-Unis",
+    "leader": "George Stafford (Président, acquis RTX)",
+    "email": "info@bluecanyontech.com",
+    "phone": "+1 303 565 0760",
+    "websiteUrl": "https://bluecanyontech.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-017",
+    "name": "Blue Origin LLC",
+    "country": "États-Unis",
+    "leader": "Dave Limp (CEO)",
+    "email": "media@blueorigin.com",
+    "phone": "+1 253 872 0600",
+    "websiteUrl": "https://www.blueorigin.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-636",
+    "name": "Boeing Defense Space & Security",
+    "country": "États-Unis",
+    "leader": "Todd Citron (CTO Boeing Defense & Space)",
+    "email": "media@boeing.com",
+    "phone": null,
+    "websiteUrl": "https://www.boeing.com/defense",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-363",
+    "name": "COMSPOC Corporation",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@comspoc.com",
+    "phone": null,
+    "websiteUrl": "https://comspoc.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-647",
+    "name": "Caltech GALCIT - Graduate Aerospace Laborator",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@galcit.caltech.edu",
+    "phone": null,
+    "websiteUrl": "https://galcit.caltech.edu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-040",
+    "name": "Capella Space Corp.",
+    "country": "États-Unis",
+    "leader": "Payam Banazadeh (CEO & Fondateur)",
+    "email": "info@capellaspace.com",
+    "phone": "+1 650 243 1965",
+    "websiteUrl": "https://www.capellaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-316",
+    "name": "Catalyx Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@ae.gatech.edu",
+    "phone": null,
+    "websiteUrl": "https://www.catalyxspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-494",
+    "name": "CesiumAstro Inc.",
+    "country": "États-Unis",
+    "leader": "Shey Sabripour (CEO & Fondateur)",
+    "email": "info@cesiumastro.com",
+    "phone": null,
+    "websiteUrl": "https://www.cesiumastro.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-577",
+    "name": "Chaos Industries",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@epsilon3.io",
+    "phone": null,
+    "websiteUrl": "https://www.chaosindustries.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-309",
+    "name": "Descartes Labs",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@descarteslabs.com",
+    "phone": null,
+    "websiteUrl": "https://www.descarteslabs.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-635",
+    "name": "DigitalGlobe (groupe Maxar)",
+    "country": "États-Unis",
+    "leader": "Dan Jablonsky (CEO Maxar)",
+    "email": "media@maxar.com",
+    "phone": "+1 303 684 4000",
+    "websiteUrl": "https://www.maxar.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-495",
+    "name": "EOI Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@ae.gatech.edu",
+    "phone": null,
+    "websiteUrl": "https://eoispace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-641",
+    "name": "EchoStar Corporation",
+    "country": "États-Unis",
+    "leader": "Hamid Akhavan (CEO EchoStar)",
+    "email": "media@echostar.com",
+    "phone": null,
+    "websiteUrl": "https://www.echostar.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-578",
+    "name": "Elevation Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@gdmissionsystems.com",
+    "phone": null,
+    "websiteUrl": "https://www.elevationspace.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-678",
+    "name": "Epsilon3",
+    "country": "États-Unis",
+    "leader": "Laura Crabtree (CEO & Co-fondatrice)",
+    "email": "info@epsilon3.io",
+    "phone": "+1 310 620 3100",
+    "websiteUrl": "https://www.epsilon3.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-364",
+    "name": "ExoAnalytic Solutions",
+    "country": "États-Unis",
+    "leader": "Doug Hendrix (CEO)",
+    "email": "info@exoanalytic.com",
+    "phone": null,
+    "websiteUrl": "https://exoanalytic.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-217",
+    "name": "Firefly Aerospace",
+    "country": "États-Unis",
+    "leader": "Jason Kim (CEO)",
+    "email": "info@fireflyspace.com",
+    "phone": null,
+    "websiteUrl": "https://fireflyspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-799",
+    "name": "Firefly Aerospace",
+    "country": "États-Unis",
+    "leader": "Jason Kim (CEO)",
+    "email": "info@firefly.com",
+    "phone": "+1 512 000 0000",
+    "websiteUrl": "firefly.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-579",
+    "name": "Firehawk Aerospace",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@l3harris.com",
+    "phone": null,
+    "websiteUrl": "https://www.firehawk-aerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-485",
+    "name": "General Atomics Electromagnetic Systems",
+    "country": "États-Unis",
+    "leader": "Scott Forney (Président GA-EMS)",
+    "email": "info@ga.com",
+    "phone": "+1 858 455 3000",
+    "websiteUrl": "https://www.ga.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-532",
+    "name": "General Dynamics Mission Systems - Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "media@gdmissionsystems.com",
+    "phone": null,
+    "websiteUrl": "https://gdmissionsystems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-648",
+    "name": "Georgia Tech - Daniel Guggenheim Aerospace",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@ae.gatech.edu",
+    "phone": null,
+    "websiteUrl": "https://ae.gatech.edu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-238",
+    "name": "Globalstar Inc.",
+    "country": "États-Unis",
+    "leader": "Tim Taylor (CEO)",
+    "email": "media@globalstar.com",
+    "phone": "+1 408 933 4000",
+    "websiteUrl": "https://www.globalstar.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-231",
+    "name": "HawkEye 360",
+    "country": "États-Unis",
+    "leader": "John Serafini (CEO)",
+    "email": "info@hawkeye360.com",
+    "phone": null,
+    "websiteUrl": "https://www.hawkeye360.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-574",
+    "name": "Heliospace Corporation",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@lockheedmartin.com",
+    "phone": null,
+    "websiteUrl": "https://www.heliospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-580",
+    "name": "Hubble Network",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@kayhanspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.hubblenetwork.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-642",
+    "name": "Hughes Network Systems",
+    "country": "États-Unis",
+    "leader": "Hamid Akhavan (CEO EchoStar/Hughes)",
+    "email": "media@hughes.com",
+    "phone": null,
+    "websiteUrl": "https://www.hughes.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-221",
+    "name": "Impulse Space",
+    "country": "États-Unis",
+    "leader": "Tom Mueller (CEO & Fondateur)",
+    "email": "info@impulsespace.com",
+    "phone": null,
+    "websiteUrl": "https://www.impulsespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-237",
+    "name": "Intuitive Machines",
+    "country": "États-Unis",
+    "leader": "Steve Altemus (CEO & Co-fondateur)",
+    "email": "info@intuitivemachines.com",
+    "phone": null,
+    "websiteUrl": "https://www.intuitivemachines.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-800",
+    "name": "Intuitive Machines",
+    "country": "États-Unis",
+    "leader": "Steve Altemus (CEO)",
+    "email": "info@intuitivemachines.com",
+    "phone": "+1 281 000 0000",
+    "websiteUrl": "intuitivemachines.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-015",
+    "name": "Iridium Communications Inc.",
+    "country": "États-Unis",
+    "leader": "Matt Desch (CEO)",
+    "email": "media@iridium.com",
+    "phone": "+1 703 759 6900",
+    "websiteUrl": "https://www.iridium.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-397",
+    "name": "K2 Space",
+    "country": "États-Unis",
+    "leader": "Karan Kunjur (CEO & Co-fondateur)",
+    "email": "info@k2space.co",
+    "phone": null,
+    "websiteUrl": "https://www.k2space.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-496",
+    "name": "Karman+ Inc.",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@leolabs.space",
+    "phone": null,
+    "websiteUrl": "https://karmanplus.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-365",
+    "name": "Kayhan Space",
+    "country": "États-Unis",
+    "leader": "Araz Feyzi (CEO & Co-fondateur)",
+    "email": "info@kayhanspace.com",
+    "phone": null,
+    "websiteUrl": "https://kayhanspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-639",
+    "name": "L3Harris Technologies Space",
+    "country": "États-Unis",
+    "leader": "Aerojet Rocketdyne - Christopher Kubasik",
+    "email": "media@l3harris.com",
+    "phone": null,
+    "websiteUrl": "https://www.l3harris.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-640",
+    "name": "Lanteris Space Systems (ex-Maxar Space, ex-SS",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@lanteris.space",
+    "phone": null,
+    "websiteUrl": "https://lanteris.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-643",
+    "name": "Launcher Inc. (acquis par Vast)",
+    "country": "États-Unis",
+    "leader": "Max Haot (CEO Vast)",
+    "email": "info@launcherspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.launcherspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-571",
+    "name": "Leaf Space Inc.",
+    "country": "États-Unis",
+    "leader": "Jonata Puglia (CEO & Co-fondateur)",
+    "email": "info@leaf.space",
+    "phone": null,
+    "websiteUrl": "https://leaf.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-531",
+    "name": "Leidos Holdings - Space",
+    "country": "États-Unis",
+    "leader": "Tom Bell (CEO)",
+    "email": "info@leidos.com",
+    "phone": null,
+    "websiteUrl": "https://www.leidos.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-366",
+    "name": "LeoLabs Inc.",
+    "country": "États-Unis",
+    "leader": "Dan Ceperley (CEO & Co-fondateur)",
+    "email": "info@leolabs.space",
+    "phone": null,
+    "websiteUrl": "https://leolabs.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-018",
+    "name": "Lockheed Martin Space",
+    "country": "États-Unis",
+    "leader": "Robert K. Lightfoot (VP Space)",
+    "email": "media@lockheedmartin.com",
+    "phone": "+1 301 897 6000",
+    "websiteUrl": "https://www.lockheedmartin.com/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-795",
+    "name": "Lockheed Martin Space Systems",
+    "country": "États-Unis",
+    "leader": "Robert Lightfoot (Prés. Space)",
+    "email": "space@lm.com",
+    "phone": "+1 303 971 4000",
+    "websiteUrl": "lockheedmartin.com/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-637",
+    "name": "Lockheed Martin Space Systems (LM Space)",
+    "country": "États-Unis",
+    "leader": "Frank St. John (EVP RMS Lockheed)",
+    "email": "media@lockheedmartin.com",
+    "phone": null,
+    "websiteUrl": "https://www.lockheedmartin.com/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-227",
+    "name": "Loft Orbital Solutions",
+    "country": "États-Unis",
+    "leader": "Alexei Roizman (CEO) - Pierre-Damien Vau",
+    "email": "info@loftorbital.com",
+    "phone": "+1 650 741 3488",
+    "websiteUrl": "https://www.loftorbital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-644",
+    "name": "Lunewave Inc.",
+    "country": "États-Unis",
+    "leader": "Hao Xin (CEO & Fondateur)",
+    "email": "info@lunewave.com",
+    "phone": null,
+    "websiteUrl": "https://lunewave.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-581",
+    "name": "Lux Aeterna",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@moog.com",
+    "phone": null,
+    "websiteUrl": "https://luxaeterna.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-317",
+    "name": "Lynk Global",
+    "country": "États-Unis",
+    "leader": "Charles Miller (CEO & Co-fondateur)",
+    "email": "info@lynk.world",
+    "phone": null,
+    "websiteUrl": "https://lynk.world",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-649",
+    "name": "MIT - Department of Aeronautics and Astronaut",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@aeroastro.mit.edu",
+    "phone": null,
+    "websiteUrl": "https://aeroastro.mit.edu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-398",
+    "name": "Maverick Space Systems",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@maverickspace.com",
+    "phone": null,
+    "websiteUrl": "https://maverickspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-582",
+    "name": "Max Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:chelsey.n.ballarte@nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.maxspace.co",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-013",
+    "name": "Maxar Technologies",
+    "country": "États-Unis",
+    "leader": "Biggs Daniel (CEO, Maxar)",
+    "email": "media@maxar.com",
+    "phone": "+1 303 684 4000",
+    "websiteUrl": "https://www.maxar.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-801",
+    "name": "Maxar Technologies (Advent)",
+    "country": "États-Unis",
+    "leader": "Daniel Jablonsky (CEO)",
+    "email": "info@maxar.com",
+    "phone": "+1 303 684 4000",
+    "websiteUrl": "maxar.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-229",
+    "name": "Momentus Inc.",
+    "country": "États-Unis",
+    "leader": "John Rood (CEO)",
+    "email": "info@momentus.space",
+    "phone": null,
+    "websiteUrl": "https://momentus.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-235",
+    "name": "Moog Inc. Space Group",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@moog.com",
+    "phone": null,
+    "websiteUrl": "https://www.moog.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-399",
+    "name": "Moon Express",
+    "country": "États-Unis",
+    "leader": "Robert D. Richards (CEO & Co-fondateur)",
+    "email": "info@moonexpress.com",
+    "phone": null,
+    "websiteUrl": "https://moonexpress.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-225",
+    "name": "Muon Space",
+    "country": "États-Unis",
+    "leader": "Jonathon Bryson (CEO)",
+    "email": "info@muonspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.muonspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-400",
+    "name": "Muon Space (FireSat)",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@nro.gov",
+    "phone": null,
+    "websiteUrl": "https://www.muonspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-630",
+    "name": "NASA Goddard Space Flight Center",
+    "country": "États-Unis",
+    "leader": "Yvette Smith (Dir. Comms Goddard)",
+    "email": "hq-media@mail.nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nasa.gov/goddard",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-631",
+    "name": "NASA Jet Propulsion Laboratory",
+    "country": "États-Unis",
+    "leader": "Ian O'Neill (Media Relations JPL)",
+    "email": "media@jpl.nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.jpl.nasa.gov",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-632",
+    "name": "NASA Johnson Space Center",
+    "country": "États-Unis",
+    "leader": "Chelsey Ballarte (News Chief JSC)",
+    "email": "chelsey.n.ballarte@nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nasa.gov/johnson",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-633",
+    "name": "NASA Langley Research Center",
+    "country": "États-Unis",
+    "leader": "Tél. +1 757-864-6120 (Langley)",
+    "email": "hq-media@mail.nasa.gov",
+    "phone": null,
+    "websiteUrl": "https://www.nasa.gov/langley",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-318",
+    "name": "Nanoracks LLC (Voyager Space)",
+    "country": "États-Unis",
+    "leader": "Dylan Taylor (CEO, Voyager Space)",
+    "email": "info@nanoracks.com",
+    "phone": "+1 281 755 1000",
+    "websiteUrl": "https://nanoracks.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-572",
+    "name": "Niantic Spatial Platform",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@pppl.gov",
+    "phone": null,
+    "websiteUrl": "https://nianticlabs.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-694",
+    "name": "Noosphere Ventures Partners",
+    "country": "États-Unis",
+    "leader": "Max Polyakov (Fondateur & Managing Partn",
+    "email": "info@noosphere.vc",
+    "phone": "+1 650 493 3344",
+    "websiteUrl": "https://www.noosphere.vc",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-367",
+    "name": "NorthStar Earth & Space",
+    "country": "États-Unis",
+    "leader": "Stewart Bain (CEO & Co-fondateur)",
+    "email": "info@northstar.space",
+    "phone": null,
+    "websiteUrl": "https://northstar.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-019",
+    "name": "Northrop Grumman Space Systems",
+    "country": "États-Unis",
+    "leader": "Kirk Pysher (VP Space Systems)",
+    "email": "media@northropgrumman.com",
+    "phone": "+1 703 280 2900",
+    "websiteUrl": "https://www.northropgrumman.com/space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-796",
+    "name": "Northrop Grumman Space Systems",
+    "country": "États-Unis",
+    "leader": "Dave Porras (VP Space)",
+    "email": "space@ngc.com",
+    "phone": "+1 703 280 2900",
+    "websiteUrl": "northropgrumman.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-573",
+    "name": "Northwood Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@pppl.gov",
+    "phone": null,
+    "websiteUrl": "https://www.northwoodspace.io",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-395",
+    "name": "Omnispace LLC",
+    "country": "États-Unis",
+    "leader": "Ram Viswanathan (CEO)",
+    "email": "info@omnispace.com",
+    "phone": null,
+    "websiteUrl": "https://omnispace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-228",
+    "name": "Orbit Fab",
+    "country": "États-Unis",
+    "leader": "Daniel Faber (CEO & Fondateur)",
+    "email": "info@orbitfab.com",
+    "phone": null,
+    "websiteUrl": "https://www.orbitfab.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-497",
+    "name": "Orbital Composites",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@primemoverslab.com",
+    "phone": null,
+    "websiteUrl": "https://orbitalcomposites.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-310",
+    "name": "Orbital Insight",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@privateer.com",
+    "phone": null,
+    "websiteUrl": "https://www.privateer.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-498",
+    "name": "Orbital Mining Corporation",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@princetonsatellite.com",
+    "phone": null,
+    "websiteUrl": "https://orbitalmining.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-374",
+    "name": "Orbital Reef (Blue Origin + Sierra Space)",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@orbitalreef.com",
+    "phone": null,
+    "websiteUrl": "https://www.orbitalreef.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-583",
+    "name": "Outpost Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@quantumspace.us",
+    "phone": null,
+    "websiteUrl": "https://www.outpost.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-499",
+    "name": "Overview Energy",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@rocketlabusa.com",
+    "phone": null,
+    "websiteUrl": "https://overview.energy",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-005",
+    "name": "Planet Labs PBC",
+    "country": "États-Unis",
+    "leader": "Will Marshall (CEO & Co-fondateur)",
+    "email": "contact@planet.com",
+    "phone": "+1 415 829 3313",
+    "websiteUrl": "https://www.planet.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-798",
+    "name": "Planet Labs PBC",
+    "country": "États-Unis",
+    "leader": "Will Marshall (CEO & Co-fondateur)",
+    "email": "info@planet.com",
+    "phone": "+1 415 000 0000",
+    "websiteUrl": "planet.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-691",
+    "name": "Prime Movers Lab",
+    "country": "États-Unis",
+    "leader": "Dakin Sloss (CEO & Fondateur)",
+    "email": "info@primemoverslab.com",
+    "phone": "+1 307 734 8000",
+    "websiteUrl": "https://primemoverslab.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-634",
+    "name": "Princeton Plasma Physics Laboratory",
+    "country": "États-Unis",
+    "leader": "Dr. Steve Cowley (Directeur)",
+    "email": "info@pppl.gov",
+    "phone": "+1 609 243 2000",
+    "websiteUrl": "https://www.pppl.gov",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-483",
+    "name": "Princeton Satellite Systems",
+    "country": "États-Unis",
+    "leader": "Michael Paluszek (CEO & Fondateur)",
+    "email": "info@princetonsatellite.com",
+    "phone": "+1 609 275 9606",
+    "websiteUrl": "https://www.princetonsatellite.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-650",
+    "name": "Purdue University - School of Aeronautics",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@engineering.purdue.edu",
+    "phone": null,
+    "websiteUrl": "https://engineering.purdue.edu/AAE",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-645",
+    "name": "Quantum Space LLC",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@quantumspace.us",
+    "phone": null,
+    "websiteUrl": "https://quantumspace.us",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-584",
+    "name": "Radian Aerospace",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@rivadaspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.radianspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-473",
+    "name": "Rebel Space Technologies",
+    "country": "États-Unis",
+    "leader": "Carrie Hernandez (CEO & Co-fondatrice)",
+    "email": "info@rebelspace.tech",
+    "phone": null,
+    "websiteUrl": "https://rebelspace.tech",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-585",
+    "name": "Reditus Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@slingshotaerospace.com",
+    "phone": null,
+    "websiteUrl": "https://www.reditus.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-368",
+    "name": "Redwire Space",
+    "country": "États-Unis",
+    "leader": "Andrew Rush (CEO)",
+    "email": "info@redwirespace.com",
+    "phone": null,
+    "websiteUrl": "https://redwirespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-500",
+    "name": "Reflect Orbital",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@sierraspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.reflectorbital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-216",
+    "name": "Relativity Space",
+    "country": "États-Unis",
+    "leader": "Tim Ellis (CEO & Co-fondateur)",
+    "email": "media@relativityspace.com",
+    "phone": "+1 424 393 0000",
+    "websiteUrl": "https://relativityspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-802",
+    "name": "Relativity Space",
+    "country": "États-Unis",
+    "leader": "Eric Schmidt (CEO depuis mars 2025)",
+    "email": "hello@relativityspace.com",
+    "phone": "+1 562 000 0000",
+    "websiteUrl": "relativityspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-646",
+    "name": "Relativity Space Terran R",
+    "country": "États-Unis",
+    "leader": "Tim Ellis (CEO & Co-fondateur)",
+    "email": "media@relativityspace.com",
+    "phone": "+1 424 393 0000",
+    "websiteUrl": "https://www.relativityspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-369",
+    "name": "Rivada Space Networks",
+    "country": "États-Unis",
+    "leader": "Declan Ganley (CEO & Fondateur)",
+    "email": "info@rivadaspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.rivadaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-012",
+    "name": "Rocket Lab USA",
+    "country": "États-Unis",
+    "leader": "Peter Beck (CEO & Fondateur)",
+    "email": "media@rocketlabusa.com",
+    "phone": "+1 714 465 5737",
+    "websiteUrl": "https://www.rocketlabusa.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-797",
+    "name": "Rocket Lab USA Inc.",
+    "country": "États-Unis",
+    "leader": "Peter Beck (CEO & Fondateur)",
+    "email": "info@rocketlabusa.com",
+    "phone": "+1 562 000 0000",
+    "websiteUrl": "rocketlabusa.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-445",
+    "name": "Satellogic Platform",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@spacex.com",
+    "phone": null,
+    "websiteUrl": "https://satellogic.com/platform",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-370",
+    "name": "Shield AI",
+    "country": "États-Unis",
+    "leader": "Ryan Tseng (CEO & Co-fondateur)",
+    "email": "info@shield.ai",
+    "phone": null,
+    "websiteUrl": "https://shield.ai",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-234",
+    "name": "Sierra Space",
+    "country": "États-Unis",
+    "leader": "Tom Vice (CEO)",
+    "email": "info@sierraspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.sierraspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-311",
+    "name": "Skylo Technologies",
+    "country": "États-Unis",
+    "leader": "Partho Bhowmick (CEO)",
+    "email": "info@skylo.tech",
+    "phone": null,
+    "websiteUrl": "https://www.skylo.tech",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-371",
+    "name": "Slingshot Aerospace",
+    "country": "États-Unis",
+    "leader": "Melanie Stricklan (CEO & Co-fondatrice)",
+    "email": "info@slingshotaerospace.com",
+    "phone": null,
+    "websiteUrl": "https://www.slingshotaerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-232",
+    "name": "Space Capital",
+    "country": "États-Unis",
+    "leader": "Chad Anderson (CEO & Fondateur)",
+    "email": "info@spacecapital.com",
+    "phone": null,
+    "websiteUrl": "https://www.spacecapital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-002",
+    "name": "Space Exploration Technologies Corp.",
+    "country": "États-Unis",
+    "leader": "Elon Musk (CEO & CTO)",
+    "email": "media@spacex.com",
+    "phone": "+1 310 363 6000",
+    "websiteUrl": "https://www.spacex.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-501",
+    "name": "Space Nuclear Power Corporation",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@terranorbital.com",
+    "phone": null,
+    "websiteUrl": "https://spacenuclearpower.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-319",
+    "name": "Space Perspective",
+    "country": "États-Unis",
+    "leader": "Jane Poynter (CEO & Co-fondatrice)",
+    "email": "info@spaceperspective.com",
+    "phone": null,
+    "websiteUrl": "https://www.spaceperspective.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-312",
+    "name": "SpaceKnow Inc.",
+    "country": "États-Unis",
+    "leader": "Jan Docekal (CEO)",
+    "email": "info@spaceknow.com",
+    "phone": null,
+    "websiteUrl": "https://spaceknow.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-372",
+    "name": "SpaceNav LLC",
+    "country": "États-Unis",
+    "leader": "Scott Glubke (CEO)",
+    "email": "info@spacenav.com",
+    "phone": null,
+    "websiteUrl": "https://spacenav.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-586",
+    "name": "SpacePharma R&D",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@starlab-space.com",
+    "phone": null,
+    "websiteUrl": "https://www.spacepharma.health",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-320",
+    "name": "SpinLaunch",
+    "country": "États-Unis",
+    "leader": "Massimiliano Ladovaz (CEO)",
+    "email": "info@spinlaunch.com",
+    "phone": null,
+    "websiteUrl": "https://www.spinlaunch.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-042",
+    "name": "Spire Global Inc.",
+    "country": "États-Unis",
+    "leader": "Peter Platzer (CEO & Co-fondateur)",
+    "email": "info@spire.com",
+    "phone": "+1 415 633 5111",
+    "websiteUrl": "https://spire.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-502",
+    "name": "Star Catcher Industries",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:media@spacex.com",
+    "phone": null,
+    "websiteUrl": "https://www.starcatcher.us",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-693",
+    "name": "Starbridge Venture Capital",
+    "country": "États-Unis",
+    "leader": "Peter Platzer (Associé)",
+    "email": "info@starbridge.vc",
+    "phone": "+1 202 450 0100",
+    "websiteUrl": "https://starbridge.vc",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-503",
+    "name": "Starcloud Inc.",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@lasp.colorado.edu",
+    "phone": null,
+    "websiteUrl": "https://starcloud.xyz",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-223",
+    "name": "Starfish Space",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@starfishspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.starfishspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-375",
+    "name": "Starlab Space LLC",
+    "country": "États-Unis",
+    "leader": "Nanoracks - Dylan Taylor (CEO, Voyager S",
+    "email": "info@starlab-space.com",
+    "phone": null,
+    "websiteUrl": "https://starlab-space.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-233",
+    "name": "Starship Program (SpaceX)",
+    "country": "États-Unis",
+    "leader": "Elon Musk (CEO & CTO) - Programme Starsh",
+    "email": "media@spacex.com",
+    "phone": null,
+    "websiteUrl": "https://www.spacex.com/vehicles/starship",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-676",
+    "name": "Stoke Space Technologies",
+    "country": "États-Unis",
+    "leader": "Andy Lapsa (CEO & Co-fondateur)",
+    "email": "info@stokespace.com",
+    "phone": "+1 253 867 2400",
+    "websiteUrl": "https://www.stokespace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-376",
+    "name": "Swarm Technologies (SpaceX)",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "media@spacex.com",
+    "phone": null,
+    "websiteUrl": "https://www.spacex.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-447",
+    "name": "Terran Orbital Corporation",
+    "country": "États-Unis",
+    "leader": "Marc Bell (CEO)",
+    "email": "info@terranorbital.com",
+    "phone": "+1 571 308 4430",
+    "websiteUrl": "https://terranorbital.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-504",
+    "name": "Tesseract",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@lpl.arizona.edu",
+    "phone": null,
+    "websiteUrl": "https://tesseractspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-505",
+    "name": "TransAstra Corporation",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@lasp.colorado.edu",
+    "phone": null,
+    "websiteUrl": "https://transastracorp.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-222",
+    "name": "True Anomaly",
+    "country": "États-Unis",
+    "leader": "Even Rogers (CEO & Co-fondateur)",
+    "email": "info@trueanomaly.space",
+    "phone": "+1 719 309 1726",
+    "websiteUrl": "https://trueanomaly.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-226",
+    "name": "Turion Space",
+    "country": "États-Unis",
+    "leader": "Ryan Westphal (CEO)",
+    "email": "info@turionspace.com",
+    "phone": null,
+    "websiteUrl": "https://turionspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-692",
+    "name": "TypeOne Ventures",
+    "country": "États-Unis",
+    "leader": "Chad Anderson (GP)",
+    "email": "info@typeonevc.com",
+    "phone": null,
+    "websiteUrl": "https://www.typeonevc.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-230",
+    "name": "Umbra Space",
+    "country": "États-Unis",
+    "leader": "David Langan (CEO & Co-fondateur)",
+    "email": "info@umbra.space",
+    "phone": null,
+    "websiteUrl": "https://umbra.space",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-533",
+    "name": "United Launch Alliance",
+    "country": "États-Unis",
+    "leader": "Tory Bruno (CEO)",
+    "email": "info@ulalaunch.com",
+    "phone": "+1 303 977 5000",
+    "websiteUrl": "https://www.ulalaunch.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-652",
+    "name": "University of Colorado Boulder - LASP",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@lasp.colorado.edu",
+    "phone": null,
+    "websiteUrl": "https://lasp.colorado.edu",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-313",
+    "name": "Ursa Space Systems",
+    "country": "États-Unis",
+    "leader": "Peter Bajcsy (Dir. Science)",
+    "email": "info@ursaspace.com",
+    "phone": null,
+    "websiteUrl": "https://www.ursaspace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-220",
+    "name": "Varda Space Industries",
+    "country": "États-Unis",
+    "leader": "Will Bruey (CEO & Co-fondateur)",
+    "email": "info@varda.com",
+    "phone": null,
+    "websiteUrl": "https://varda.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-588",
+    "name": "Venus Aerospace",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@yorkspacesystems.com",
+    "phone": null,
+    "websiteUrl": "https://www.venusaerospace.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-321",
+    "name": "Virgin Galactic (Galactic LLC)",
+    "country": "États-Unis",
+    "leader": "Michael Colglazier (CEO) - Tel: +1 575 8",
+    "email": "news@virgingalactic.com",
+    "phone": null,
+    "websiteUrl": "https://www.virgingalactic.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-377",
+    "name": "Voyager Technologies Inc.",
+    "country": "États-Unis",
+    "leader": "Matthew Kuta (CEO)",
+    "email": "info@voyagertechnologies.com",
+    "phone": null,
+    "websiteUrl": "https://www.voyagertechnologies.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-534",
+    "name": "World View Enterprises",
+    "country": "États-Unis",
+    "leader": "Ryan Hartman (CEO)",
+    "email": "info@worldviewent.com",
+    "phone": null,
+    "websiteUrl": "https://worldviewent.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-394",
+    "name": "York Space Systems",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "info@yorkspacesystems.com",
+    "phone": null,
+    "websiteUrl": "https://www.yorkspacesystems.com",
+    "priority": "C"
+  },
+  {
+    "externalRef": "SP-507",
+    "name": "Zeno Power Systems",
+    "country": "États-Unis",
+    "leader": null,
+    "email": "mailto:info@cnsa.gov.cn",
+    "phone": null,
+    "websiteUrl": "https://zenopower.com",
+    "priority": "C"
+  }
+]

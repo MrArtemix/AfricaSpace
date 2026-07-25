@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /moderation
+Disallow: /claim
+Disallow: /onboarding
+Disallow: /auth
+
+Sitemap: https://africaspace.africa/sitemap.xml

@@ -1,0 +1,15 @@
+import { useEffect, useState } from "react";
+
+/** Rétrécit le header et renforce le verre au scroll. */
+export function useHeaderScroll(threshold = 24) {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > threshold);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [threshold]);
+
+  return scrolled;
+}

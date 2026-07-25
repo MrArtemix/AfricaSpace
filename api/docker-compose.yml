@@ -1,0 +1,53 @@
+# Environnement de dev local : Postgres (PostGIS + pgvector) + MinIO.
+# La prod est décrite dans ../docker-compose.prod.yml (derrière Traefik).
+name: africaspace-dev
+
+services:
+  db:
+    build:
+      context: ./docker/postgres
+    image: africaspace/postgres:16-postgis-pgvector
+    environment:
+      POSTGRES_USER: africaspace
+      POSTGRES_PASSWORD: africaspace
+      POSTGRES_DB: africaspace
+    # 5443 : 5440-5442 sont déjà pris par d'autres Postgres locaux.
+    ports:
+      - "5443:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U africaspace -d africaspace"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  minio:
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    # Ports décalés (9000/9001 occupés par un autre projet local).
+    ports:
+      - "9010:9000"
+      - "9011:9001"
+    volumes:
+      - minio_data:/data
+
+  # Crée le bucket `africaspace` au démarrage (idempotent).
+  minio-init:
+    image: minio/mc:latest
+    depends_on:
+      - minio
+    entrypoint: >
+      /bin/sh -c "
+      mc alias set local http://minio:9000 minioadmin minioadmin;
+      mc mb --ignore-existing local/africaspace;
+      mc anonymous set download local/africaspace;
+      exit 0;
+      "
+
+volumes:
+  db_data:
+  minio_data:

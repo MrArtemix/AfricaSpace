@@ -1,0 +1,19 @@
+# Only track web/ and api/ - everything else is ignored
+/*
+!/web/
+!/api/
+!.gitignore
+!/README.md
+
+# Inherited ignores for subdirectories
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.data/
+bun.lock
+bun.lockb
+.DS_Store
+.tanstack/

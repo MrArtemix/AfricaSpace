@@ -1,0 +1,2630 @@
+[
+  {
+    "entityId": "ent_000000",
+    "entityExternalRef": "SP-273",
+    "name": "Sameer Agrawal",
+    "title": "CEO ORBCOMM"
+  },
+  {
+    "entityId": "ent_000001",
+    "entityExternalRef": "SP-356",
+    "name": "Sameer Agrawal",
+    "title": "CEO ORBCOMM"
+  },
+  {
+    "entityId": "ent_000002",
+    "entityExternalRef": "SP-153",
+    "name": "Jessie Ndaba",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000003",
+    "entityExternalRef": "SP-151",
+    "name": "Riaan Nothnagel",
+    "title": "Fondateur/CEO"
+  },
+  {
+    "entityId": "ent_000004",
+    "entityExternalRef": "SP-150",
+    "name": "Bryan Dean",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000005",
+    "entityExternalRef": "SP-555",
+    "name": "Jessica Rickenbach",
+    "title": "Manager ESA BIC SA"
+  },
+  {
+    "entityId": "ent_000006",
+    "entityExternalRef": "SP-603",
+    "name": "Dr. Michael Gaylard",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000007",
+    "entityExternalRef": "SP-381",
+    "name": "Dr. Thulani Dlamini",
+    "title": "PDG CSIR"
+  },
+  {
+    "entityId": "ent_000009",
+    "entityExternalRef": "SP-152",
+    "name": "Bernardt van der Berg",
+    "title": "CEO Simera Sense"
+  },
+  {
+    "entityId": "ent_000010",
+    "entityExternalRef": "SP-272",
+    "name": "Dr. Fernando Camilo",
+    "title": "Chief Scientist"
+  },
+  {
+    "entityId": "ent_000011",
+    "entityExternalRef": "SP-422",
+    "name": "Mr Humbulani Mudau",
+    "title": "CEO depuis 1er avril 2023"
+  },
+  {
+    "entityId": "ent_000011",
+    "entityExternalRef": "SP-422",
+    "name": "Siege Pretoria",
+    "title": null
+  },
+  {
+    "entityId": "ent_000012",
+    "entityExternalRef": "SP-155",
+    "name": "Prof. Garth Milne (Dir. ESL",
+    "title": null
+  },
+  {
+    "entityId": "ent_000012",
+    "entityExternalRef": "SP-155",
+    "name": "Stellenbosch Univ.)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000013",
+    "entityExternalRef": "SP-156",
+    "name": "Dr. Dawie de Wet (CEO",
+    "title": null
+  },
+  {
+    "entityId": "ent_000013",
+    "entityExternalRef": "SP-156",
+    "name": "Q-KON Africa)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000014",
+    "entityExternalRef": "SP-154",
+    "name": "Prof. Tawana Kupe",
+    "title": "Vice-Chancelier UP"
+  },
+  {
+    "entityId": "ent_000015",
+    "entityExternalRef": "SP-471",
+    "name": "Wrenelle Stander",
+    "title": "PDG Wesgro"
+  },
+  {
+    "entityId": "ent_000016",
+    "entityExternalRef": "SP-163",
+    "name": "Azzedine Oussedik",
+    "title": "DG ASAL"
+  },
+  {
+    "entityId": "ent_000017",
+    "entityExternalRef": "SP-169",
+    "name": "Mário Oliveira",
+    "title": "Min. MINTTICS Angola"
+  },
+  {
+    "entityId": "ent_000018",
+    "entityExternalRef": "SP-604",
+    "name": "Mario Oliveira",
+    "title": "Min. Telecommunications Angola"
+  },
+  {
+    "entityId": "ent_000018",
+    "entityExternalRef": "SP-604",
+    "name": "AngoSat-2",
+    "title": "2022"
+  },
+  {
+    "entityId": "ent_000019",
+    "entityExternalRef": "SP-274",
+    "name": "Dr. Thebe Medupe",
+    "title": "DG Botswana Space Agency"
+  },
+  {
+    "entityId": "ent_000019",
+    "entityExternalRef": "SP-274",
+    "name": "BotSat-1 prevu 2025",
+    "title": null
+  },
+  {
+    "entityId": "ent_000020",
+    "entityExternalRef": "SP-382",
+    "name": "Dr. Philemon Zoua",
+    "title": "DG ASC Cameroun"
+  },
+  {
+    "entityId": "ent_000021",
+    "entityExternalRef": "SP-423",
+    "name": "Dr. Philémon Zoua",
+    "title": "DG ASC"
+  },
+  {
+    "entityId": "ent_000022",
+    "entityExternalRef": "SP-034",
+    "name": "DG non encore nomme",
+    "title": null
+  },
+  {
+    "entityId": "ent_000022",
+    "entityExternalRef": "SP-034",
+    "name": "Min. tutelle: Prof. Adama Diawara",
+    "title": "+225 27 22 48 07 07"
+  },
+  {
+    "entityId": "ent_000023",
+    "entityExternalRef": "SP-033",
+    "name": "Comite organisateur ASPEX",
+    "title": null
+  },
+  {
+    "entityId": "ent_000023",
+    "entityExternalRef": "SP-033",
+    "name": "FES maitrise d'oeuvre",
+    "title": null
+  },
+  {
+    "entityId": "ent_000024",
+    "entityExternalRef": "SP-032",
+    "name": "Direction Fondation Eburnie Space",
+    "title": null
+  },
+  {
+    "entityId": "ent_000025",
+    "entityExternalRef": "SP-383",
+    "name": "Prof. Eric AKA Kablan",
+    "title": "President UFHB"
+  },
+  {
+    "entityId": "ent_000025",
+    "entityExternalRef": "SP-383",
+    "name": "CURAT + LAPA-MF + AIA",
+    "title": null
+  },
+  {
+    "entityId": "ent_000026",
+    "entityExternalRef": "SP-702",
+    "name": "Fabrice Irie Bi",
+    "title": "DG OTIF Africa Space"
+  },
+  {
+    "entityId": "ent_000027",
+    "entityExternalRef": "SP-703",
+    "name": "Boubacar Fofana",
+    "title": "President UKA"
+  },
+  {
+    "entityId": "ent_000027",
+    "entityExternalRef": "SP-703",
+    "name": "Pierre Yourougou",
+    "title": "Dir. Adj. INP-HB"
+  },
+  {
+    "entityId": "ent_000028",
+    "entityExternalRef": "SP-704",
+    "name": "DG INP-HB",
+    "title": null
+  },
+  {
+    "entityId": "ent_000028",
+    "entityExternalRef": "SP-704",
+    "name": "Partenaire UKA pour YAM-SAT CI 01",
+    "title": null
+  },
+  {
+    "entityId": "ent_000029",
+    "entityExternalRef": "SP-705",
+    "name": "Direction CURAT",
+    "title": null
+  },
+  {
+    "entityId": "ent_000029",
+    "entityExternalRef": "SP-705",
+    "name": "Campus UFHB Abidjan",
+    "title": null
+  },
+  {
+    "entityId": "ent_000030",
+    "entityExternalRef": "SP-706",
+    "name": "Bureau AIA CI",
+    "title": null
+  },
+  {
+    "entityId": "ent_000030",
+    "entityExternalRef": "SP-706",
+    "name": "Association Ivoirienne d'Astronomie",
+    "title": null
+  },
+  {
+    "entityId": "ent_000031",
+    "entityExternalRef": "SP-707",
+    "name": "1er astrophysicien CI",
+    "title": "galaxies"
+  },
+  {
+    "entityId": "ent_000031",
+    "entityExternalRef": "SP-707",
+    "name": "Laboratoire UFHB",
+    "title": null
+  },
+  {
+    "entityId": "ent_000032",
+    "entityExternalRef": "SP-710",
+    "name": "M. Yaya Sylla",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000033",
+    "entityExternalRef": "SP-711",
+    "name": "Olivier Piepsz",
+    "title": "PDG Promethe EI"
+  },
+  {
+    "entityId": "ent_000035",
+    "entityExternalRef": "SP-713",
+    "name": "Fabrice Irie Bi",
+    "title": "PDG Modelis GIS"
+  },
+  {
+    "entityId": "ent_000036",
+    "entityExternalRef": "SP-714",
+    "name": "Dr David Niamien",
+    "title": "DG EGT"
+  },
+  {
+    "entityId": "ent_000036",
+    "entityExternalRef": "SP-714",
+    "name": "Fabrice Irie Bi",
+    "title": "Co-fondateur"
+  },
+  {
+    "entityId": "ent_000038",
+    "entityExternalRef": "SP-716",
+    "name": "Direction CESIG Abidjan",
+    "title": null
+  },
+  {
+    "entityId": "ent_000039",
+    "entityExternalRef": "SP-717",
+    "name": "Equipe fondateurs GSEF",
+    "title": "alumni CURAT/UFHB/ENSEA"
+  },
+  {
+    "entityId": "ent_000042",
+    "entityExternalRef": "SP-276",
+    "name": "Prof. Dr. Sherif Sedky",
+    "title": "CEO EgSA"
+  },
+  {
+    "entityId": "ent_000043",
+    "entityExternalRef": "SP-606",
+    "name": "Prof. Donkor Ampofo",
+    "title": "Recteur ANU"
+  },
+  {
+    "entityId": "ent_000045",
+    "entityExternalRef": "SP-166",
+    "name": "Dr. Joseph B. Tandoh",
+    "title": "DG GSSTI"
+  },
+  {
+    "entityId": "ent_000045",
+    "entityExternalRef": "SP-166",
+    "name": "GhanaSat-1",
+    "title": "2017"
+  },
+  {
+    "entityId": "ent_000047",
+    "entityExternalRef": "SP-277",
+    "name": "Steve Lee",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000048",
+    "entityExternalRef": "SP-036",
+    "name": "Brig. Hillary Kipkosgei",
+    "title": "Ag. DG"
+  },
+  {
+    "entityId": "ent_000048",
+    "entityExternalRef": "SP-036",
+    "name": "Charles Mwangi",
+    "title": "Ag. Director"
+  },
+  {
+    "entityId": "ent_000049",
+    "entityExternalRef": "SP-607",
+    "name": "Dr. Taye Girma Besha",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000049",
+    "entityExternalRef": "SP-607",
+    "name": "20 Etats membres africains",
+    "title": null
+  },
+  {
+    "entityId": "ent_000052",
+    "entityExternalRef": "SP-609",
+    "name": "Mr. Driss El Hadani",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000053",
+    "entityExternalRef": "SP-164",
+    "name": "Mr. Driss El Hadani",
+    "title": "DG CRTS"
+  },
+  {
+    "entityId": "ent_000053",
+    "entityExternalRef": "SP-164",
+    "name": "Centre Royal Teledetection Spatiale Rabat",
+    "title": null
+  },
+  {
+    "entityId": "ent_000055",
+    "entityExternalRef": "SP-278",
+    "name": "Dr. Oomarsing Gokool",
+    "title": "DG MRIC"
+  },
+  {
+    "entityId": "ent_000055",
+    "entityExternalRef": "SP-278",
+    "name": "MIR-Sat 1",
+    "title": "2021, JAXA KiboCube"
+  },
+  {
+    "entityId": "ent_000056",
+    "entityExternalRef": "SP-168",
+    "name": "Timothy Ashong",
+    "title": "DG par intérim"
+  },
+  {
+    "entityId": "ent_000058",
+    "entityExternalRef": "SP-279",
+    "name": "Dr. Matthew Olumide Adepoju",
+    "title": "DG NASRDA depuis mai 2024"
+  },
+  {
+    "entityId": "ent_000058",
+    "entityExternalRef": "SP-279",
+    "name": "Ex-DG: Halilu Shaba",
+    "title": "2021-mai2024"
+  },
+  {
+    "entityId": "ent_000059",
+    "entityExternalRef": "SP-160",
+    "name": "Prof. Adenike Temidayo Oladiji",
+    "title": "Vice-Chancelière FUTA"
+  },
+  {
+    "entityId": "ent_000061",
+    "entityExternalRef": "SP-157",
+    "name": "Dr. Matthew Olumide Adepoju",
+    "title": "DG depuis mai 2024, nomme par President Tinubu"
+  },
+  {
+    "entityId": "ent_000061",
+    "entityExternalRef": "SP-157",
+    "name": "Remplace Halilu Shaba",
+    "title": "2021-mai2024"
+  },
+  {
+    "entityId": "ent_000062",
+    "entityExternalRef": "SP-425",
+    "name": "Dr. Matthew Olumide Adepoju",
+    "title": "DG NASRDA depuis mai 2024"
+  },
+  {
+    "entityId": "ent_000062",
+    "entityExternalRef": "SP-425",
+    "name": "Ex-DG: Halilu Shaba",
+    "title": "2021-mai2024"
+  },
+  {
+    "entityId": "ent_000063",
+    "entityExternalRef": "SP-158",
+    "name": "Jane Nkechi Egerton-Idehen",
+    "title": "DG NigComSat"
+  },
+  {
+    "entityId": "ent_000063",
+    "entityExternalRef": "SP-158",
+    "name": "NigComSat-2A 2028 + 2B 2029",
+    "title": null
+  },
+  {
+    "entityId": "ent_000064",
+    "entityExternalRef": "SP-159",
+    "name": "Temidayo Isaiah Oniosun",
+    "title": "DG/Fondateur"
+  },
+  {
+    "entityId": "ent_000066",
+    "entityExternalRef": "SP-280",
+    "name": "Prof. Barnabas Nawangwe",
+    "title": "Vice-Chancelier"
+  },
+  {
+    "entityId": "ent_000067",
+    "entityExternalRef": "SP-037",
+    "name": "Gaspard Twagirayezu (CEO depuis 11 sept.2024",
+    "title": null
+  },
+  {
+    "entityId": "ent_000070",
+    "entityExternalRef": "SP-281",
+    "name": "Dr. Cheikh Tidiane Dièye",
+    "title": "Ministre"
+  },
+  {
+    "entityId": "ent_000071",
+    "entityExternalRef": "SP-357",
+    "name": "Dr. Cheikh Tidiane Diaw",
+    "title": "DG Programme Spatial Senegalais"
+  },
+  {
+    "entityId": "ent_000071",
+    "entityExternalRef": "SP-357",
+    "name": "Gaindesat-1A 2024",
+    "title": null
+  },
+  {
+    "entityId": "ent_000073",
+    "entityExternalRef": "SP-558",
+    "name": "Prof. Magesa Celestine",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000074",
+    "entityExternalRef": "SP-038",
+    "name": "Prof. Dr. Sherif Sedky",
+    "title": "PDG EgSA"
+  },
+  {
+    "entityId": "ent_000074",
+    "entityExternalRef": "SP-038",
+    "name": "Egypt Space City Le Caire",
+    "title": null
+  },
+  {
+    "entityId": "ent_000075",
+    "entityExternalRef": "SP-161",
+    "name": "Prof. Dr. Islam Abou El-Magd",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000076",
+    "entityExternalRef": "SP-472",
+    "name": "Mohamed Taher Samy",
+    "title": "PDG NileSat"
+  },
+  {
+    "entityId": "ent_000077",
+    "entityExternalRef": "SP-162",
+    "name": "Mohamed Taher Samy",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000077",
+    "entityExternalRef": "SP-162",
+    "name": "Nilesat-301",
+    "title": "2022"
+  },
+  {
+    "entityId": "ent_000078",
+    "entityExternalRef": "SP-283",
+    "name": "Prof. Abebe Biotik",
+    "title": "Président AAU"
+  },
+  {
+    "entityId": "ent_000080",
+    "entityExternalRef": "SP-165",
+    "name": "Dr. Solomon Belay Tessema",
+    "title": "DG ESSTI"
+  },
+  {
+    "entityId": "ent_000080",
+    "entityExternalRef": "SP-165",
+    "name": "ETRSS-1",
+    "title": "2019"
+  },
+  {
+    "entityId": "ent_000081",
+    "entityExternalRef": "SP-427",
+    "name": "Martin Agüera",
+    "title": "Head Comm. Airbus D&S"
+  },
+  {
+    "entityId": "ent_000082",
+    "entityExternalRef": "SP-182",
+    "name": "Marta Oliveira",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000083",
+    "entityExternalRef": "SP-188",
+    "name": "Brian E. O'Toole",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000084",
+    "entityExternalRef": "SP-184",
+    "name": "Marc Heppener",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000086",
+    "entityExternalRef": "SP-429",
+    "name": "Frank Zimmermann",
+    "title": "Dir. ESOC"
+  },
+  {
+    "entityId": "ent_000089",
+    "entityExternalRef": "SP-285",
+    "name": "Stefan Schlechtriem",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000090",
+    "entityExternalRef": "SP-559",
+    "name": "Daniel Metzler",
+    "title": "CEO Isar Aerospace"
+  },
+  {
+    "entityId": "ent_000091",
+    "entityExternalRef": "SP-044",
+    "name": "Daniel Metzler",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000094",
+    "entityExternalRef": "SP-187",
+    "name": "Marco Fuchs",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000095",
+    "entityExternalRef": "SP-428",
+    "name": "Marco Fuchs",
+    "title": "CEO OHB"
+  },
+  {
+    "entityId": "ent_000096",
+    "entityExternalRef": "SP-186",
+    "name": "Sven Taubert",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000097",
+    "entityExternalRef": "SP-185",
+    "name": "Stefan Brieschenk",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000099",
+    "entityExternalRef": "SP-183",
+    "name": "Dr. Luc Bernard",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000100",
+    "entityExternalRef": "SP-474",
+    "name": "Maria Birlem",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000101",
+    "entityExternalRef": "SP-287",
+    "name": "Dr. Andreas Geisler",
+    "title": "Chef ALR/FFG"
+  },
+  {
+    "entityId": "ent_000102",
+    "entityExternalRef": "SP-359",
+    "name": "Dr. Andreas Geisler",
+    "title": "Chef ALR/FFG"
+  },
+  {
+    "entityId": "ent_000103",
+    "entityExternalRef": "SP-688",
+    "name": "Michael Putz",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000104",
+    "entityExternalRef": "SP-202",
+    "name": "George Matte",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000107",
+    "entityExternalRef": "SP-520",
+    "name": "Prof. Peter Getsov",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000108",
+    "entityExternalRef": "SP-213",
+    "name": "Raycho Raychev",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000110",
+    "entityExternalRef": "SP-618",
+    "name": "Niels Buus",
+    "title": "PDG GomSpace"
+  },
+  {
+    "entityId": "ent_000114",
+    "entityExternalRef": "SP-619",
+    "name": "Julián Fernández",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000115",
+    "entityExternalRef": "SP-431",
+    "name": "Jesús Garzón",
+    "title": "CEO & Président"
+  },
+  {
+    "entityId": "ent_000116",
+    "entityExternalRef": "SP-289",
+    "name": "Carlos Mira",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000117",
+    "entityExternalRef": "SP-045",
+    "name": "Raúl Verdú",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000118",
+    "entityExternalRef": "SP-199",
+    "name": "Jaume Sanpera",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000119",
+    "entityExternalRef": "SP-041",
+    "name": "Rafal Modrzewski  - Twitter: @rmodrzewski",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000121",
+    "entityExternalRef": "SP-003",
+    "name": "Martin Agüera  - Tél. +49 175 227 4369",
+    "title": "Head Comm. D&S"
+  },
+  {
+    "entityId": "ent_000122",
+    "entityExternalRef": "SP-291",
+    "name": "Nicolas Capet",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000124",
+    "entityExternalRef": "SP-560",
+    "name": "Stéphane Israël",
+    "title": "PDG Arianespace"
+  },
+  {
+    "entityId": "ent_000126",
+    "entityExternalRef": "SP-021",
+    "name": "François Jacq  - Cabinet: Pierre Tréfouret (Dir. cabinet)",
+    "title": "PDG depuis mai 2025"
+  },
+  {
+    "entityId": "ent_000126",
+    "entityExternalRef": "SP-021",
+    "name": "Tél: +33 1 44 76 75 00",
+    "title": null
+  },
+  {
+    "entityId": "ent_000128",
+    "entityExternalRef": "SP-001",
+    "name": "Josef Aschbacher  - Secrétariat: sabrina.bavaro@esa.int",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000129",
+    "entityExternalRef": "SP-020",
+    "name": "Joanna Darlington",
+    "title": "Dir. Comm. & Relations Investisseurs"
+  },
+  {
+    "entityId": "ent_000130",
+    "entityExternalRef": "SP-179",
+    "name": "David Henri",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000131",
+    "entityExternalRef": "SP-177",
+    "name": "Adrien Desille",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000132",
+    "entityExternalRef": "SP-621",
+    "name": "Olivier Lesbre",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000133",
+    "entityExternalRef": "SP-180",
+    "name": "Antoine Rostand",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000134",
+    "entityExternalRef": "SP-178",
+    "name": "Alexandre Tisserant",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000135",
+    "entityExternalRef": "SP-175",
+    "name": "Stanislas Maximin",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000136",
+    "entityExternalRef": "SP-176",
+    "name": "Emilie Guignard",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000139",
+    "entityExternalRef": "SP-522",
+    "name": "Olivier Andriès",
+    "title": "CEO Safran"
+  },
+  {
+    "entityId": "ent_000141",
+    "entityExternalRef": "SP-010",
+    "name": "Massimo Comparini",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000142",
+    "entityExternalRef": "SP-523",
+    "name": "Patrice Caine",
+    "title": "PDG Thales"
+  },
+  {
+    "entityId": "ent_000143",
+    "entityExternalRef": "SP-174",
+    "name": "Hélène Huby",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000144",
+    "entityExternalRef": "SP-292",
+    "name": "Ane Aanesland",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000148",
+    "entityExternalRef": "SP-023",
+    "name": "Teodoro Valente",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000149",
+    "entityExternalRef": "SP-623",
+    "name": "David Avino",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000150",
+    "entityExternalRef": "SP-048",
+    "name": "Luca Rossettini",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000154",
+    "entityExternalRef": "SP-433",
+    "name": "Simonetta Cheli",
+    "title": "Directrice ESRIN"
+  },
+  {
+    "entityId": "ent_000155",
+    "entityExternalRef": "SP-525",
+    "name": "Roberto Cingolani",
+    "title": "PDG Leonardo"
+  },
+  {
+    "entityId": "ent_000156",
+    "entityExternalRef": "SP-294",
+    "name": "Marc Murtra",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000160",
+    "entityExternalRef": "SP-197",
+    "name": "Massimo Comparini",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000161",
+    "entityExternalRef": "SP-214",
+    "name": "Vytenis Buzas",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000162",
+    "entityExternalRef": "SP-391",
+    "name": "Marc Serres",
+    "title": "Directeur LSA"
+  },
+  {
+    "entityId": "ent_000163",
+    "entityExternalRef": "SP-563",
+    "name": "Marc Serres",
+    "title": "Directeur LSA"
+  },
+  {
+    "entityId": "ent_000164",
+    "entityExternalRef": "SP-296",
+    "name": "Omar Qaise",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000165",
+    "entityExternalRef": "SP-360",
+    "name": "Omar Qaise",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000166",
+    "entityExternalRef": "SP-014",
+    "name": "Steve Collar",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000167",
+    "entityExternalRef": "SP-173",
+    "name": "Rodrigo da Costa",
+    "title": "Directeur Exécutif"
+  },
+  {
+    "entityId": "ent_000168",
+    "entityExternalRef": "SP-297",
+    "name": "Odd Roger Enoksen",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000169",
+    "entityExternalRef": "SP-564",
+    "name": "Rolf Skatteboe",
+    "title": "CEO KSAT"
+  },
+  {
+    "entityId": "ent_000171",
+    "entityExternalRef": "SP-526",
+    "name": "Giulio Ranzo",
+    "title": "PDG Avio"
+  },
+  {
+    "entityId": "ent_000172",
+    "entityExternalRef": "SP-434",
+    "name": "Franco Ongaro",
+    "title": "Dir. ESTEC"
+  },
+  {
+    "entityId": "ent_000173",
+    "entityExternalRef": "SP-298",
+    "name": "Laurens Rutten",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000174",
+    "entityExternalRef": "SP-625",
+    "name": "Jeroen Rotteveel",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000176",
+    "entityExternalRef": "SP-478",
+    "name": "Jim Cantrell",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000180",
+    "entityExternalRef": "SP-205",
+    "name": "Maciej Krzyżanowski",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000181",
+    "entityExternalRef": "SP-204",
+    "name": "Dr. Grzegorz Wrochna",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000182",
+    "entityExternalRef": "SP-206",
+    "name": "Ewelina Sobiło",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000183",
+    "entityExternalRef": "SP-300",
+    "name": "Ciarán Ó Muircheartaigh",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000185",
+    "entityExternalRef": "SP-527",
+    "name": "Martin Agüera",
+    "title": "Head Comm. Airbus D&S"
+  },
+  {
+    "entityId": "ent_000186",
+    "entityExternalRef": "SP-388",
+    "name": "Tom Walkinshaw",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000187",
+    "entityExternalRef": "SP-479",
+    "name": "Mitch Hunter-Scullion",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000188",
+    "entityExternalRef": "SP-194",
+    "name": "Rajeev Suri (CEO",
+    "title": null
+  },
+  {
+    "entityId": "ent_000188",
+    "entityExternalRef": "SP-194",
+    "name": "Viasat Inmarsat)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000189",
+    "entityExternalRef": "SP-190",
+    "name": "Mike Greenley",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000190",
+    "entityExternalRef": "SP-016",
+    "name": "Neil Masterson",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000191",
+    "entityExternalRef": "SP-565",
+    "name": "Rafel Jorda Siquier",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000192",
+    "entityExternalRef": "SP-191",
+    "name": "Philip Rourke",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000193",
+    "entityExternalRef": "SP-626",
+    "name": "Mike Lawton",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000194",
+    "entityExternalRef": "SP-480",
+    "name": "Richard Dinan",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000195",
+    "entityExternalRef": "SP-193",
+    "name": "Phil Bates",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000196",
+    "entityExternalRef": "SP-195",
+    "name": "Anthony Baker",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000197",
+    "entityExternalRef": "SP-196",
+    "name": "Mark Boggett",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000198",
+    "entityExternalRef": "SP-192",
+    "name": "Volodymyr Levykin",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000199",
+    "entityExternalRef": "SP-301",
+    "name": "Andrew Bacon",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000200",
+    "entityExternalRef": "SP-566",
+    "name": "Andrew Bacon",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000202",
+    "entityExternalRef": "SP-189",
+    "name": "Andrew Cawthorne",
+    "title": "Managing Director"
+  },
+  {
+    "entityId": "ent_000203",
+    "entityExternalRef": "SP-024",
+    "name": "Dr. Paul Bate",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000205",
+    "entityExternalRef": "SP-009",
+    "name": "Dmitry Bakanov",
+    "title": "DG depuis 6 fev.2025, nomme par Putin"
+  },
+  {
+    "entityId": "ent_000205",
+    "entityExternalRef": "SP-009",
+    "name": "Remplace Yuri Borisov limoge",
+    "title": null
+  },
+  {
+    "entityId": "ent_000207",
+    "entityExternalRef": "SP-210",
+    "name": "Fabien Jordan",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000208",
+    "entityExternalRef": "SP-629",
+    "name": "Prof. Volker Koch",
+    "title": "Dir. eSpace EPFL"
+  },
+  {
+    "entityId": "ent_000210",
+    "entityExternalRef": "SP-435",
+    "name": "André Wall",
+    "title": "CEO RUAG Space"
+  },
+  {
+    "entityId": "ent_000211",
+    "entityExternalRef": "SP-679",
+    "name": "Oleksii Shchehliuk",
+    "title": "Managing Director"
+  },
+  {
+    "entityId": "ent_000216",
+    "entityExternalRef": "SP-043",
+    "name": "Emiliano Kargieman",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000217",
+    "entityExternalRef": "SP-030",
+    "name": "Carlos Augusto Teixeira de Moura",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000219",
+    "entityExternalRef": "SP-243",
+    "name": "Francisco Gomes Neto",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000221",
+    "entityExternalRef": "SP-239",
+    "name": "Lisa Campbell",
+    "title": "Présidente"
+  },
+  {
+    "entityId": "ent_000222",
+    "entityExternalRef": "SP-241",
+    "name": "Stéphane Germain",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000223",
+    "entityExternalRef": "SP-240",
+    "name": "Mina Mitry",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000224",
+    "entityExternalRef": "SP-305",
+    "name": "Alex Grant",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000225",
+    "entityExternalRef": "SP-441",
+    "name": "James Slifierz",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000227",
+    "entityExternalRef": "SP-242",
+    "name": "Dan Goldberg",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000228",
+    "entityExternalRef": "SP-306",
+    "name": "Dan Goldberg",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000233",
+    "entityExternalRef": "SP-685",
+    "name": "Gustavo Mata Vega (Ministre MICITT",
+    "title": null
+  },
+  {
+    "entityId": "ent_000235",
+    "entityExternalRef": "SP-684",
+    "name": "Dr. Salvador Landeros Ayala (Secrétaire Général ALCE",
+    "title": null
+  },
+  {
+    "entityId": "ent_000235",
+    "entityExternalRef": "SP-684",
+    "name": "DG AEM)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000236",
+    "entityExternalRef": "SP-308",
+    "name": "Dr. Salvador Landeros Ayala",
+    "title": "Directeur Général AEM"
+  },
+  {
+    "entityId": "ent_000239",
+    "entityExternalRef": "SP-686",
+    "name": "Ronnie Nader Portilla",
+    "title": "Cosmonaute et Directeur EXA"
+  },
+  {
+    "entityId": "ent_000240",
+    "entityExternalRef": "SP-677",
+    "name": "Chris Taylor",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000241",
+    "entityExternalRef": "SP-314",
+    "name": "Harry O'Toole",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000243",
+    "entityExternalRef": "SP-576",
+    "name": "Rajeev Badyal",
+    "title": "VP Amazon Project Kuiper"
+  },
+  {
+    "entityId": "ent_000244",
+    "entityExternalRef": "SP-396",
+    "name": "Daniel Nevius",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000245",
+    "entityExternalRef": "SP-373",
+    "name": "Palmer Luckey",
+    "title": "Fondateur"
+  },
+  {
+    "entityId": "ent_000246",
+    "entityExternalRef": "SP-487",
+    "name": "Tom Barber",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000247",
+    "entityExternalRef": "SP-236",
+    "name": "Ian Cinnamon",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000251",
+    "entityExternalRef": "SP-218",
+    "name": "Abel Avellan",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000253",
+    "entityExternalRef": "SP-219",
+    "name": "John Gedmark",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000254",
+    "entityExternalRef": "SP-491",
+    "name": "John Thornton",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000255",
+    "entityExternalRef": "SP-224",
+    "name": "Matt Gialich",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000256",
+    "entityExternalRef": "SP-408",
+    "name": "Jaret Matthews",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000257",
+    "entityExternalRef": "SP-570",
+    "name": "Sean McDaniel",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000260",
+    "entityExternalRef": "SP-215",
+    "name": "Michael Suffredini",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000261",
+    "entityExternalRef": "SP-638",
+    "name": "Dave Taylor",
+    "title": "Président Ball Aerospace"
+  },
+  {
+    "entityId": "ent_000264",
+    "entityExternalRef": "SP-575",
+    "name": "George Stafford (Président",
+    "title": null
+  },
+  {
+    "entityId": "ent_000265",
+    "entityExternalRef": "SP-017",
+    "name": "Dave Limp",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000266",
+    "entityExternalRef": "SP-636",
+    "name": "Todd Citron",
+    "title": "CTO Boeing Defense & Space"
+  },
+  {
+    "entityId": "ent_000267",
+    "entityExternalRef": "SP-484",
+    "name": "Rex Geveden",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000269",
+    "entityExternalRef": "SP-040",
+    "name": "Payam Banazadeh",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000271",
+    "entityExternalRef": "SP-494",
+    "name": "Shey Sabripour",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000275",
+    "entityExternalRef": "SP-635",
+    "name": "Dan Jablonsky",
+    "title": "CEO Maxar"
+  },
+  {
+    "entityId": "ent_000276",
+    "entityExternalRef": "SP-641",
+    "name": "Hamid Akhavan",
+    "title": "CEO EchoStar"
+  },
+  {
+    "entityId": "ent_000279",
+    "entityExternalRef": "SP-678",
+    "name": "Laura Crabtree",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000280",
+    "entityExternalRef": "SP-364",
+    "name": "Doug Hendrix",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000281",
+    "entityExternalRef": "SP-217",
+    "name": "Jason Kim",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000283",
+    "entityExternalRef": "SP-485",
+    "name": "Scott Forney",
+    "title": "Président GA-EMS"
+  },
+  {
+    "entityId": "ent_000286",
+    "entityExternalRef": "SP-238",
+    "name": "Tim Taylor",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000287",
+    "entityExternalRef": "SP-231",
+    "name": "John Serafini",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000290",
+    "entityExternalRef": "SP-642",
+    "name": "Hamid Akhavan",
+    "title": "CEO EchoStar/Hughes"
+  },
+  {
+    "entityId": "ent_000291",
+    "entityExternalRef": "SP-221",
+    "name": "Tom Mueller",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000292",
+    "entityExternalRef": "SP-237",
+    "name": "Steve Altemus",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000293",
+    "entityExternalRef": "SP-015",
+    "name": "Matt Desch",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000294",
+    "entityExternalRef": "SP-397",
+    "name": "Karan Kunjur",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000296",
+    "entityExternalRef": "SP-365",
+    "name": "Araz Feyzi",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000299",
+    "entityExternalRef": "SP-643",
+    "name": "Max Haot",
+    "title": "CEO Vast"
+  },
+  {
+    "entityId": "ent_000300",
+    "entityExternalRef": "SP-571",
+    "name": "Jonata Puglia",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000301",
+    "entityExternalRef": "SP-531",
+    "name": "Tom Bell",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000302",
+    "entityExternalRef": "SP-366",
+    "name": "Dan Ceperley",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000303",
+    "entityExternalRef": "SP-018",
+    "name": "Robert K. Lightfoot",
+    "title": "VP Space"
+  },
+  {
+    "entityId": "ent_000304",
+    "entityExternalRef": "SP-637",
+    "name": "Frank St. John",
+    "title": "EVP RMS Lockheed"
+  },
+  {
+    "entityId": "ent_000305",
+    "entityExternalRef": "SP-227",
+    "name": "Alexei Roizman  - Pierre-Damien Vaujour (Co-fondateur)",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000306",
+    "entityExternalRef": "SP-644",
+    "name": "Hao Xin",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000308",
+    "entityExternalRef": "SP-317",
+    "name": "Charles Miller",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000311",
+    "entityExternalRef": "SP-013",
+    "name": "Biggs Daniel (CEO",
+    "title": null
+  },
+  {
+    "entityId": "ent_000311",
+    "entityExternalRef": "SP-013",
+    "name": "Maxar)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000313",
+    "entityExternalRef": "SP-229",
+    "name": "John Rood",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000315",
+    "entityExternalRef": "SP-399",
+    "name": "Robert D. Richards",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000316",
+    "entityExternalRef": "SP-225",
+    "name": "Jonathon Bryson",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000318",
+    "entityExternalRef": "SP-318",
+    "name": "Dylan Taylor (CEO",
+    "title": null
+  },
+  {
+    "entityId": "ent_000318",
+    "entityExternalRef": "SP-318",
+    "name": "Voyager Space)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000319",
+    "entityExternalRef": "SP-630",
+    "name": "Yvette Smith",
+    "title": "Dir. Comms Goddard"
+  },
+  {
+    "entityId": "ent_000320",
+    "entityExternalRef": "SP-631",
+    "name": "Ian O'Neill",
+    "title": "Media Relations JPL"
+  },
+  {
+    "entityId": "ent_000321",
+    "entityExternalRef": "SP-632",
+    "name": "Chelsey Ballarte",
+    "title": "News Chief JSC"
+  },
+  {
+    "entityId": "ent_000322",
+    "entityExternalRef": "SP-633",
+    "name": "Tél. +1 757-864-6120",
+    "title": "Langley"
+  },
+  {
+    "entityId": "ent_000323",
+    "entityExternalRef": "SP-006",
+    "name": "Jared Isaacman (15ème administrateur",
+    "title": null
+  },
+  {
+    "entityId": "ent_000326",
+    "entityExternalRef": "SP-694",
+    "name": "Max Polyakov",
+    "title": "Fondateur & Managing Partner"
+  },
+  {
+    "entityId": "ent_000327",
+    "entityExternalRef": "SP-019",
+    "name": "Kirk Pysher",
+    "title": "VP Space Systems"
+  },
+  {
+    "entityId": "ent_000328",
+    "entityExternalRef": "SP-367",
+    "name": "Stewart Bain",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000330",
+    "entityExternalRef": "SP-395",
+    "name": "Ram Viswanathan",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000331",
+    "entityExternalRef": "SP-228",
+    "name": "Daniel Faber",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000338",
+    "entityExternalRef": "SP-005",
+    "name": "Will Marshall",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000339",
+    "entityExternalRef": "SP-691",
+    "name": "Dakin Sloss",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000340",
+    "entityExternalRef": "SP-634",
+    "name": "Dr. Steve Cowley",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000341",
+    "entityExternalRef": "SP-483",
+    "name": "Michael Paluszek",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000345",
+    "entityExternalRef": "SP-473",
+    "name": "Carrie Hernandez",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000347",
+    "entityExternalRef": "SP-368",
+    "name": "Andrew Rush",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000349",
+    "entityExternalRef": "SP-216",
+    "name": "Tim Ellis",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000350",
+    "entityExternalRef": "SP-646",
+    "name": "Tim Ellis",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000351",
+    "entityExternalRef": "SP-369",
+    "name": "Declan Ganley",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000352",
+    "entityExternalRef": "SP-012",
+    "name": "Peter Beck",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000354",
+    "entityExternalRef": "SP-370",
+    "name": "Ryan Tseng",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000355",
+    "entityExternalRef": "SP-234",
+    "name": "Tom Vice",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000356",
+    "entityExternalRef": "SP-311",
+    "name": "Partho Bhowmick",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000357",
+    "entityExternalRef": "SP-371",
+    "name": "Melanie Stricklan",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000358",
+    "entityExternalRef": "SP-232",
+    "name": "Chad Anderson",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000359",
+    "entityExternalRef": "SP-568",
+    "name": "Derek Tournear",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000360",
+    "entityExternalRef": "SP-002",
+    "name": "Elon Musk",
+    "title": "CEO & CTO"
+  },
+  {
+    "entityId": "ent_000362",
+    "entityExternalRef": "SP-319",
+    "name": "Jane Poynter",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000363",
+    "entityExternalRef": "SP-312",
+    "name": "Jan Docekal",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000364",
+    "entityExternalRef": "SP-372",
+    "name": "Scott Glubke",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000366",
+    "entityExternalRef": "SP-320",
+    "name": "Massimiliano Ladovaz",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000367",
+    "entityExternalRef": "SP-042",
+    "name": "Peter Platzer",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000369",
+    "entityExternalRef": "SP-693",
+    "name": "Peter Platzer",
+    "title": "Associé"
+  },
+  {
+    "entityId": "ent_000372",
+    "entityExternalRef": "SP-375",
+    "name": "Nanoracks - Dylan Taylor (CEO",
+    "title": null
+  },
+  {
+    "entityId": "ent_000372",
+    "entityExternalRef": "SP-375",
+    "name": "Voyager Space)",
+    "title": null
+  },
+  {
+    "entityId": "ent_000373",
+    "entityExternalRef": "SP-233",
+    "name": "Elon Musk  - Programme Starship",
+    "title": "CEO & CTO"
+  },
+  {
+    "entityId": "ent_000374",
+    "entityExternalRef": "SP-676",
+    "name": "Andy Lapsa",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000376",
+    "entityExternalRef": "SP-447",
+    "name": "Marc Bell",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000379",
+    "entityExternalRef": "SP-222",
+    "name": "Even Rogers",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000380",
+    "entityExternalRef": "SP-226",
+    "name": "Ryan Westphal",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000381",
+    "entityExternalRef": "SP-692",
+    "name": "Chad Anderson",
+    "title": "GP"
+  },
+  {
+    "entityId": "ent_000382",
+    "entityExternalRef": "SP-230",
+    "name": "David Langan",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000383",
+    "entityExternalRef": "SP-533",
+    "name": "Tory Bruno",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000385",
+    "entityExternalRef": "SP-313",
+    "name": "Peter Bajcsy",
+    "title": "Dir. Science"
+  },
+  {
+    "entityId": "ent_000386",
+    "entityExternalRef": "SP-362",
+    "name": "General B. Chance Saltzman",
+    "title": "Chef"
+  },
+  {
+    "entityId": "ent_000387",
+    "entityExternalRef": "SP-220",
+    "name": "Will Bruey",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000389",
+    "entityExternalRef": "SP-321",
+    "name": "Michael Colglazier  - Tel: +1 575 800 4422",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000390",
+    "entityExternalRef": "SP-377",
+    "name": "Matthew Kuta",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000391",
+    "entityExternalRef": "SP-534",
+    "name": "Ryan Hartman",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000397",
+    "entityExternalRef": "SP-247",
+    "name": "Wei Lian",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000400",
+    "entityExternalRef": "SP-246",
+    "name": "Xia Dong",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000403",
+    "entityExternalRef": "SP-245",
+    "name": "Zhang Changwu",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000412",
+    "entityExternalRef": "SP-328",
+    "name": "Kim Soo-Jong",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000413",
+    "entityExternalRef": "SP-655",
+    "name": "Kang Gu-Young",
+    "title": "PDG KAI"
+  },
+  {
+    "entityId": "ent_000414",
+    "entityExternalRef": "SP-028",
+    "name": "Dr. Oh Seung-Hyub",
+    "title": "Président KARI"
+  },
+  {
+    "entityId": "ent_000416",
+    "entityExternalRef": "SP-452",
+    "name": "Dr. Oh Seung-Hyub",
+    "title": "Président KARI"
+  },
+  {
+    "entityId": "ent_000417",
+    "entityExternalRef": "SP-329",
+    "name": "Byung-Inn Yoo",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000419",
+    "entityExternalRef": "SP-047",
+    "name": "Srinath Ravichandran",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000421",
+    "entityExternalRef": "SP-256",
+    "name": "Rohan M Ganapathy",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000422",
+    "entityExternalRef": "SP-449",
+    "name": "Rohan M Ganapathy",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000424",
+    "entityExternalRef": "SP-331",
+    "name": "Sanjay Nekkanti",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000425",
+    "entityExternalRef": "SP-257",
+    "name": "Anirudh Sharma",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000426",
+    "entityExternalRef": "SP-259",
+    "name": "Rakshit Bhatt",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000427",
+    "entityExternalRef": "SP-689",
+    "name": "Dr. Pawan Kumar Goenka",
+    "title": "Président IN-SPACe"
+  },
+  {
+    "entityId": "ent_000428",
+    "entityExternalRef": "SP-004",
+    "name": "Dr V. Narayanan (Chairman depuis 13 jan. 2025",
+    "title": null
+  },
+  {
+    "entityId": "ent_000430",
+    "entityExternalRef": "SP-258",
+    "name": "Amal Chandran",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000432",
+    "entityExternalRef": "SP-332",
+    "name": "Awais Ahmed",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000433",
+    "entityExternalRef": "SP-453",
+    "name": "Dr. V. Narayanan  - succède à Dr V. Narayanan (Chairman depuis 13 jan.2025)",
+    "title": "Président ISRO depuis 14/01/2025"
+  },
+  {
+    "entityId": "ent_000434",
+    "entityExternalRef": "SP-260",
+    "name": "Prateep Basu",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000435",
+    "entityExternalRef": "SP-046",
+    "name": "Pawan Kumar Chandana",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000437",
+    "entityExternalRef": "SP-657",
+    "name": "Sukaran Singh",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000438",
+    "entityExternalRef": "SP-454",
+    "name": "Prof. Dr. Laksana Tri Handoko",
+    "title": "Chef BRIN"
+  },
+  {
+    "entityId": "ent_000441",
+    "entityExternalRef": "SP-539",
+    "name": "Shuhei Matsuyama",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000442",
+    "entityExternalRef": "SP-050",
+    "name": "Nobu Okada",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000444",
+    "entityExternalRef": "SP-335",
+    "name": "Yuya Nakamura",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000446",
+    "entityExternalRef": "SP-540",
+    "name": "Sho Nakanose",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000449",
+    "entityExternalRef": "SP-254",
+    "name": "Takahiro Inagawa",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000450",
+    "entityExternalRef": "SP-544",
+    "name": "Shunsuke Onishi",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000451",
+    "entityExternalRef": "SP-339",
+    "name": "Takeshi Hakamada",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000452",
+    "entityExternalRef": "SP-378",
+    "name": "Takeshi Hakamada",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000453",
+    "entityExternalRef": "SP-008",
+    "name": "Hiroshi Yamakawa",
+    "title": "Président JAXA"
+  },
+  {
+    "entityId": "ent_000462",
+    "entityExternalRef": "SP-337",
+    "name": "Shinji Takada",
+    "title": "Président & CEO"
+  },
+  {
+    "entityId": "ent_000463",
+    "entityExternalRef": "SP-542",
+    "name": "Hajime Taira",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000465",
+    "entityExternalRef": "SP-407",
+    "name": "Koji Yano",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000466",
+    "entityExternalRef": "SP-680",
+    "name": "Taro Kozuka",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000467",
+    "entityExternalRef": "SP-543",
+    "name": "Masamitsu Mori",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000468",
+    "entityExternalRef": "SP-255",
+    "name": "Motoyuki Arai",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000470",
+    "entityExternalRef": "SP-338",
+    "name": "Ryosuke Nakamura",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000475",
+    "entityExternalRef": "SP-459",
+    "name": "Joel Joseph Marciano Jr.",
+    "title": "DG PhilSA"
+  },
+  {
+    "entityId": "ent_000476",
+    "entityExternalRef": "SP-341",
+    "name": "Chan Hian Long",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000477",
+    "entityExternalRef": "SP-342",
+    "name": "Christian Patouraux",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000478",
+    "entityExternalRef": "SP-546",
+    "name": "Ngiam Le Na",
+    "title": "CEO & Chief Executive NSAS"
+  },
+  {
+    "entityId": "ent_000479",
+    "entityExternalRef": "SP-690",
+    "name": "Lynette Tan",
+    "title": "CEO & Fondatrice"
+  },
+  {
+    "entityId": "ent_000484",
+    "entityExternalRef": "SP-029",
+    "name": "Yıldırım Bayraktar",
+    "title": "Président TUA"
+  },
+  {
+    "entityId": "ent_000489",
+    "entityExternalRef": "SP-660",
+    "name": "Salem Butti Salem Al Qubaisi",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000490",
+    "entityExternalRef": "SP-410",
+    "name": "Salem Butti Salem Al Qubaisi",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000492",
+    "entityExternalRef": "SP-025",
+    "name": "Boaz Levy",
+    "title": "PDG IAI"
+  },
+  {
+    "entityId": "ent_000493",
+    "entityExternalRef": "SP-406",
+    "name": "Yoav Leibovitch",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000498",
+    "entityExternalRef": "SP-266",
+    "name": "Flavia Tata Nardini",
+    "title": "CEO & Co-fondatrice"
+  },
+  {
+    "entityId": "ent_000499",
+    "entityExternalRef": "SP-265",
+    "name": "Adam Gilmour",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000500",
+    "entityExternalRef": "SP-475",
+    "name": "William Crowe",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000505",
+    "entityExternalRef": "SP-263",
+    "name": "Peter Beck",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000506",
+    "entityExternalRef": "SP-683",
+    "name": "Jutta Urpilainen",
+    "title": "Commissaire EU Partenariats internationaux"
+  },
+  {
+    "entityId": "ent_000514",
+    "entityExternalRef": "SP-687",
+    "name": "Greg Wyler",
+    "title": "Fondateur & Chairman"
+  },
+  {
+    "entityId": "ent_000517",
+    "entityExternalRef": "SP-353",
+    "name": "Phil Evans",
+    "title": "Directeur Général"
+  },
+  {
+    "entityId": "ent_000519",
+    "entityExternalRef": "SP-668",
+    "name": "Thorsten Schäfer-Gümbel",
+    "title": "DG GIZ"
+  },
+  {
+    "entityId": "ent_000520",
+    "entityExternalRef": "SP-669",
+    "name": "Prof. Olivier Gagliardini",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000521",
+    "entityExternalRef": "SP-469",
+    "name": "Clay Mowry",
+    "title": "PDG IAF"
+  },
+  {
+    "entityId": "ent_000523",
+    "entityExternalRef": "SP-355",
+    "name": "Doreen Bogdan-Martin",
+    "title": "Secrétaire Générale"
+  },
+  {
+    "entityId": "ent_000525",
+    "entityExternalRef": "SP-468",
+    "name": "Peter Hébert",
+    "title": "Co-fondateur"
+  },
+  {
+    "entityId": "ent_000529",
+    "entityExternalRef": "SP-598",
+    "name": "Will Marshall",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000536",
+    "entityExternalRef": "SP-514",
+    "name": "Rick Tumlinson",
+    "title": "Co-fondateur"
+  },
+  {
+    "entityId": "ent_000541",
+    "entityExternalRef": "SP-267",
+    "name": "Aarti Holla-Maini",
+    "title": "Directrice UNOOSA"
+  },
+  {
+    "entityId": "ent_000543",
+    "entityExternalRef": "SP-672",
+    "name": "Dr. Mark Payton",
+    "title": "CEO & Managing Partner"
+  },
+  {
+    "entityId": "ent_000544",
+    "entityExternalRef": "SP-271",
+    "name": "Mark Dankberg",
+    "title": "CEO Viasat"
+  },
+  {
+    "entityId": "ent_000545",
+    "entityExternalRef": "SP-554",
+    "name": "Celeste Saulo",
+    "title": "Secrétaire Générale WMO"
+  },
+  {
+    "entityId": "ent_000546",
+    "entityExternalRef": "SP-670",
+    "name": "Ani Dasgupta",
+    "title": "CEO & Président WRI"
+  },
+  {
+    "entityId": "ent_000547",
+    "entityExternalRef": "SP-421",
+    "name": "Anousheh Ansari",
+    "title": "CEO XPRIZE"
+  },
+  {
+    "entityId": "ent_000551",
+    "entityExternalRef": "SP-724",
+    "name": "Dr. Aboubakar Mambimba Ndjoungui",
+    "title": "DG depuis oct.2023"
+  },
+  {
+    "entityId": "ent_000552",
+    "entityExternalRef": "SP-726",
+    "name": "Igor Maltsev",
+    "title": "PDG 2025"
+  },
+  {
+    "entityId": "ent_000560",
+    "entityExternalRef": "SP-734",
+    "name": "Brig. Gen. Uri Oron  - Dan Blumberg (Pdt)",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000564",
+    "entityExternalRef": "SP-738",
+    "name": "Directoire partage Airbus-Thales-Leonardo",
+    "title": null
+  },
+  {
+    "entityId": "ent_000569",
+    "entityExternalRef": "SP-744",
+    "name": "Nicolas Cazaux",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000570",
+    "entityExternalRef": "SP-745",
+    "name": "Dr. Guy-Philippe Goldstein",
+    "title": "co-fondateur"
+  },
+  {
+    "entityId": "ent_000572",
+    "entityExternalRef": "SP-747",
+    "name": "Pierre-Alexis Mayer",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000573",
+    "entityExternalRef": "SP-748",
+    "name": "Nicolas Gaume",
+    "title": "PDG & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000574",
+    "entityExternalRef": "SP-749",
+    "name": "Pierre-Damien Vaujour",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000575",
+    "entityExternalRef": "SP-750",
+    "name": "Romain Lucken",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000576",
+    "entityExternalRef": "SP-751",
+    "name": "Antoine Fourcade",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000577",
+    "entityExternalRef": "SP-752",
+    "name": "Olivier Piepsz",
+    "title": "PDG & Fondateur"
+  },
+  {
+    "entityId": "ent_000578",
+    "entityExternalRef": "SP-753",
+    "name": "Dr Chris Castelli",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000579",
+    "entityExternalRef": "SP-754",
+    "name": "Ian Jones",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000580",
+    "entityExternalRef": "SP-755",
+    "name": "Mark Thomas",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000581",
+    "entityExternalRef": "SP-756",
+    "name": "Luis Gomes",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000582",
+    "entityExternalRef": "SP-757",
+    "name": "Peter Platzer",
+    "title": "CEO Spire Global"
+  },
+  {
+    "entityId": "ent_000583",
+    "entityExternalRef": "SP-758",
+    "name": "Richard Blain",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000584",
+    "entityExternalRef": "SP-759",
+    "name": "Simon Sherwood",
+    "title": "VP Space"
+  },
+  {
+    "entityId": "ent_000585",
+    "entityExternalRef": "SP-760",
+    "name": "Prof. Dr.-Ing. Stefan Leible",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000586",
+    "entityExternalRef": "SP-761",
+    "name": "Dr. Daniel Sommer",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000587",
+    "entityExternalRef": "SP-762",
+    "name": "Arnd Wöbbeking",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000588",
+    "entityExternalRef": "SP-763",
+    "name": "Prof. Dr. Marc Avila",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000589",
+    "entityExternalRef": "SP-764",
+    "name": "Giulio Ranzo",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000590",
+    "entityExternalRef": "SP-765",
+    "name": "Antonio Turco",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000591",
+    "entityExternalRef": "SP-766",
+    "name": "Simonetta Di Pippo",
+    "title": "Présidente"
+  },
+  {
+    "entityId": "ent_000592",
+    "entityExternalRef": "SP-767",
+    "name": "Marc Murtra",
+    "title": "CEO Indra"
+  },
+  {
+    "entityId": "ent_000593",
+    "entityExternalRef": "SP-768",
+    "name": "Jorge Unda",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000594",
+    "entityExternalRef": "SP-769",
+    "name": "Carlos Espinós",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000595",
+    "entityExternalRef": "SP-770",
+    "name": "Enrico Palermo",
+    "title": "Directeur Général"
+  },
+  {
+    "entityId": "ent_000596",
+    "entityExternalRef": "SP-771",
+    "name": "Dr Sarah Pearce",
+    "title": "Directrice"
+  },
+  {
+    "entityId": "ent_000597",
+    "entityExternalRef": "SP-772",
+    "name": "Dr Craig Smith",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000598",
+    "entityExternalRef": "SP-773",
+    "name": "Dr Jason Held",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000599",
+    "entityExternalRef": "SP-774",
+    "name": "Michael Greenley",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000600",
+    "entityExternalRef": "SP-775",
+    "name": "Stuart Monro",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000601",
+    "entityExternalRef": "SP-776",
+    "name": "Dr Clezio Marcos De Nardin",
+    "title": "Directeur"
+  },
+  {
+    "entityId": "ent_000602",
+    "entityExternalRef": "SP-777",
+    "name": "Brigader General Adalberto Maluf",
+    "title": null
+  },
+  {
+    "entityId": "ent_000603",
+    "entityExternalRef": "SP-778",
+    "name": "Commandement de la FAB",
+    "title": null
+  },
+  {
+    "entityId": "ent_000604",
+    "entityExternalRef": "SP-779",
+    "name": "João Cox",
+    "title": "CEO Embratel"
+  },
+  {
+    "entityId": "ent_000605",
+    "entityExternalRef": "SP-780",
+    "name": "Yoon Young-bin",
+    "title": "Administrateur"
+  },
+  {
+    "entityId": "ent_000606",
+    "entityExternalRef": "SP-781",
+    "name": "Byoung-Young Kim",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000607",
+    "entityExternalRef": "SP-782",
+    "name": "Wu Yanhua",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000608",
+    "entityExternalRef": "SP-783",
+    "name": "Wang Changqing",
+    "title": "Président"
+  },
+  {
+    "entityId": "ent_000609",
+    "entityExternalRef": "SP-784",
+    "name": "Xiong Tao",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000610",
+    "entityExternalRef": "SP-785",
+    "name": "Wang Jingsong",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000611",
+    "entityExternalRef": "SP-786",
+    "name": "Radhakrishnan D.",
+    "title": "Chairman"
+  },
+  {
+    "entityId": "ent_000612",
+    "entityExternalRef": "SP-787",
+    "name": "C.B. Ananthakrishnan",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000613",
+    "entityExternalRef": "SP-788",
+    "name": "Dmitry Sevastiyanov",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000614",
+    "entityExternalRef": "SP-789",
+    "name": "Bert Monna",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000615",
+    "entityExternalRef": "SP-790",
+    "name": "Anna Rathsman",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000616",
+    "entityExternalRef": "SP-791",
+    "name": "Stefan Gardefjord",
+    "title": "PDG SSC"
+  },
+  {
+    "entityId": "ent_000617",
+    "entityExternalRef": "SP-792",
+    "name": "Dr Mohammed Al-Tamimi",
+    "title": "PDG"
+  },
+  {
+    "entityId": "ent_000618",
+    "entityExternalRef": "SP-795",
+    "name": "Robert Lightfoot",
+    "title": "Prés. Space"
+  },
+  {
+    "entityId": "ent_000619",
+    "entityExternalRef": "SP-796",
+    "name": "Dave Porras",
+    "title": "VP Space"
+  },
+  {
+    "entityId": "ent_000620",
+    "entityExternalRef": "SP-797",
+    "name": "Peter Beck",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000621",
+    "entityExternalRef": "SP-798",
+    "name": "Will Marshall",
+    "title": "CEO & Co-fondateur"
+  },
+  {
+    "entityId": "ent_000622",
+    "entityExternalRef": "SP-799",
+    "name": "Jason Kim",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000623",
+    "entityExternalRef": "SP-800",
+    "name": "Steve Altemus",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000624",
+    "entityExternalRef": "SP-801",
+    "name": "Daniel Jablonsky",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000625",
+    "entityExternalRef": "SP-802",
+    "name": "Eric Schmidt",
+    "title": "CEO depuis mars 2025"
+  },
+  {
+    "entityId": "ent_000626",
+    "entityExternalRef": "SP-803",
+    "name": "Direction ASAL / MPTIC",
+    "title": null
+  },
+  {
+    "entityId": "ent_000627",
+    "entityExternalRef": "SP-804",
+    "name": "Prof. Lahoucine Mouhsine",
+    "title": "DG"
+  },
+  {
+    "entityId": "ent_000629",
+    "entityExternalRef": "SP-806",
+    "name": "Rama Afullo",
+    "title": "CEO & Fondateur"
+  },
+  {
+    "entityId": "ent_000630",
+    "entityExternalRef": "SP-807",
+    "name": "Direction TanSA",
+    "title": null
+  },
+  {
+    "entityId": "ent_000631",
+    "entityExternalRef": "SP-809",
+    "name": "Jacques Roets",
+    "title": "CEO"
+  },
+  {
+    "entityId": "ent_000632",
+    "entityExternalRef": "SP-810",
+    "name": "Prof. Dr. Sherif Sedky (PDG EgSA",
+    "title": null
+  },
+  {
+    "entityId": "ent_000633",
+    "entityExternalRef": "SP-811",
+    "name": "Temel Kotil",
+    "title": "PDG TAI"
+  }
+]

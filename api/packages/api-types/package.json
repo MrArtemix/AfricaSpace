@@ -1,0 +1,10 @@
+{
+  "name": "@africaspace/api-types",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Types partagés (AppType, Session) exposés au front — types uniquement.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
