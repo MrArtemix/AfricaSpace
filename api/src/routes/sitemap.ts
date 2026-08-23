@@ -7,7 +7,7 @@
 import { eq, sql } from "drizzle-orm";
 import { Hono } from "hono";
 import { db } from "../db";
-import { entity, event } from "../db/schema/business";
+import { entity, event, program } from "../db/schema/business";
 
 const SITE_URL = "https://africaspace.africa";
 

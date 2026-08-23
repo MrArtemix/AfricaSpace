@@ -382,6 +382,35 @@ export const program = pgTable("program", {
   startDate: timestamp("start_date", { withTimezone: true }),
   endDate: timestamp("end_date", { withTimezone: true }),
   budget: text("budget"),
+  /** Pays impliqués dans ce programme (codes ISO-3166-1 alpha-2). */
+  countries: text("countries").array().notNull().default([]),
+  /** Indique si ce programme est mis en avant sur la page liste. */
+  featured: boolean("featured").notNull().default(false),
+  /**
+   * Objectifs / défis visés.
+   * [{ label: string, description?: string, icon?: string }]
+   */
+  objectives: jsonb("objectives").notNull().default([]),
+  /**
+   * Impacts / apports concrets mesurables.
+   * [{ metric: string, value: string, unit?: string, icon?: string, description?: string }]
+   */
+  impacts: jsonb("impacts").notNull().default([]),
+  /**
+   * Analytics / métriques de progression en temps réel.
+   * [{ label: string, value: number, max?: number, unit?: string, color?: string }]
+   */
+  analytics: jsonb("analytics").notNull().default([]),
+  /**
+   * Technologies clés du programme.
+   * [{ name: string, category?: string, description?: string }]
+   */
+  technologies: jsonb("technologies").notNull().default([]),
+  /**
+   * Documents publics liés au programme.
+   * [{ title: string, type: string, url: string, date?: string, language?: string }]
+   */
+  documents: jsonb("documents").notNull().default([]),
   publishedAt: timestamp("published_at", { withTimezone: true }),
   moderationStatus: moderationStatus("moderation_status").notNull().default("approved"),
   createdBy: text("created_by").references(() => user.id, {
@@ -389,6 +418,58 @@ export const program = pgTable("program", {
   }),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+/**
+ * Partenaires d'un programme spatial (F-PRG-PARTNER).
+ * Ex : ESA, Banque Africaine de Développement, CNES…
+ */
+export const programPartner = pgTable("program_partner", {
+  id: text("id").primaryKey(),
+  programId: text("program_id")
+    .notNull()
+    .references(() => program.id, { onDelete: "cascade" }),
+  /** Nom du partenaire (ex. "European Space Agency") */
+  name: text("name").notNull(),
+  /** Acronyme optionnel (ex. "ESA") */
+  acronym: text("acronym"),
+  /** Type : institution, agence, bailleur, industrie, université */
+  type: text("type").notNull().default("institution"),
+  /** Pays du partenaire (ISO-3166-1 alpha-2) */
+  country: text("country"),
+  /** URL du logo */
+  logoUrl: text("logo_url"),
+  /** URL du site web */
+  websiteUrl: text("website_url"),
+  /** Lien vers une entité de l'annuaire si existante */
+  entityId: text("entity_id").references(() => entity.id, {
+    onDelete: "set null",
+  }),
+  sortOrder: integer("sort_order").notNull().default(0),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+/**
+ * Jalons / milestones d'un programme spatial (F-PRG-MILESTONE).
+ * Chronologie structurée : lancement, mise en orbite, fin de mission…
+ */
+export const programMilestone = pgTable("program_milestone", {
+  id: text("id").primaryKey(),
+  programId: text("program_id")
+    .notNull()
+    .references(() => program.id, { onDelete: "cascade" }),
+  /** Titre court du jalon (ex. "Lancement orbital") */
+  title: text("title").notNull(),
+  /** Description détaillée optionnelle */
+  description: text("description"),
+  /** Date planifiée ou effective */
+  date: timestamp("date", { withTimezone: true }).notNull(),
+  /** true = jalon déjà accompli */
+  achieved: boolean("achieved").notNull().default(false),
+  /** Icône ou type : launch, orbit, milestone, award, data, completed */
+  icon: text("icon").notNull().default("milestone"),
+  sortOrder: integer("sort_order").notNull().default(0),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
 
 /** Demandes de contact entre entités et utilisateurs (F-CONTACT). */

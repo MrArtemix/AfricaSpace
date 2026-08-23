@@ -1967,12 +1967,90 @@ textarea,
   100% { left: 110%; opacity: 0; width: 100px; }
 }
 
+/* —— Motifs visuels africains —— */
+
+/* Bogolan divider — diamonds chain */
+.african-divider {
+  display: flex;
+  justify-content: center;
+  padding: 0.25rem 0;
+}
+
+.african-divider__svg {
+  width: 100%;
+  max-width: 48rem;
+  height: 14px;
+}
+
+/* Kente strip — woven horizontal band */
+.kente-strip {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.kente-strip__svg {
+  width: 100%;
+  height: 6px;
+  display: block;
+}
+
+/* African grid overlay — diamond lattice background */
+.african-grid {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.african-grid__svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.04;
+}
+
+/* Ndébéle accent — stacked corner triangles */
+.african-accent {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.african-accent--br {
+  bottom: 0;
+  right: 0;
+}
+
+.african-accent--bl {
+  bottom: 0;
+  left: 0;
+  transform: scaleX(-1);
+}
+
+.african-accent--tr {
+  top: 0;
+  right: 0;
+  transform: scaleY(-1);
+}
+
+.african-accent--tl {
+  top: 0;
+  left: 0;
+  transform: scale(-1);
+}
+
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .hero-nebula,
   .hero-stars,
-  .hero-streak {
+  .hero-streak,
+  .african-grid__svg {
     animation: none !important;
+  }
+
+  .african-grid__svg {
+    opacity: 0.06;
   }
 }
 

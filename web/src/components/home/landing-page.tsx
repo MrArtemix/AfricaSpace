@@ -32,7 +32,14 @@ import { ScrollReveal } from "~/components/ui/scroll-reveal";
 import { Starfield } from "~/components/ui/starfield";
 import { useMagneticTilt } from "~/hooks/use-magnetic-tilt";
 import { useSparkleParticles } from "~/hooks/use-sparkle-particles";
+import { AfSASection } from "~/components/home/afsa-section";
 import { barometreQueryOptions } from "~/lib/barometre";
+import { MemberNationsSection } from "./member-nations-section";
+import { InstitutionalMetricsSection } from "./institutional-metrics-section";
+import { UpcomingEventsSection } from "./upcoming-events-section";
+import { RecentPublicationsSection } from "./recent-publications-section";
+import { DiplomaticCtaSection } from "./diplomatic-cta-section";
+import { BogolanDivider, AfricanGrid } from "~/components/ui/african-patterns";
 
 /* ─── Sub-components ─── */
 
@@ -53,8 +60,12 @@ function AnimatedTitle({ text }: { text: string }) {
   );
 }
 
+let dividerIndex = 0;
+
 function SectionDivider() {
-  return <div className="section-divider" />;
+  const idx = dividerIndex++;
+  if (dividerIndex > 100) dividerIndex = 0;
+  return <BogolanDivider index={idx} />;
 }
 
 const heroScenes = [
@@ -74,7 +85,7 @@ const heroScenes = [
   "/video_scenes_pour_le_hero_homme/13.mp4",
 ];
 
-function HeroVideo() {
+function HeroVideo({ onSize }: { onSize?: (w: number, h: number) => void }) {
   const [active, setActive] = useState(0);
   const videoRef = useRef<HTMLVideoElement>(null);
 
@@ -98,14 +109,21 @@ function HeroVideo() {
     vid.play().catch(() => {});
   }, [active]);
 
+  // Report native video dimensions so the section can match them
+  const handleLoadedMetadata = () => {
+    const vid = videoRef.current;
+    if (vid && onSize) onSize(vid.videoWidth, vid.videoHeight);
+  };
+
   return (
     <div className="absolute inset-0 overflow-hidden bg-void">
       <video
         ref={videoRef}
-        className="absolute inset-0 size-full object-cover"
+        className="absolute inset-0 size-full object-contain"
         muted
         playsInline
         preload="auto"
+        onLoadedMetadata={handleLoadedMetadata}
       />
       {/* Overlays for text readability */}
       <div className="absolute inset-0 bg-gradient-to-b from-void/50 via-void/20 to-void/70" />
@@ -1225,6 +1243,9 @@ export function LandingPage() {
   const heroRef = useRef<HTMLElement>(null);
   const heroSparkleCanvas = useSparkleParticles(heroRef);
 
+  // Tracks the native video dimensions to size the hero section exactly
+  const [videoSize, setVideoSize] = useState<{ w: number; h: number } | null>(null);
+
   const pillars = [
     {
       to: "/directory" as const,
@@ -1291,13 +1312,22 @@ export function LandingPage() {
       <MouseGlow />
 
       {/* ─── HERO ─── */}
-      <section ref={heroRef} className="relative overflow-hidden">
-        <HeroVideo />
+      <section
+        ref={heroRef}
+        className="relative overflow-hidden"
+        style={
+          videoSize
+            ? { aspectRatio: `${videoSize.w} / ${videoSize.h}` }
+            : { minHeight: "100svh" }
+        }
+      >
+        <HeroVideo onSize={(w, h) => setVideoSize({ w, h })} />
+        <AfricanGrid />
         <canvas
           ref={heroSparkleCanvas}
           className="pointer-events-none absolute inset-0 z-20"
         />
-        <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center px-4 pt-32 pb-28 text-center sm:pt-40 sm:pb-36">
+        <div className="relative z-10 mx-auto flex h-full max-w-5xl flex-col items-center justify-center px-4 py-24 text-center sm:py-32">
           <span
             className="hero-word mb-8 inline-flex items-center gap-2.5 rounded-full border border-border/80 bg-surface/50 px-5 py-2 text-xs font-medium tracking-wide text-solar-dim backdrop-blur-sm"
             style={{ animationDelay: "0ms" }}
@@ -1349,6 +1379,21 @@ export function LandingPage() {
         </ScrollReveal>
         <LogosSection items={partnerLogos} />
       </section>
+
+      <SectionDivider />
+
+      {/* ─── NATIONS MEMBRES ─── */}
+      <MemberNationsSection />
+
+      <SectionDivider />
+
+      {/* ─── AFSA INSTITUTIONNEL ─── */}
+      <AfSASection />
+
+      <SectionDivider />
+
+      {/* ─── CHIFFRES OFFICIELS ─── */}
+      <InstitutionalMetricsSection />
 
       <SectionDivider />
 
@@ -1553,21 +1598,13 @@ export function LandingPage() {
 
       <SectionDivider />
 
-      {/* ─── BLOG / ACTUALITÉS ─── */}
-      <section className="relative z-10 mx-auto max-w-6xl px-4 py-20 sm:py-28">
-        <ScrollReveal>
-          <p className="mb-3 text-center text-xs font-semibold uppercase tracking-[0.2em] text-stellar-dim">
-            {t("home.blog_label")}
-          </p>
-          <h2 className="font-display mx-auto mb-4 max-w-xl text-center text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-            {t("home.blog_title")}
-          </h2>
-          <p className="mx-auto mb-14 max-w-2xl text-center text-base text-muted">
-            {t("home.blog_subtitle")}
-          </p>
-        </ScrollReveal>
-        <BlogSection />
-      </section>
+      {/* ─── PROCHAINS ÉVÉNEMENTS ─── */}
+      <UpcomingEventsSection />
+
+      <SectionDivider />
+
+      {/* ─── DERNIÈRES PUBLICATIONS ─── */}
+      <RecentPublicationsSection />
 
       <SectionDivider />
 
@@ -1586,6 +1623,13 @@ export function LandingPage() {
         </ScrollReveal>
         <DemoSection />
       </section>
+
+      <SectionDivider />
+
+      <SectionDivider />
+
+      {/* ─── CTA DIPLOMATIQUE ─── */}
+      <DiplomaticCtaSection />
 
       <SectionDivider />
 

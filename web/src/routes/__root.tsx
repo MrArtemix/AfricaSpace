@@ -18,6 +18,7 @@ import { DesktopNav, MobileNav } from "~/components/layout/site-nav";
 import { AmbientStars } from "~/components/ui/ambient-stars";
 import { ErrorBoundary } from "~/components/ui/error-boundary";
 import { SkipLink } from "~/components/ui/skip-link";
+import { KenteStrip } from "~/components/ui/african-patterns";
 import { useHeaderScroll } from "~/hooks/use-header-scroll";
 import { cn } from "~/lib/utils";
 import { authClient, useSession } from "~/lib/auth";
@@ -112,6 +113,7 @@ function RootLayout() {
         </ErrorBoundary>
       </main>
 
+      <KenteStrip />
       <footer className="relative z-10 border-t border-border/50 bg-night/40 backdrop-blur-sm">
         <div className="mx-auto max-w-6xl px-4 py-12">
           <div className="grid grid-cols-2 gap-8 md:grid-cols-4">
@@ -163,6 +165,11 @@ function RootLayout() {
                 <li>
                   <Link to="/about" className="footer-link">
                     {t("pages.about_title")}
+                  </Link>
+                </li>
+                <li>
+                  <Link to="/governance" className="footer-link">
+                    {t("governance.title")}
                   </Link>
                 </li>
               </ul>

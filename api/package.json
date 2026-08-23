@@ -20,6 +20,7 @@
     "seed:demo-accounts": "bun run scripts/seed-demo-accounts.ts",
     "seed:publications": "bun run scripts/seed-publications.ts",
     "seed:programs": "bun run scripts/seed-programs.ts",
+    "seed:programs:detail": "bun run scripts/seed-programs-detail.ts",
     "enrich:profiles": "bun run scripts/enrich-entity-profiles.ts",
     "docker:up": "docker compose up -d",
     "docker:down": "docker compose down",

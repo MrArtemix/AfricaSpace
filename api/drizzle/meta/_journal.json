@@ -64,6 +64,20 @@
       "when": 1784484995191,
       "tag": "0008_dazzling_cyclops",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1753403772000,
+      "tag": "0009_program_partners_milestones",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1784946885647,
+      "tag": "0010_quick_magdalene",
+      "breakpoints": true
     }
   ]
 }
